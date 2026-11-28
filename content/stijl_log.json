@@ -1,19 +1,5 @@
 [
  {
-  "at": "2026-10-22T10:44:48",
-  "slug": "",
-  "title": "Meta geeft nieuwe aandelen uit om AI-investeringen te betalen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-22T10:45:31",
   "slug": "",
   "title": "Shopify Merchant Center sync: waarom je labels verdwijnen",
@@ -6410,6 +6396,19 @@
    "S8"
   ],
   "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-11-28T23:28:28",
+  "slug": "",
+  "title": "Anthropic ontkent dat Claude is getraind om werk te saboteren",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
   "stand": "meten"
  }
 ]

@@ -3755,10 +3755,13 @@
   "3973f080fe": {
    "at": "2026-11-28T20:05:39.416511",
    "why": "poort"
+  },
+  "7441c59b50": {
+   "at": "2026-11-28T23:28:15.690152",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Californië onderzoekt kill switch voor AI-modellen",
   "AI antitrust: pleidooi voor vrijstelling van mededingingsregels",
   "Tilly Norwood AI-actrice: persreis vol fouten en kritiek",
   "Anthropic runt eigen biologie-lab voor AI-experimenten",
@@ -4357,6 +4360,7 @@
   "Gemini gaat Golden State helpen met fans en bedrijfsvoering",
   "AI-agenten in de wetenschap: waar onderzoekers de grens trekken",
   "AI liedje brengt deelnemers Boer zoekt Vrouw aan het huilen",
-  "Politie AI vaardigheden: waarom agenten eerst zelf misdaad moeten oplossen"
+  "Politie AI vaardigheden: waarom agenten eerst zelf misdaad moeten oplossen",
+  "Anthropic ontkent dat Claude is getraind om werk te saboteren"
  ]
 }
