@@ -3763,11 +3763,21 @@
   "2a3ac74c63": {
    "at": "2026-11-29T20:31:32.863614",
    "why": "poort"
+  },
+  "87743e98bd": {
+   "at": "2026-11-29T23:38:10.437304",
+   "why": "high-risk"
+  },
+  "1df42b1e1e": {
+   "at": "2026-11-29T23:38:10.437304",
+   "why": "ok"
+  },
+  "4193f290e6": {
+   "at": "2026-11-29T23:39:10.437304",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI antitrust: pleidooi voor vrijstelling van mededingingsregels",
-  "Tilly Norwood AI-actrice: persreis vol fouten en kritiek",
   "Anthropic runt eigen biologie-lab voor AI-experimenten",
   "AI-hallucinatie leger VS leidt bijna tot militaire missie",
   "Kill switch voor AI gewild, maar hoe werkt die?",
@@ -4365,6 +4375,8 @@
   "AI-agenten in de wetenschap: waar onderzoekers de grens trekken",
   "AI liedje brengt deelnemers Boer zoekt Vrouw aan het huilen",
   "Politie AI vaardigheden: waarom agenten eerst zelf misdaad moeten oplossen",
-  "Anthropic ontkent dat Claude is getraind om werk te saboteren"
+  "Anthropic ontkent dat Claude is getraind om werk te saboteren",
+  "SAP overweegt 10.000 banen te schrappen door AI",
+  "AI dating opnemen: heimelijk je date vastleggen is een slecht idee"
  ]
 }

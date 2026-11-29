@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-10-22T18:00:54",
-  "slug": "",
-  "title": "AI-lobby in Washington op record: OpenAI, Anthropic en Nvidia geven meer uit",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 2,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-22T18:01:02",
-  "slug": "",
-  "title": "Spotify zet in op AI-agents die zelf een muziekdienst kiezen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-22T21:58:50",
-  "slug": "",
-  "title": "Uber zet 30.000 medewerkers op ChatGPT Work",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-22T21:58:58",
   "slug": "",
   "title": "PHP-crisis laat zien hoe AI het internet verandert",
@@ -6404,6 +6365,48 @@
   "kind": "news",
   "rood": [
    "S10",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-11-29T23:38:24",
+  "slug": "",
+  "title": "SAP overweegt 10.000 banen te schrappen door AI",
+  "kind": "news",
+  "rood": [
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-11-29T23:38:33",
+  "slug": "",
+  "title": "AI dating opnemen: heimelijk je date vastleggen is een slecht idee",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-11-29T23:38:52",
+  "slug": "",
+  "title": "AI-week 48: heimelijke dates, SAP-banen en nepvideo's",
+  "kind": "news",
+  "rood": [
+   "S4",
+   "S5",
    "S6",
    "S8",
    "S9"
