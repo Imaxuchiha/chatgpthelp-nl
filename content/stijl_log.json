@@ -1,19 +1,5 @@
 [
  {
-  "at": "2026-10-22T10:45:31",
-  "slug": "",
-  "title": "Shopify Merchant Center sync: waarom je labels verdwijnen",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S4",
-   "S5",
-   "S6"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-22T18:00:36",
   "slug": "",
   "title": "Forward deployed engineering: wat OpenAI ermee bedoelt",
@@ -6409,6 +6395,17 @@
    "S9"
   ],
   "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-11-29T13:09:18",
+  "slug": "",
+  "title": "AI-week 48: Claude-ontkenning, snellere ChatGPT-limiet en 41 procent AI bij bedrijven",
+  "kind": "news",
+  "rood": [
+   "S9"
+  ],
+  "andere_fouten": 2,
   "stand": "meten"
  }
 ]

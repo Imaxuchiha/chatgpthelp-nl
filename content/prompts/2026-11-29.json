@@ -1,0 +1,14 @@
+{
+ "title": "Prompt: klusadvies van de klusjesman beoordelen",
+ "situation": "Je klusjesman of aannemer stelt een reparatie voor in huis en je wilt weten of het advies klopt en of de prijs redelijk is. Gebruik deze prompt voordat je akkoord geeft.",
+ "prompt": "Je bent een ervaren klusadviseur in Nederland met verstand van doe-het-zelf en kleine verbouwingen. Ik heb een klus waarover ik advies kreeg van mijn klusjesman. Help me beoordelen of het voorstel logisch is en waar ik op moet letten.\n\nSituatie: [BESCHRIJF DE KLUS, BIJVOORBEELD: lekkende kraan, scheur in de muur, deur die niet sluit]\nWat de klusjesman voorstelt: [BESCHRIJF HET VOORSTEL EN DE PRIJS IN EURO'S]\nMijn eigen twijfels: [WAT VIND JE ONZEKER, BIJVOORBEELD PRIJS, AANPAK OF NODIGHEID]\n\nGeef me: 1) een korte check of de voorgestelde aanpak past bij dit soort klus, 2) drie vragen die ik de klusjesman moet stellen, 3) een indicatie of de prijs hoog, normaal of laag lijkt en waarom, 4) een simpel alternatief als dat er is. Houd het concreet en noem bij twijfel dat je het niet zeker weet.",
+ "tip": "Vraag om een aparte alinea met wat je zelf gratis kunt checken voordat je iemand betaalt.",
+ "tags": [
+  "klussen",
+  "wonen",
+  "onderhandelen"
+ ],
+ "date": "2026-11-29",
+ "slug": "prompt-klusadvies-van-de-klusjesman-beoordelen",
+ "path": "/prompts/2026-11-29-prompt-klusadvies-van-de-klusjesman-beoordelen/"
+}
