@@ -1,5 +1,23 @@
 [
  {
+  "topic": "ChatGPT advertenties",
+  "intent": "zoekterm uit Search Console: beantwoord precies deze zoekvraag",
+  "audience": "Nederlandse zoekers",
+  "from_gsc": true
+ },
+ {
+  "topic": "Verschil ai agent en chatbot",
+  "intent": "zoekterm uit Search Console: beantwoord precies deze zoekvraag",
+  "audience": "Nederlandse zoekers",
+  "from_gsc": true
+ },
+ {
+  "topic": "ChatGPT expert",
+  "intent": "zoekterm uit Search Console: beantwoord precies deze zoekvraag",
+  "audience": "Nederlandse zoekers",
+  "from_gsc": true
+ },
+ {
   "topic": "Wat is een ai agent",
   "intent": "zoekterm uit Search Console: beantwoord precies deze zoekvraag",
   "audience": "Nederlandse zoekers",

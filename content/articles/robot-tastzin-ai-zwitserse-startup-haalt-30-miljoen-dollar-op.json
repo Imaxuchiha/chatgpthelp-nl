@@ -1,0 +1,68 @@
+{
+ "keyword": "robot tastzin ai",
+ "seo_title": "Robot tastzin ai: Enact Intelligence haalt 30 miljoen op",
+ "title": "Robot tastzin ai: Zwitserse startup haalt 30 miljoen dollar op",
+ "meta": "Enact Intelligence uit Zürich haalt 30 miljoen dollar op voor robots met tastzin. Wat betekent dit voor Nederland en de Europese robotmarkt?",
+ "category": "nieuws",
+ "tags": [
+  "robotica",
+  "kunstmatige intelligentie",
+  "zwitserland",
+  "investeringen",
+  "tastzin"
+ ],
+ "intro": "Het Zwitserse Enact Intelligence heeft een pre-seedronde van 30 miljoen dollar afgerond. Investeerders zijn onder meer AI-pionier Yann LeCun, Mistral-topman Arthur Mensch en Hugging Face-medeoprichter Thomas Wolf. De startup werkt aan robots die kunnen voelen hoe ze iets vastpakken.",
+ "takeaways": [
+  "Enact Intelligence haalt 30 miljoen dollar op in een pre-seedronde.",
+  "Yann LeCun, Arthur Mensch en Thomas Wolf zitten onder de investeerders.",
+  "De startup richt zich op tastzin bij robots, zoals het stevig vasthouden van een glas zonder het te breken.",
+  "Het bedrijf is gevestigd in Zürich, een regio die volgens MIT Technology Review uitgroeit tot een centrum voor fysieke AI."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Enact Intelligence doet",
+   "body": "Een robot herkent een drinkglas in een fractie van een seconde. Lastiger is om te bepalen hoe stevig hij moet knijpen. Te zacht en het glas glipt weg, te hard en het breekt.\n\nDaar zit de kern van het werk van Enact Intelligence. Het bedrijf uit Zürich bouwt volgens MIT Technology Review aan robots met een vorm van tastzin. De startup haalde onlangs 30 miljoen dollar op in een pre-seedronde, een vroege investeringsronde voordat een product op de markt is.\n\nDat bedrag is fors voor een bedrijf in zo'n vroege fase. Het laat zien dat investeerders geloven in robots die met hun omgeving omgaan op basis van gevoel, niet alleen op basis van camerabeelden."
+  },
+  {
+   "heading": "Bekende namen aan boord",
+   "body": "Onder de investeerders zitten drie opvallende namen uit de AI-wereld. Yann LeCun is een van de grondleggers van moderne kunstmatige intelligentie. Arthur Mensch leidt Mistral, een Frans AI-bedrijf. Thomas Wolf is medeoprichter van Hugging Face, bekend van een platform waar ontwikkelaars AI-modellen delen.\n\nHun deelname geeft de ronde gewicht. Het gaat om mensen die de technische kant van AI goed kennen. Hun steun zegt iets over hoe serieus zij tastzin voor robots nemen.\n\nHoeveel geld elke investeerder precies inlegde, is niet bekend. Ook over de planning van het bedrijf en een mogelijk product maakt Enact Intelligence nog niets openbaar."
+  },
+  {
+   "heading": "Zürich als centrum voor fysieke AI",
+   "body": "MIT Technology Review noemt de regio rond Zürich een laboratorium voor fysieke AI. Daarmee bedoelen ze AI die niet alleen tekst of beeld verwerkt, maar ook in de echte wereld handelt. Denk aan robots in fabrieken, magazijnen of de zorg.\n\nZwitserland heeft al een sterke positie in robotonderzoek. De ETH in Zürich leidt al jaren ingenieurs op die in dit veld werken. Nieuwe bedrijven kunnen daarvan profiteren.\n\nVoor Europa is dat relevant. De regio kan een tegenwicht vormen voor bedrijven in de Verenigde Staten en China, die veel geld steken in robots en AI."
+  },
+  {
+   "heading": "Wat tastzin lastig maakt",
+   "body": "Een robot die een glas moet pakken, heeft meer nodig dan een camera. Hij moet weten hoe hard hij drukt en hoe hij zijn greep aanpast als iets verschuift. Dat vereist sensoren in de vingers of grijper, plus software die die signalen snel verwerkt.\n\nVolgens MIT Technology Review is dat nog altijd een van de moeilijkste onderdelen van robotica. Mensen doen het zonder nadenken. Een machine moet het leren.\n\nEnact Intelligence is niet het enige bedrijf dat hiermee bezig is. Wereldwijd werken meerdere startups en onderzoeksgroepen aan hetzelfde probleem. Wie het eerst een betrouwbare oplossing levert, kan een voorsprong pakken."
+  }
+ ],
+ "nl_angle": "Voor Nederland is dit vooral interessant als signaal. De Europese robotmarkt groeit, en Zwitserse bedrijven zitten dichtbij. Nederlandse maakbedrijven en logistieke spelers die robots inzetten, kunnen op termijn profiteren van betere grijptechniek. Of Enact Intelligence zijn technologie in Nederland aanbiedt, is nog niet bekend. Let ook op de regelgeving: de Europese AI-verordening stelt eisen aan AI in machines, en die geldt ook voor dit soort toepassingen.",
+ "faq": [
+  {
+   "q": "Hoeveel geld haalde Enact Intelligence op?",
+   "a": "Het bedrijf haalde 30 miljoen dollar op in een pre-seedronde. Dat is een vroege investeringsronde, voordat een product op de markt is."
+  },
+  {
+   "q": "Wie investeerden er in Enact Intelligence?",
+   "a": "Onder de investeerders zijn Yann LeCun, Arthur Mensch van Mistral en Thomas Wolf van Hugging Face. Het exacte bedrag per investeerder is niet bekend."
+  },
+  {
+   "q": "Wat is fysieke AI?",
+   "a": "Fysieke AI is kunstmatige intelligentie die niet alleen tekst of beeld verwerkt, maar ook in de echte wereld handelt. Voorbeelden zijn robots die voorwerpen vastpakken of zich door een ruimte verplaatsen."
+  }
+ ],
+ "slug": "robot-tastzin-ai-zwitserse-startup-haalt-30-miljoen-dollar-op",
+ "kind": "news",
+ "date": "2026-11-30",
+ "published": "2026-11-30T14:58",
+ "sources": [
+  {
+   "name": "MIT Technology Review",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+  }
+ ],
+ "path": "/nieuws/robot-tastzin-ai-zwitserse-startup-haalt-30-miljoen-dollar-op/",
+ "og": "/img/og/robot-tastzin-ai-zwitserse-startup-haalt-30-miljoen-dollar-op.png",
+ "take": "Dertig miljoen dollar ophalen voor robots die kunnen voelen, daar word ik niet warm van. Dat geld is een belofte, geen product, en ik heb nog geen robot gezien die een kopje heel van tafel pakt in een echt huis. Mijn regel is simpel: eerst testen en meten, dan pas geloven dat het werkt."
+}

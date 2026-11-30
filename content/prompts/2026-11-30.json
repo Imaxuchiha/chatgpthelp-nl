@@ -1,0 +1,15 @@
+{
+ "title": "Burenruzie over geluid: gesprek voorbereiden",
+ "situation": "Gebruik dit als je last hebt van geluid van de buren en een gesprek wilt aangaan zonder meteen te escaleren.",
+ "prompt": "Je bent een ervaren buurtbemiddelaar. Ik wil het gesprek aangaan met mijn buren over geluidsoverlast. Help me een gesprek voor te bereiden. Mijn situatie: [BESCHRIJF HET GELUID, WANNEER EN HOE VAAK]. Wat ik al deed: [WAT JE AL GEPROBEERD HEBT, BIJVOORBEELD EEN BRIEFJE OF AANSPREKEN]. Wat ik wil bereiken: [JOUW DOEL, BIJVOORBEELD DUIDELIJKE AFSPRAKEN OVER TIJDEN]. Geef me: 1) een korte opening in neutrale woorden, 2) drie concrete afspraken die redelijk zijn voor beide kanten, 3) hoe ik reageer als de buur boos wordt, 4) een voorbeeldzin waarmee ik afsluit en een vervolgafspraak maak. Houd de toon rustig en feitelijk. Geen verwijten. Geef het als een overzicht dat ik op mijn telefoon kan meenemen naar het gesprek.",
+ "tip": "Vul in wat de buren zelf al zeiden tijdens eerdere gesprekken, dan sluit de voorbereiding daarop aan.",
+ "tags": [
+  "buren",
+  "gesprek",
+  "thuis",
+  "overlast"
+ ],
+ "date": "2026-11-30",
+ "slug": "burenruzie-over-geluid-gesprek-voorbereiden",
+ "path": "/prompts/2026-11-30-burenruzie-over-geluid-gesprek-voorbereiden/"
+}
