@@ -3823,12 +3823,21 @@
   "03f0aa1df0": {
    "at": "2026-12-01T01:21:03.386159",
    "why": "ok"
+  },
+  "b828bbb950": {
+   "at": "2026-12-01T07:42:13.120151",
+   "why": "ok"
+  },
+  "aee7a0c119": {
+   "at": "2026-12-01T07:43:13.120151",
+   "why": "ok"
+  },
+  "5e96a7c737": {
+   "at": "2026-12-01T07:44:13.120151",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Amazon blokkeert Meta Muse AI-agent voor online shoppen",
-  "AI maakt het elektriciteitsnet kwetsbaarder: wat betekent dat in Nederland?",
-  "AIVD en MIVD zetten AI in, maar grip op veilig gebruik ontbreekt",
   "AI-agent geheugen: OpenAI V7 maakt losse bedrijfsbestanden bruikbaar",
   "AI-boekhouden: Tabby wil accountants overbodig maken",
   "OpenAI start adviesgroep voor wiskunde en AI",
@@ -4425,6 +4434,9 @@
   "Robot tastzin ai: Zwitserse startup haalt 30 miljoen dollar op",
   "AI-chatbots in klantenservice: beter of juist frustrerend?",
   "Netomi bouwt agentic web voor merken met OpenAI-technologie",
-  "AI in de rechtbank: wat Nederland al doet en wat nog niet"
+  "AI in de rechtbank: wat Nederland al doet en wat nog niet",
+  "Character.AI verkoopt chats van gebruikers na faillissement",
+  "Anthropic zegt dat zijn AI huidige encryptie niet heeft gekraakt",
+  "OpenAI roept op tot tempo matigen bij superintelligentie"
  ]
 }

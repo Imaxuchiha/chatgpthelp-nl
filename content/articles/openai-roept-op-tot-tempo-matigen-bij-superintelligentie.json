@@ -1,0 +1,68 @@
+{
+ "keyword": "openai superintelligentie",
+ "seo_title": "OpenAI superintelligentie: Altman wil tempo matigen",
+ "title": "OpenAI roept op tot tempo matigen bij superintelligentie",
+ "meta": "OpenAI pleit voor grenzen aan superintelligentie, kort na een wetvoorstel van Anthropic. Wat staat er wel en niet in het voorstel van Sam Altman?",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "anthropic",
+  "superintelligentie",
+  "ai-beleid",
+  "sam altman"
+ ],
+ "intro": "OpenAI heeft opgeroepen tot grenzen aan superintelligentie. Dat gebeurde enkele uren nadat Dario Amodei van Anthropic met een concreet wetvoorstel kwam. OpenAI noemt geen overheidsrol en geen handhaving, meldt TechCrunch.",
+ "takeaways": [
+  "Sam Altman en Greg Brockman van OpenAI willen grenzen aan superintelligentie.",
+  "Het voorstel noemt geen rol voor de overheid en geen manier om regels af te dwingen.",
+  "Amodei van Anthropic kwam eerder op de dag met een uitgewerkt wetvoorstel.",
+  "Beide oproepen komen binnen enkele uren na elkaar, de invulling verschilt sterk."
+ ],
+ "sections": [
+  {
+   "heading": "Wat OpenAI precies zegt",
+   "body": "De oproep komt van Sam Altman en Greg Brockman, de top van OpenAI. Zij willen dat er grenzen komen aan superintelligentie. Superintelligentie betekent hier een systeem dat op vrijwel elk terrein beter presteert dan mensen.\n\nTechCrunch meldt dat OpenAI geen rol voor de overheid noemt. Er staat ook geen mechanisme in om regels te handhaven. De oproep blijft daarmee abstract: een richting, zonder uitgewerkte afspraken.\n\nDaarmee lijkt OpenAI vooral een signaal af te geven. Het bedrijf zegt dat er iets moet gebeuren, zonder te zeggen wie dat doet of hoe."
+  },
+  {
+   "heading": "Anthropic kwam met een wetvoorstel",
+   "body": "Enkele uren eerder presenteerde Dario Amodei van Anthropic zijn plannen. Hij stelde wetten voor om de ontwikkeling van AI te vertragen. Dat is een concreter voorstel dan de oproep van OpenAI.\n\nDe twee berichten kwamen kort na elkaar naar buiten. TechCrunch noemt de timing opvallend. OpenAI lijkt dezelfde richting te kiezen, met minder invulling.\n\nWat precies in het voorstel van Amodei staat, is nog niet volledig bekend. Duidelijk is wel dat hij wetgeving als middel ziet. OpenAI noemt dat middel niet."
+  },
+  {
+   "heading": "Waarom dit opvalt",
+   "body": "AI-bedrijven roepen vaker op tot terughoudendheid. Meestal blijft dat bij een algemene boodschap. Nu komt er een concreet voorstel naast een vage oproep, binnen één dag.\n\nVoor beleidsmakers maakt dat verschil. Een wetvoorstel kun je bespreken en aanpassen. Een oproep zonder details levert weinig houvast op.\n\nOok binnen de sector lopen de meningen uiteen. Het ene bedrijf wil regels met handhaving, het andere houdt het bij een grens zonder uitvoering."
+  },
+  {
+   "heading": "Wat nog niet bekend is",
+   "body": "Het is niet duidelijk of OpenAI later met een uitgewerkt voorstel komt. Ook is onbekend of de twee bedrijven samen optrekken richting overheden.\n\nOver een tijdpad zegt OpenAI niets. Wanneer grenzen aan superintelligentie zouden moeten ingaan, blijft open. TechCrunch noemt ook geen cijfers of wetteksten.\n\nVoorlopig blijft het bij twee oproepen met een verschillende mate van detail. Meer informatie is nog niet bekend."
+  }
+ ],
+ "nl_angle": "Voor Nederland en de rest van de EU is vooral het wetvoorstel van Anthropic relevant. Brussel bepaalt nu al regels voor AI via de AI-verordening, en een Amerikaans voorstel kan die discussie beïnvloeden. De oproep van OpenAI zonder handhaving verandert daar weinig aan. Bedrijven in Nederland merken voorlopig niets van beide berichten: er zijn geen nieuwe regels en geen termijnen genoemd. Wie met AI werkt, houdt te maken met de bestaande Europese afspraken.",
+ "faq": [
+  {
+   "q": "Wat is superintelligentie?",
+   "a": "Een AI-systeem dat op vrijwel elk gebied beter presteert dan mensen. OpenAI wil daar grenzen aan stellen, zonder te zeggen hoe."
+  },
+  {
+   "q": "Wat stelt Anthropic voor?",
+   "a": "Dario Amodei stelde wetten voor om de ontwikkeling van AI te vertragen. De volledige inhoud is nog niet bekend."
+  },
+  {
+   "q": "Krijgt Nederland hier nieuwe regels van?",
+   "a": "Nee, voorlopig niet. Het gaat om een oproep en een voorstel uit de VS. In de EU geldt de AI-verordening."
+  }
+ ],
+ "slug": "openai-roept-op-tot-tempo-matigen-bij-superintelligentie",
+ "kind": "news",
+ "date": "2026-12-01",
+ "published": "2026-12-01T07:44",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  }
+ ],
+ "path": "/nieuws/openai-roept-op-tot-tempo-matigen-bij-superintelligentie/",
+ "og": "/img/og/openai-roept-op-tot-tempo-matigen-bij-superintelligentie.png",
+ "take": "OpenAI roept om grenzen aan superintelligentie en noemt geen overheidsrol en geen handhaving. Dat is een verhaal zonder tanden, want een demo van goede bedoelingen is nog geen product. Ik verkoop liever een concreet voorstel dat je kunt controleren dan een oproep die vooral goed klinkt."
+}

@@ -1,0 +1,67 @@
+{
+ "keyword": "anthropic cryptografie",
+ "seo_title": "Anthropic cryptografie: AI kraakt versleuteling niet",
+ "title": "Anthropic zegt dat zijn AI huidige encryptie niet heeft gekraakt",
+ "meta": "Anthropic ontkent dat zijn AI bestaande encryptie heeft gekraakt. Wat er speelt rond het cryptografie-incident en wat dat betekent voor Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "anthropic",
+  "encryptie",
+  "ai",
+  "cryptografie",
+  "veiligheid"
+ ],
+ "intro": "Een summiere website en een cryptische post op X zetten de AI-wereld dit weekend op scherp. Een groep cryptografen van onder meer Stanford, MIT en IBM Research zou zich buigen over ontwikkelingen in het vakgebied. Anthropic zegt nu dat zijn AI de huidige encryptiestandaarden niet heeft gekraakt.",
+ "takeaways": [
+  "Een software-engineer van Anthropic plaatste zondag een bericht over een Cryptography Incident Review Group.",
+  "De gelinkte site noemt cryptografen van Stanford, MIT en IBM Research.",
+  "Anthropic ontkent dat zijn AI bestaande encryptie heeft doorbroken.",
+  "Details over de groep en het doel zijn nog niet volledig bekend."
+ ],
+ "sections": [
+  {
+   "heading": "Wat er zondag gebeurde",
+   "body": "In de nacht van zaterdag op zondag plaatste Steve Weis, software-engineer bij Anthropic, een bericht op X. De tekst luidde \"Cryptography Incident Review Group\", met een link naar een kale website. Volgens The Verge stonden op die site namen van cryptografen van instellingen als Stanford, MIT en IBM Research.\n\nHet doel dat de site noemt, is omgaan met vooruitgang in het vakgebied. Meer stond er niet. Juist die soberheid wakkerde de onrust aan in de AI-wereld."
+  },
+  {
+   "heading": "Wat Anthropic zelf zegt",
+   "body": "Anthropic heeft inmiddels gereageerd op de ophef. Het bedrijf zegt dat zijn AI de huidige encryptiestandaarden niet heeft gekraakt. Daarmee pareert het de suggestie dat er een doorbraak zou zijn geweest op het gebied van versleuteling.\n\nOver de precieze aanleiding voor de groep laat het bedrijf weinig los. De site gaf geen uitleg over een concreet incident. Wat de groep verder gaat doen, is nog niet bekend."
+  },
+  {
+   "heading": "Waarom dit gevoelig ligt",
+   "body": "Encryptie beschermt bijna alles wat digitaal gaat: bankieren, berichten, inloggen en bedrijfsdata. Gaat daar iets mis, dan raakt dat direct aan het vertrouwen in online diensten. Een bericht over een \"incident\" krijgt daardoor snel gewicht.\n\nDe cryptografen op de site werken bij vooraanstaande onderzoeksinstellingen. Hun betrokkenheid maakt het signaal serieus, ook zonder dat er feiten op tafel liggen. Tot nu toe blijft het bij een aankondiging en een ontkenning."
+  },
+  {
+   "heading": "Wat we nog niet weten",
+   "body": "Het is onduidelijk of de groep al bijeen is gekomen en of er een rapport volgt. Ook is niet bekend welke rol Anthropic precies speelt naast de genoemde wetenschappers. The Verge meldt alleen de post, de site en de reactie van het bedrijf.\n\nVoor buitenstaanders blijft het lastig inschatten hoe ernstig de kwestie is. Zolang er geen technische details zijn, is terughoudendheid gepast."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse bedrijven en instellingen verandert er voorlopig niets aan de eisen rond versleuteling. Je blijft gebaat bij bewezen standaarden en tijdige updates, zeker nu AI partijen sneller laat zoeken naar zwakke plekken. Organisaties die afhankelijk zijn van leveranciers als Anthropic doen er goed aan de berichtgeving te volgen en bij hun leverancier na te vragen wat er speelt. Er is geen aanwijzing dat bestaande encryptie in Nederland is doorbroken.",
+ "faq": [
+  {
+   "q": "Heeft Anthropic encryptie gekraakt?",
+   "a": "Nee. Anthropic zegt dat zijn AI de huidige encryptiestandaarden niet heeft doorbroken."
+  },
+  {
+   "q": "Wie zitten er in de Cryptography Incident Review Group?",
+   "a": "Volgens de gelinkte site gaat het om cryptografen van instellingen als Stanford, MIT en IBM Research."
+  },
+  {
+   "q": "Moet ik me zorgen maken over mijn versleutelde data?",
+   "a": "Er zijn geen feiten die daarop wijzen. Blijf wel je software updaten en volg berichtgeving van je leverancier."
+  }
+ ],
+ "slug": "anthropic-zegt-dat-zijn-ai-huidige-encryptie-niet-heeft-gekraakt",
+ "kind": "news",
+ "date": "2026-12-01",
+ "published": "2026-12-01T07:43",
+ "sources": [
+  {
+   "name": "The Verge",
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+  }
+ ],
+ "path": "/nieuws/anthropic-zegt-dat-zijn-ai-huidige-encryptie-niet-heeft-gekraakt/",
+ "og": "/img/og/anthropic-zegt-dat-zijn-ai-huidige-encryptie-niet-heeft-gekraakt.png"
+}
