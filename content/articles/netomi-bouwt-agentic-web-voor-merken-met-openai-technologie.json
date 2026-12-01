@@ -1,0 +1,68 @@
+{
+ "keyword": "agentic web netomi",
+ "seo_title": "agentic web netomi: OpenAI-agent voor merken",
+ "title": "Netomi bouwt agentic web voor merken met OpenAI-technologie",
+ "meta": "Netomi gebruikt OpenAI-modellen voor een studio die het digitale kanaal van merken per klant aanpast. Zo werkt agentic web en dit betekent het in…",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "netomi",
+  "agentic web",
+  "klantenservice",
+  "ai-agents"
+ ],
+ "intro": "Netomi heeft een studio gebouwd die het digitale kanaal van een merk per klant vormgeeft. Het bedrijf gebruikt daarvoor de nieuwste modellen van OpenAI, meldt OpenAI in een klantverhaal. De stap laat zien hoe klantcontact verschuift van vaste pagina's naar een omgeving die zich aanpast aan wat iemand zoekt.",
+ "takeaways": [
+  "Netomi's Agentic Digital Experience Studio draait op modellen van OpenAI.",
+  "De studio past het digitale kanaal van een merk aan per klant en per bezoek.",
+  "OpenAI noemt dit de agentic web: software die zelf stappen zet voor de gebruiker.",
+  "Het is nog niet bekend welke Nederlandse bedrijven de studio gebruiken."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Netomi precies bouwt",
+   "body": "Netomi levert software voor klantcontact en noemt zijn product de Agentic Digital Experience Studio. Volgens OpenAI gebruikt die studio de frontier intelligence van OpenAI, oftewel de krachtigste modellen die het bedrijf op dat moment heeft. Daarmee vormt de software het digitale domein van een merk terwijl een klant daarin rondkijkt.\n\nHet idee is dat elke bezoeker een eigen route krijgt. De omgeving past zich aan wat iemand zoekt, in plaats van iedereen hetzelfde menu of dezelfde pagina te tonen. OpenAI beschrijft dit als het vormgeven van de digitale wereld van een merk tijdens het verkennen door de klant.\n\nDetails over de techniek blijven schaars. OpenAI noemt geen modellen bij naam, geen prijzen en geen klanten. Over de invoering bij Nederlandse merken is niets bekend."
+  },
+  {
+   "heading": "Wat agentic web betekent",
+   "body": "Agentic web is een Amerikaanse term voor software die zelf acties uitvoert namens een gebruiker. Een voorbeeld: je zegt wat je wilt regelen en de software zoekt, vergelijkt en vult in. De klant klikt minder zelf en de agent doet het werk.\n\nIn klantcontact betekent dat een verschuiving. Een hulpagent kan een bestelling opzoeken, een retour aanmelden of een vraag doorsturen. De klant ziet een gesprek of een scherm dat meebeweegt met de vraag.\n\nVoor merken verandert daarmee ook het werk achter de schermen. De agent moet toegang hebben tot bestelsystemen en klantgegevens. Wie dat goed regelt, kan vragen sneller afhandelen. Wie dat nalaat, krijgt een agent die niets kan doen."
+  },
+  {
+   "heading": "Waarom OpenAI dit verhaal naar buiten brengt",
+   "body": "OpenAI publiceert klantverhalen om te laten zien wat bedrijven met zijn modellen doen. Netomi is daarin een voorbeeld van een zakelijke toepassing, niet van een consumentenproduct. Het verhaal verscheen op 30 november op de zakelijke pagina van OpenAI.\n\nDe boodschap is dat OpenAI niet alleen losse antwoorden levert. Het bedrijf wil dat zijn modellen vast onderdeel worden van de systemen waarmee bedrijven klanten bedienen. Netomi is een van de partijen die dat voor klantcontact invult.\n\nEr staat geen omzet, klantaantal of prestatiecijfer in het verhaal. Beweringen over resultaten bij klanten zijn dus niet te controleren met deze bron."
+  },
+  {
+   "heading": "Wat er nog niet bekend is",
+   "body": "OpenAI noemt geen prijs voor de studio van Netomi. Ook is niet duidelijk of het product in Europa wordt aangeboden en of het aan de Europese regels voor kunstmatige intelligentie voldoet. De AI-verordening van de EU stelt eisen aan systemen die met klanten praten, waaronder transparantie over het gebruik van AI.\n\nVoor bedrijven die dit willen inzetten, blijft de vraag hoe klantgegevens worden verwerkt. Netomi en OpenAI geven daar in dit verhaal geen antwoord op. Wie serieus overweegt zoiets te kopen, doet er goed aan dat zelf uit te zoeken."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse bedrijven met een online klantenservice is dit een signaal dat agents onderdeel worden van het klantkanaal. Grote webshops en verzekeraars kunnen vragen straks door een agent laten afhandelen, met toegang tot bestel- en klantsystemen. Let daarbij op de EU-regels: een klant moet weten dat hij met AI praat, en persoonsgegevens mogen niet zomaar naar een Amerikaanse leverancier. Prijzen en beschikbaarheid in Nederland zijn nog niet bekend.",
+ "faq": [
+  {
+   "q": "wat is de agentic web van netomi",
+   "a": "Dat is de Agentic Digital Experience Studio van Netomi, die met modellen van OpenAI het digitale kanaal van een merk per klant aanpast."
+  },
+  {
+   "q": "gebruikt netomi modellen van openai",
+   "a": "Ja, volgens OpenAI gebruikt Netomi de frontier intelligence van OpenAI voor zijn studio."
+  },
+  {
+   "q": "is dit al beschikbaar in nederland",
+   "a": "Dat is niet bekend. OpenAI noemt geen beschikbaarheid per land, geen prijzen en geen Nederlandse klanten."
+  }
+ ],
+ "slug": "netomi-bouwt-agentic-web-voor-merken-met-openai-technologie",
+ "kind": "news",
+ "date": "2026-12-01",
+ "published": "2026-12-01T01:20",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026"
+  }
+ ],
+ "path": "/nieuws/netomi-bouwt-agentic-web-voor-merken-met-openai-technologie/",
+ "og": "/img/og/netomi-bouwt-agentic-web-voor-merken-met-openai-technologie.png",
+ "take": "Een studio die het kanaal van een merk per bezoeker anders inricht, daar word ik pas warm van als ik kan aanwijzen wat hij oplevert. Ik meet liever eerst maanden mee op een echte omgeving voordat ik zo'n laag inzet, want een demo waarin alles soepel loopt zegt me niks over de omzet. Bij mijn eigen tools kijk ik elke maand of de uren die ik bespaar er echt uit komen, en dat is de lat die Netomi van mij mag halen."
+}

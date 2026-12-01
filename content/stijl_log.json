@@ -1,67 +1,5 @@
 [
  {
-  "at": "2026-10-23T10:40:44",
-  "slug": "",
-  "title": "Wat is ChatGPT en hoe werkt het? Uitleg voor beginners",
-  "kind": "evergreen",
-  "rood": [
-   "S10",
-   "S11",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-23T17:53:48",
-  "slug": "",
-  "title": "AI-drone van TU Delft verslaat oud-wereldkampioenen met één camera",
-  "kind": "news",
-  "rood": [
-   "S8"
-  ],
-  "andere_fouten": 2,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-23T17:53:58",
-  "slug": "",
-  "title": "AI retro games: oude klassiekers duiken overal op",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-23T17:54:08",
-  "slug": "",
-  "title": "MIT zet 13 AI-agents alleen op een eiland: ze gingen spelen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-23T17:54:20",
-  "slug": "",
-  "title": "OpenAI beursgang dichterbij: 30 miljard ophalen bij 1.250 miljard",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-23T17:54:27",
   "slug": "",
   "title": "Canva lanceert eigen AI-model Canva Craft voor ontwerpen",
@@ -6417,6 +6355,72 @@
   "kind": "evergreen",
   "rood": [
    "S10",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-01T01:19:17",
+  "slug": "",
+  "title": "AI-chatbots in klantenservice: beter of juist frustrerend?",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-01T01:19:34",
+  "slug": "",
+  "title": "Netomi bouwt agentic web voor merken met OpenAI-technologie",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S4",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-01T01:19:44",
+  "slug": "",
+  "title": "AI in de rechtbank: wat Nederland al doet en wat nog niet",
+  "kind": "news",
+  "rood": [
+   "S11",
+   "S6",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-01T01:20:16",
+  "slug": "",
+  "title": "AI-chatbots in klantenservice: waar het echt misgaat",
+  "kind": "column",
+  "rood": [
+   "S5",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-01T01:20:27",
+  "slug": "",
+  "title": "AI-chatbots in klantenservice: waar het echt misgaat",
+  "kind": "column",
+  "rood": [
+   "S5",
    "S8"
   ],
   "andere_fouten": 0,

@@ -1,0 +1,67 @@
+{
+ "keyword": "ai in de rechtbank",
+ "seo_title": "AI in de rechtbank: wat Rechtspraak AI nu doet",
+ "title": "AI in de rechtbank: wat Nederland al doet en wat nog niet",
+ "meta": "AI in de rechtbank: Nederland werkt aan Rechtspraak AI. Lees wat de rechter wel en niet doet, wie meeleest en wat het voor jou betekent.",
+ "category": "nieuws",
+ "tags": [
+  "rechtspraak",
+  "ai",
+  "rechtbank",
+  "nederland",
+  "rechtszaak"
+ ],
+ "intro": "De Nederlandse rechter spreekt nog altijd zelf recht. Toch wordt er achter de schermen gewerkt aan kunstmatige intelligentie binnen de Rechtspraak. Volgens Bright luistert een AI-bot in de toekomst mogelijk mee, maakt aantekeningen en stelt kritische vragen. Dat roept de vraag op hoe ver Nederland wil gaan.",
+ "takeaways": [
+  "AI spreekt in Nederland geen recht, maar er wordt wel aan gewerkt onder de naam Rechtspraak AI.",
+  "Een AI-bot zou kunnen meeluisteren, notuleren en kritische vragen stellen tijdens een zitting.",
+  "Of dat echt gebeurt en wanneer, is nog niet bekend.",
+  "De discussie gaat vooral over de rol van de griffier en de controle op het werk van de rechter."
+ ],
+ "sections": [
+  {
+   "heading": "Wat de rechter zelf doet",
+   "body": "De rechter beoordeelt een zaak en legt de uitspraak vast. Daar komt geen AI aan te pas. Volgens Bright wordt kunstmatige intelligentie niet gebruikt om recht te spreken.\n\nDat betekent niet dat er niets gebeurt. Binnen de Rechtspraak loopt een project met de naam Rechtspraak AI. Daar wordt onderzocht hoe software het werk kan ondersteunen. Denk aan het verwerken van gesproken tekst of het ordenen van stukken."
+  },
+  {
+   "heading": "Een bot die meeluistert",
+   "body": "Het beeld dat Bright schetst is concreet. Een AI-bot luistert mee tijdens een zitting, schrijft mee en stelt kritische vragen. Voor de een is dat ondenkbaar. Voor de ander is het een logische stap.\n\nDe bot neemt dan een deel van het werk van de griffier over. De griffier houdt nu het proces-verbaal bij en let op de gang van zaken. Een meeluisterende bot kan dat sneller doen, maar moet wel betrouwbaar zijn. Een fout in een notulen kan gevolgen hebben voor een zaak."
+  },
+  {
+   "heading": "Wat nog niet bekend is",
+   "body": "Wanneer zo'n bot echt in een rechtszaal staat, is niet duidelijk. Bright noemt geen datum en geen proeflocatie. Ook is niet bekend of er al tests lopen met echte zaken.\n\nWel duidelijk is de richting: AI als hulpmiddel, niet als beslisser. De rechter blijft verantwoordelijk voor de uitspraak. Software kan stukken samenvatten of vragen aandragen, maar weegt geen bewijs."
+  },
+  {
+   "heading": "Waarom dit gevoelig ligt",
+   "body": "Een rechtszaak draait om eerlijkheid en uitlegbaarheid. Als software meeluistert, moet je kunnen navertellen wat die software heeft gedaan. Dat geldt zeker als iemand in beroep gaat.\n\nDaar komt bij dat gesprekken in de rechtszaal gevoelige informatie bevatten. Denk aan namen, adressen en medische details. Een bot die meeschrijft, raakt die gegevens aan. Volgens Bright is er nog geen antwoord op de vraag hoe dat wordt geregeld."
+  }
+ ],
+ "nl_angle": "Voor mensen met een rechtszaak in Nederland verandert er nu niets. Je krijgt nog steeds een rechter en een griffier. Wel kan het werk achter de schermen sneller worden, bijvoorbeeld bij het uitwerken van een zitting. Bedrijven die software voor de Rechtspraak bouwen, krijgen mogelijk meer ruimte. Let op: AI mag in Nederland geen uitspraak doen. Wie een vonnis leest, kan er dus van uitgaan dat een mens heeft beslist.",
+ "faq": [
+  {
+   "q": "neemt ai de beslissing van de rechter over?",
+   "a": "Nee. Volgens Bright wordt AI niet gebruikt om recht te spreken. De rechter beslist."
+  },
+  {
+   "q": "wat is rechtspraak ai?",
+   "a": "Dat is de naam van het project waarmee de Nederlandse Rechtspraak onderzoekt hoe AI het werk kan ondersteunen."
+  },
+  {
+   "q": "kan een ai-bot al meeluisteren in de rechtszaal?",
+   "a": "Dat is nog niet bekend. Bright noemt geen datum waarop zo'n bot wordt ingezet."
+  }
+ ],
+ "slug": "ai-in-de-rechtbank-wat-nederland-al-doet-en-wat-nog-niet",
+ "kind": "news",
+ "date": "2026-12-01",
+ "published": "2026-12-01T01:21",
+ "sources": [
+  {
+   "name": "Bright",
+   "title": "Speelt AI een rol in de Nederlandse rechtbank?",
+   "url": "https://www.bright.nl/plusplus/2164949/speelt-ai-een-rol-in-de-nederlandse-rechtbank.html"
+  }
+ ],
+ "path": "/nieuws/ai-in-de-rechtbank-wat-nederland-al-doet-en-wat-nog-niet/",
+ "og": "/img/og/ai-in-de-rechtbank-wat-nederland-al-doet-en-wat-nog-niet.png"
+}

@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: studiedag plannen voor je kind",
+ "situation": "Je kind heeft een studiedag en jij moet werken. Met deze prompt maak je in één keer een haalbare dagindeling met opvang, taken en rustmomenten.",
+ "prompt": "Je bent een planner voor gezinnen met twee werkende ouders. Mijn kind van [LEEFTIJD] heeft op [DATUM] een studiedag en is dan vrij. Ik werk die dag [WERKTIJDEN] en mijn partner werkt [WERKTIJDEN PARTNER]. Beschikbare opvang: [OPVANG, BIJVOORBEELD OPA EN OMA, BSO OF NIETS]. Vaste afspraken die dag: [AFSPRAKEN]. Maak een uur-voor-uur planning van 7.30 tot 19.00 uur. Geef per blok wie wat doet, waar mijn kind is en welke taken ik die dag laat vallen of verschuif. Voeg twee rustmomenten toe en één activiteit die weinig voorbereiding kost. Zet onderaan drie vragen die ik vanavond nog aan mijn partner moet stellen. Houd het overzichtelijk in een tabel en gebruik korte zinnen.",
+ "tip": "Vul bij opvang ook de reistijd in, dan rekent de planning realistischer.",
+ "tags": [
+  "gezin",
+  "plannen",
+  "werk",
+  "studiedag"
+ ],
+ "date": "2026-12-01",
+ "slug": "prompt-studiedag-plannen-voor-je-kind",
+ "path": "/prompts/2026-12-01-prompt-studiedag-plannen-voor-je-kind/"
+}
