@@ -136,6 +136,23 @@ gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_si
 </html>"""
 
 
+def crumbs(*items: tuple[str, str | None]) -> dict:
+    """BreadcrumbList vanaf de voorpagina. items = (naam, pad); het laatste item is de pagina zelf en
+    krijgt, net als bij de artikelen, geen item-URL."""
+    els = [{"@type": "ListItem", "position": 1, "name": "Voorpagina", "item": SITE["url"] + "/"}]
+    for i, (name, path) in enumerate(items, start=2):
+        els.append({"@type": "ListItem", "position": i, "name": name, **({"item": SITE["url"] + path} if path else {})})
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": els}
+
+
+def webpage(kind: str, name: str, desc: str, path: str, **extra) -> dict:
+    """Pagina-node: CollectionPage voor overzichten (rubrieken, paginering, memes, prompts), WebPage of
+    AboutPage voor de rest. Zonder deze node hadden die pagina's helemaal geen JSON-LD."""
+    return {"@context": "https://schema.org", "@type": kind, "name": name, "description": desc,
+            "url": SITE["url"] + path, "inLanguage": "nl",
+            "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": SITE["url"] + "/"}, **extra}
+
+
 def card(a: dict, big=False, kop="h3") -> str:
     # kop: het niveau volgt de plek op de pagina. Onder een h2 een h3; direct onder de h1 (overzichtspagina's)
     # een h2. Een h1 gevolgd door een h3 slaat een niveau over; de tagpoort (seo_tags.py) keurt dat af.
@@ -189,7 +206,7 @@ def article_page(a: dict, all_arts: list[dict]) -> str:
         "image": [SITE["url"] + a["og"]], "mainEntityOfPage": SITE["url"] + a["path"],
         "author": ({"@type": "Person", "name": "Maxim", "url": SITE["url"] + "/maxim/"} if a.get("kind") in KIND_LABEL
                    else {"@type": "Organization", "name": SITE["name"] + " (AI-redactie)", "url": SITE["url"] + "/over/"}),
-        "publisher": {"@type": "Organization", "name": SITE["name"], "logo": {"@type": "ImageObject", "url": SITE["url"] + "/img/logo.png"}},
+        "publisher": {"@type": "Organization", "name": SITE["name"], "url": SITE["url"] + "/", "logo": {"@type": "ImageObject", "url": SITE["url"] + "/img/logo.png"}},
         "isBasedOn": [s["url"] for s in a.get("sources", [])][:5],
         "keywords": ", ".join(a.get("tags", [])),
     }, {
@@ -302,13 +319,18 @@ def listing(title: str, desc: str, path: str, arts: list[dict], nav_on: str, pg:
         prev = f'<a href="{link(pg - 1)}" rel="prev">← Nieuwer</a>' if pg > 1 else ""
         nxt = f'<a href="{link(pg + 1)}" rel="next">Ouder →</a>' if pg < pages else ""
         body += f'<nav class="pager" aria-label="Paginering">{prev}{nums}{nxt}</nav>'
-    return page(seo_title, seo_desc, path, body, nav_on=nav_on, noindex=not arts)
+    rubriek = CATEGORIES[nav_on][0] if nav_on in CATEGORIES else title
+    trail = ((rubriek, f"/{nav_on}/"), (f"Pagina {pg}", None)) if pg > 1 else ((rubriek, None),)
+    ld = [webpage("CollectionPage", h1, seo_desc, path), crumbs(*trail)]
+    return page(seo_title, seo_desc, path, body, ldjson=ld, nav_on=nav_on, noindex=not arts)
 
 
 def memes_page(memes: list[dict]) -> str:
     items = "".join(f'<a class="memebox" href="/memes/{m["date"]}/"><img src="{m["img"]}" alt="{E(m.get("alt", ""))}" loading="lazy" width="1080" height="1080"></a>' for m in memes)
     body = f'<section class="block"><h1>AI-memes over ChatGPT en AI</h1><p class="meta" style="max-width:640px">Elke ochtend een nieuwe. Herkenbaar voor iedereen die met ChatGPT werkt. Delen mag, met bronvermelding.</p><div class="grid" style="margin-top:22px">{items}</div></section>'
-    return page("AI-memes: elke dag een nieuwe ChatGPT-meme", "Grappige AI- en ChatGPT-memes in het Nederlands, elke dag een nieuwe. Herkenbaar voor iedereen die met AI werkt. Delen mag.", "/memes/", body, nav_on="memes")
+    desc = "Grappige AI- en ChatGPT-memes in het Nederlands, elke dag een nieuwe. Herkenbaar voor iedereen die met AI werkt. Delen mag."
+    ld = [webpage("CollectionPage", "AI-memes over ChatGPT en AI", desc, "/memes/"), crumbs(("Memes", None))]
+    return page("AI-memes: elke dag een nieuwe ChatGPT-meme", desc, "/memes/", body, ldjson=ld, nav_on="memes")
 
 
 def meme_page(m: dict, memes: list[dict]) -> str:
@@ -318,13 +340,19 @@ def meme_page(m: dict, memes: list[dict]) -> str:
             f'<p class="meta">Deel de link of sla de afbeelding op. {" ".join("#" + E(h.strip("#")) for h in m.get("hashtags", []))}</p>'
             + (f'<h2>English version</h2><div class="memebox" style="margin:18px 0;max-width:540px"><img src="{m["img_en"]}" alt="{E(m.get("alt_en", ""))}" width="1080" height="1080"></div>' if m.get("top_en") else "")
             + f'<div class="grid">{"".join(f"<a class=memebox href=/memes/{x['date']}/><img src={x['img']} alt=\"\" loading=lazy width=1080 height=1080></a>" for x in others)}</div></article>')
-    return page(f"AI-meme: {m['top']}"[:58], (f"AI-meme van {nl_date(m['date'])}: {m['top']} {m['bottom']}. " + (m.get("alt") or ""))[:155].rsplit(" ", 1)[0], f"/memes/{m['date']}/", body, m["img"], nav_on="memes")
+    name, path = f"{m['top']} — {m['bottom']}", f"/memes/{m['date']}/"
+    desc = (f"AI-meme van {nl_date(m['date'])}: {m['top']} {m['bottom']}. " + (m.get("alt") or ""))[:155].rsplit(" ", 1)[0]
+    ld = [webpage("WebPage", name, desc, path, datePublished=m["date"], primaryImageOfPage=SITE["url"] + m["img"]),
+          crumbs(("Memes", "/memes/"), (name, None))]
+    return page(f"AI-meme: {m['top']}"[:58], desc, path, body, m["img"], ldjson=ld, nav_on="memes")
 
 
 def prompts_page(prompts: list[dict]) -> str:
     items = "".join(f'<a href="{p["path"]}"><img src="/img/prompts/{p["date"]}.png" alt="" loading="lazy" width="1200" height="630"><div><strong>{E(p["title"])}</strong><br><span>{E(p.get("situation", ""))}</span><div class="d">{nl_date(p["date"])}</div></div></a>' for p in prompts)
     body = f'<section class="block"><h1>ChatGPT-prompts: elke dag een nieuwe</h1><p class="meta" style="max-width:640px">Elke dag één ChatGPT-prompt die je direct kunt gebruiken. Kopiëren, invullen, klaar.</p><div class="list" style="margin-top:22px">{items}</div></section>'
-    return page("ChatGPT-prompts in het Nederlands (elke dag nieuw)", "Gratis Nederlandse ChatGPT-prompts om direct te kopiëren: elke dag een nieuwe prompt voor werk, studie en thuis, met uitleg en tip.", "/prompts/", body, nav_on="prompts")
+    desc = "Gratis Nederlandse ChatGPT-prompts om direct te kopiëren: elke dag een nieuwe prompt voor werk, studie en thuis, met uitleg en tip."
+    ld = [webpage("CollectionPage", "ChatGPT-prompts: elke dag een nieuwe", desc, "/prompts/"), crumbs(("Prompts", None))]
+    return page("ChatGPT-prompts in het Nederlands (elke dag nieuw)", desc, "/prompts/", body, ldjson=ld, nav_on="prompts")
 
 
 def prompt_page(p: dict, prompts: list[dict]) -> str:
@@ -332,7 +360,10 @@ def prompt_page(p: dict, prompts: list[dict]) -> str:
     body = (f'<article class="post"><span class="kicker">Prompt van de dag</span><h1>{E(p["title"])}</h1><div class="meta">{nl_date(p["date"])}</div>'
             f'{prompt_box(p, kop="h2")}'
             f'<section class="block"><h2>Meer prompts</h2><div class="more">{"".join(f"<a href={x['path']}>{E(x['title'])}</a>" for x in others)}</div></section></article>')
-    return page(f"ChatGPT-prompt: {p['title']}", (f"ChatGPT-prompt om te kopiëren: {p['title']}. " + p.get("situation", ""))[:155].rsplit(" ", 1)[0], p["path"], body, f"/img/prompts/{p['date']}.png", nav_on="prompts")
+    desc = (f"ChatGPT-prompt om te kopiëren: {p['title']}. " + p.get("situation", ""))[:155].rsplit(" ", 1)[0]
+    ld = [webpage("WebPage", p["title"], desc, p["path"], datePublished=p["date"], primaryImageOfPage=SITE["url"] + f"/img/prompts/{p['date']}.png"),
+          crumbs(("Prompts", "/prompts/"), (p["title"], None))]
+    return page(f"ChatGPT-prompt: {p['title']}", desc, p["path"], body, f"/img/prompts/{p['date']}.png", ldjson=ld, nav_on="prompts")
 
 
 def about() -> str:
@@ -348,7 +379,9 @@ def about() -> str:
 <h2>Uitgever</h2>
 <p>Deze site wordt uitgegeven door Adsvantage (Nederland). Contact: <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p>
 </article>"""
-    return page("Over deze site", "Hoe chatgpthelp.nl werkt: een volledig door AI gemaakte nieuwssite over ChatGPT en AI, met bronnen en zonder menselijke eindredactie.", "/over/", body)
+    desc = "Hoe chatgpthelp.nl werkt: een volledig door AI gemaakte nieuwssite over ChatGPT en AI, met bronnen en zonder menselijke eindredactie."
+    ld = [webpage("AboutPage", f"Over {SITE['name']}", desc, "/over/"), crumbs(("Over deze site", None))]
+    return page("Over deze site", desc, "/over/", body, ldjson=ld)
 
 
 def maxim_page(arts: list[dict]) -> str:
