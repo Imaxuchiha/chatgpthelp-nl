@@ -1,0 +1,68 @@
+{
+ "keyword": "chatgpt intelligent ui",
+ "seo_title": "ChatGPT Intelligent UI: zo bouwde OpenAI het nieuwe",
+ "title": "ChatGPT Intelligent UI: hoe OpenAI antwoorden zelf laat renderen",
+ "meta": "OpenAI legt uit hoe Intelligent UI in ChatGPT werkt: een nieuw antwoordformaat, een compiler op de server en renderers op het apparaat.",
+ "category": "nieuws",
+ "tags": [
+  "chatgpt",
+  "openai",
+  "intelligent ui",
+  "ai-tools",
+  "interface"
+ ],
+ "intro": "OpenAI heeft in een technische blogpost uitgelegd hoe Intelligent UI in ChatGPT is opgebouwd. Het antwoordformaat, een compiler aan de serverkant en renderers op het apparaat werken samen. Daardoor kan ChatGPT antwoorden tonen als onderdelen van de interface zelf, in plaats van alleen als tekst.",
+ "takeaways": [
+  "Intelligent UI gebruikt een nieuw antwoordformaat dat OpenAI zelf heeft ontworpen.",
+  "Een compiler op de server zet dat formaat om naar iets wat het apparaat kan tekenen.",
+  "Een runtime op het apparaat en platformeigen renderers doen het uiteindelijke tekenwerk.",
+  "OpenAI noemt geen releasedatum of prijs voor de onderdelen in de blogpost."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Intelligent UI volgens OpenAI is",
+   "body": "ChatGPT geeft normaal gesproken tekst terug. Met Intelligent UI kan een antwoord ook interfaceonderdelen bevatten die het programma zelf opbouwt. OpenAI beschrijft dit als een eigen laag tussen het model en het scherm.\n\nDe opbouw kent vier delen. Eerst is er een nieuw antwoordformaat waarin het model zijn uitvoer vastlegt. Daarna volgt een compiler die op de server draait. Op het apparaat zorgt een runtime voor de afhandeling, en platformeigen renderers tekenen het resultaat.\n\nDie splitsing betekent dat het model niet zelf hoeft te bepalen hoe iets eruitziet. Het levert een beschrijving, de rest van de keten maakt er een bruikbaar onderdeel van."
+  },
+  {
+   "heading": "Van server naar scherm",
+   "body": "De compiler op de server is het tussenstation. Die vertaalt het antwoordformaat naar instructies die de client kan verwerken. Volgens OpenAI gebeurt dat aan de serverkant, buiten het toestel van de gebruiker.\n\nDe runtime op het apparaat pakt die instructies op. Vervolgens gebruiken de renderers de bouwstenen die het platform al biedt. Daardoor oogt een onderdeel als een gewoon deel van de app, met dezelfde knoppen en lettertypen.\n\nOpenAI geeft in de blogpost geen details over snelheid of welke modellen dit ondersteunen. Ook een datum waarop gebruikers het in Nederland kunnen verwachten, staat er niet in."
+  },
+  {
+   "heading": "Waarom dit technisch uitmaakt",
+   "body": "Een antwoord dat interfaceonderdelen kan bevatten, vraagt om afspraken tussen model en app. Het antwoordformaat legt vast wat er mag komen. De compiler en runtime bepalen hoe dat veilig op het scherm belandt.\n\nPlatformeigen renderers hebben een praktisch voordeel. Ze volgen de regels van het besturingssysteem, zoals toegankelijkheid en donkere modus. Dat scheelt werk en houdt de weergave herkenbaar.\n\nVoor ontwikkelaars is de vraag vooral hoe vrij ze zijn in het ontwerp. OpenAI noemt in de blogpost geen publieke specificatie van het formaat. Zonder die specificatie is het nog niet bekend of externe partijen eigen onderdelen kunnen toevoegen."
+  },
+  {
+   "heading": "Wat OpenAI wel en niet zegt",
+   "body": "De blogpost is een uitleg van de techniek, geen productaankondiging. Er staan geen prijzen in en geen abonnementen waaraan het vastzit. Ook ontbreekt een lijst met talen of regio's.\n\nDat maakt het lastig om te zeggen wanneer dit in Nederland zichtbaar wordt. ChatGPT is hier wel beschikbaar, maar of en wanneer Intelligent UI meegaat, meldt OpenAI niet.\n\nDuidelijk is wel de richting. Antwoorden worden minder een blok tekst en meer een samengesteld geheel. De techniek daarvoor ligt volgens OpenAI bij de eigen servers en apps."
+  }
+ ],
+ "nl_angle": "Voor Nederlanders verandert er op korte termijn weinig aan hoe je ChatGPT gebruikt. De blogpost bevat geen datum en geen regio-informatie. Wel relevant voor bedrijven die ChatGPT inzetten: als antwoorden vaker interfaceonderdelen bevatten, wordt de uitvoer minder voorspelbaar als platte tekst. Wie antwoorden automatisch verwerkt, moet daar rekening mee houden. OpenAI geeft nog geen publieke specificatie van het formaat, dus eigen integraties blijven voorlopig afhankelijk van wat OpenAI zelf vrijgeeft.",
+ "faq": [
+  {
+   "q": "wat is Intelligent UI in ChatGPT?",
+   "a": "Het is de laag waarmee ChatGPT antwoorden kan tonen als interfaceonderdelen. OpenAI beschrijft een antwoordformaat, een compiler op de server, een runtime op het apparaat en renderers per platform."
+  },
+  {
+   "q": "wanneer komt Intelligent UI naar Nederland?",
+   "a": "Dat is nog niet bekend. OpenAI noemt in de blogpost geen datum en geen landenlijst."
+  },
+  {
+   "q": "kan ik als ontwikkelaar zelf onderdelen toevoegen?",
+   "a": "OpenAI geeft geen publieke specificatie van het antwoordformaat. Of externe partijen eigen onderdelen mogen maken, is daarmee onduidelijk."
+  }
+ ],
+ "slug": "chatgpt-intelligent-ui-hoe-openai-antwoorden-zelf-laat-renderen",
+ "kind": "news",
+ "date": "2026-12-18",
+ "published": "2026-12-18T21:27",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  }
+ ],
+ "path": "/nieuws/chatgpt-intelligent-ui-hoe-openai-antwoorden-zelf-laat-renderen/",
+ "og": "/img/og/chatgpt-intelligent-ui-hoe-openai-antwoorden-zelf-laat-renderen.png",
+ "take": "Een antwoord dat deels interface is in plaats van platte tekst, daar word ik nieuwsgierig van. Ik wil wel eerst zien wat zo'n renderer doet met de cijfers en tabellen die ik uit mijn Google Ads-analyses haal. Zolang dat klopt is het een prima verbetering, en anders blijft het een mooie demo."
+}

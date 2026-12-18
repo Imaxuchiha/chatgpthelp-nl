@@ -3643,12 +3643,33 @@
   "73c4054894": {
    "at": "2026-12-18T17:55:54.249755",
    "why": "ok"
+  },
+  "b92221d49b": {
+   "at": "2026-12-18T21:27:47.721600",
+   "why": "poort"
+  },
+  "2d01740fb7": {
+   "at": "2026-12-18T21:27:47.721600",
+   "why": "poort"
+  },
+  "7937d54a3b": {
+   "at": "2026-12-18T21:27:47.721600",
+   "why": "poort"
+  },
+  "d7e1ba763c": {
+   "at": "2026-12-18T21:27:47.721600",
+   "why": "ok"
+  },
+  "b78c06633f": {
+   "at": "2026-12-18T21:28:47.721600",
+   "why": "ok"
+  },
+  "aa1fb77ec3": {
+   "at": "2026-12-18T21:29:47.721600",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Higgsfield AI maakt videoadvertenties met GPT-6 Astra in één dag",
-  "OpenAI wil wereldwijde AI-standaarden: wat betekent dat?",
-  "China wil verbod op AI-metgezellen voor jongeren onder 18",
   "AI winkelen: Apple-topman Ron Johnson zet vraagtekens",
   "OpenAI Academy breidt uit met nieuwe leerroutes voor werk en studie",
   "Meta Muse verbod: AI-shopassistent weg bij Amazon",
@@ -4245,6 +4266,9 @@
   "OpenAI roept op tot tempo matigen bij superintelligentie",
   "Gemini Titanium: Google's nieuwe AI voor cyberdefensie",
   "GPT-Live-1.2 brengt live video naar ChatGPT en de API",
-  "Technologische singulariteit: techbazen zeggen dat het begonnen is"
+  "Technologische singulariteit: techbazen zeggen dat het begonnen is",
+  "ChatGPT Intelligent UI: hoe OpenAI antwoorden zelf laat renderen",
+  "Gamestudio Paradox verplicht medewerkers tot gebruik van AI",
+  "Kerstman in ChatGPT is terug, maar niet iedereen is blij"
  ]
 }

@@ -1,101 +1,5 @@
 [
  {
-  "at": "2026-10-24T16:50:44",
-  "slug": "",
-  "title": "AI-agenten in je sms: wat TechCrunch zag en wat jij merkt",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T20:44:36",
-  "slug": "",
-  "title": "AI-miljonairs betalen half miljoen dollar voor dating",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T20:44:45",
-  "slug": "",
-  "title": "Pennsylvania verplicht etiket op AI-reclame",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S5",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T20:44:52",
-  "slug": "",
-  "title": "Claude Duet is Anthropic's agent-app, nu via wachtlijst",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T20:45:02",
-  "slug": "",
-  "title": "DeepSeek haalt 15 miljard op, dagen na Amerikaanse beperkingen",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T09:32:49",
-  "slug": "",
-  "title": "Google kapt 250.000 bomen in Finland voor AI-datacenter",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S11",
-   "S4",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T09:33:00",
-  "slug": "",
-  "title": "Blue Planet III laat ruwe beelden staan als antwoord op ai",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-25T09:33:10",
   "slug": "",
   "title": "AI-projecten mislukt: TechCrunch houdt een lijst bij",
@@ -6412,6 +6316,94 @@
   "at": "2026-12-18T17:55:16",
   "slug": "",
   "title": "Technologische singulariteit: eerst zien, dan geloven",
+  "kind": "column",
+  "rood": [
+   "S5",
+   "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:27:56",
+  "slug": "",
+  "title": "Anthropic zoekt wetenschappers voor biologie-ontdekkingen van Claude",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:28:02",
+  "slug": "",
+  "title": "OpenAI meet hoeveel toezicht mensen houden op AI-onderzoek",
+  "kind": "news",
+  "rood": [
+   "S4",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:28:09",
+  "slug": "",
+  "title": "ChatGPT Intelligent UI: hoe OpenAI antwoorden zelf laat renderen",
+  "kind": "news",
+  "rood": [
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:28:17",
+  "slug": "",
+  "title": "Gamestudio Paradox verplicht medewerkers tot gebruik van AI",
+  "kind": "news",
+  "rood": [
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:28:22",
+  "slug": "",
+  "title": "Kerstman in ChatGPT is terug, maar niet iedereen is blij",
+  "kind": "news",
+  "rood": [
+   "S5",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:28:43",
+  "slug": "",
+  "title": "AI verplichten op werk werkt averechts, ook in Nederland",
+  "kind": "column",
+  "rood": [
+   "S5",
+   "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T21:28:52",
+  "slug": "",
+  "title": "AI verplichten op werk werkt averechts, ook in Nederland",
   "kind": "column",
   "rood": [
    "S5",
