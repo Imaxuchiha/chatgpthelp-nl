@@ -1,0 +1,68 @@
+{
+ "keyword": "gpt-live-1.2 video",
+ "seo_title": "GPT-Live-1.2 video: ChatGPT ziet en hoort je live",
+ "title": "GPT-Live-1.2 brengt live video naar ChatGPT en de API",
+ "meta": "OpenAI lanceert GPT-Live-1.2 met full-duplex video. Lees wat het model kan, waar het beschikbaar is en wat het voor gebruikers in Nederland betekent.",
+ "category": "nieuws",
+ "tags": [
+  "chatgpt",
+  "openai",
+  "video",
+  "api",
+  "gpt-live"
+ ],
+ "intro": "OpenAI heeft GPT-Live-1.2 uitgebracht. Het model kan tijdens een gesprek meekijken met wat je deelt en tegelijk luisteren en antwoorden. De functie komt naar ChatGPT en de OpenAI API.",
+ "takeaways": [
+  "GPT-Live-1.2 kan live videobeelden zien terwijl je praat.",
+  "Het model luistert en reageert in real time, dus zonder te wachten tot jij klaar bent.",
+  "Full-duplex video is beschikbaar in ChatGPT en via de OpenAI API.",
+  "OpenAI noemt geen prijs of releasedatum voor Nederland."
+ ],
+ "sections": [
+  {
+   "heading": "Wat GPT-Live-1.2 kan",
+   "body": "GPT-Live-1.2 is een nieuwe versie van het live-model van OpenAI. Je kunt beeld delen terwijl je een gesprek voert. Het model kijkt mee en geeft ondertussen antwoord.\n\nOpenAI spreekt van full-duplex video. Dat betekent dat het model tegelijk kan zien, luisteren en praten. Je hoeft dus niet eerst je vraag af te maken voordat het reageert."
+  },
+  {
+   "heading": "Beschikbaar in ChatGPT en de API",
+   "body": "De functie komt naar ChatGPT. Ontwikkelaars kunnen GPT-Live-1.2 ook aanroepen via de OpenAI API. Zo kunnen bedrijven live video in hun eigen toepassingen verwerken.\n\nOpenAI geeft in de aankondiging geen details over prijzen. Ook een datum waarop Nederlandse gebruikers toegang krijgen, staat er niet bij."
+  },
+  {
+   "heading": "Wat full-duplex betekent",
+   "body": "Bij gewone spraakassistenten wacht het systeem meestal tot je uitgepraat bent. Full-duplex draait dat om. Het model luistert door terwijl het zelf spreekt.\n\nIn de praktijk lijkt dat op een gesprek met iemand die naast je staat. Je kunt iets aanwijzen en meteen een vraag stellen. Het model ziet dat en reageert daarop."
+  },
+  {
+   "heading": "Waar je op moet letten",
+   "body": "Live video betekent dat je beelden deelt met een AI-systeem. OpenAI zegt niet hoe lang die beelden worden bewaard. Dat is nog niet bekend.\n\nVoor bedrijven die de API gebruiken, blijft het dus opletten welke beelden je doorstuurt. Denk aan klantgesprekken of beelden van werkplekken."
+  }
+ ],
+ "nl_angle": "Voor Nederlanders verandert er op korte termijn weinig aan de toegang. ChatGPT is hier al beschikbaar, maar OpenAI noemt geen datum voor GPT-Live-1.2 in Nederland of de EU. Bedrijven die de API gebruiken, kunnen de functie wel via hun ontwikkelaarsaccount aanvragen zodra die openstaat. Let daarbij op de Europese regels voor persoonsgegevens: deel geen beelden van mensen zonder dat je daar een grondslag voor hebt.",
+ "faq": [
+  {
+   "q": "Wat is full-duplex video?",
+   "a": "Het model ziet en hoort je live en kan tegelijk praten. Je hoeft dus niet te wachten tot het jouw beurt is."
+  },
+  {
+   "q": "Is GPT-Live-1.2 beschikbaar in Nederland?",
+   "a": "OpenAI noemt geen datum voor Nederland of de EU. ChatGPT is hier wel beschikbaar, de nieuwe functie nog niet met zekerheid."
+  },
+  {
+   "q": "Kan ik GPT-Live-1.2 via de API gebruiken?",
+   "a": "Ja, volgens OpenAI is de functie beschikbaar in de OpenAI API. Prijzen en voorwaarden staan niet in de aankondiging."
+  }
+ ],
+ "slug": "gpt-live-1-2-brengt-live-video-naar-chatgpt-en-de-api",
+ "kind": "news",
+ "date": "2026-12-18",
+ "published": "2026-12-18T17:54",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2"
+  }
+ ],
+ "path": "/nieuws/gpt-live-1-2-brengt-live-video-naar-chatgpt-en-de-api/",
+ "og": "/img/og/gpt-live-1-2-brengt-live-video-naar-chatgpt-en-de-api.png",
+ "take": "OpenAI kondigt een model aan dat live meekijkt en tegelijk praat, en dat is precies het soort demo waar ik wantrouwend van word. Ik heb zelf gemerkt dat een model dat al zijn tokens aan nadenken besteedt gewoon lege antwoorden teruggeeft; denken uitzetten gaf me 3 artikelen, een meme en een prompt voor 0,6 dollarcent. Laat eerst maar zien dat dit in echte gesprekken werkt voordat ik er iets op bouw."
+}

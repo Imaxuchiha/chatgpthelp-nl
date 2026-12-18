@@ -1,41 +1,5 @@
 {
  "seen": {
-  "54be5bff3e": {
-   "at": "2026-09-19T11:35:38.590235",
-   "why": "ok"
-  },
-  "763a7ce169": {
-   "at": "2026-09-19T11:36:38.590235",
-   "why": "poort"
-  },
-  "559b0cf111": {
-   "at": "2026-09-19T11:36:38.590235",
-   "why": "ok"
-  },
-  "6b49f5c4d6": {
-   "at": "2026-09-19T11:37:38.590235",
-   "why": "ok"
-  },
-  "07683140e4": {
-   "at": "2026-09-19T16:44:44.673438",
-   "why": "ok"
-  },
-  "262b6f5f9e": {
-   "at": "2026-09-19T16:45:44.673438",
-   "why": "high-risk"
-  },
-  "ee78669d01": {
-   "at": "2026-09-19T16:45:44.673438",
-   "why": "poort"
-  },
-  "a864cdf7e1": {
-   "at": "2026-09-19T16:45:44.673438",
-   "why": "ok"
-  },
-  "c8eff2dfde": {
-   "at": "2026-09-19T16:46:44.673438",
-   "why": "ok"
-  },
   "0d9f27f5ae": {
    "at": "2026-09-19T20:33:38.188897",
    "why": "ok"
@@ -3663,12 +3627,25 @@
   "65e6816bf0": {
    "at": "2026-12-18T10:49:06.462206",
    "why": "high-risk"
+  },
+  "23695ecd0b": {
+   "at": "2026-12-18T17:53:54.249755",
+   "why": "ok"
+  },
+  "6d1aade10c": {
+   "at": "2026-12-18T17:53:54.249755",
+   "why": "ok"
+  },
+  "3aeade938f": {
+   "at": "2026-12-18T17:54:54.249755",
+   "why": "ok"
+  },
+  "73c4054894": {
+   "at": "2026-12-18T17:55:54.249755",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI-agent geheugen: OpenAI V7 maakt losse bedrijfsbestanden bruikbaar",
-  "AI-boekhouden: Tabby wil accountants overbodig maken",
-  "OpenAI start adviesgroep voor wiskunde en AI",
   "Higgsfield AI maakt videoadvertenties met GPT-6 Astra in één dag",
   "OpenAI wil wereldwijde AI-standaarden: wat betekent dat?",
   "China wil verbod op AI-metgezellen voor jongeren onder 18",
@@ -4265,6 +4242,9 @@
   "AI in de rechtbank: wat Nederland al doet en wat nog niet",
   "Character.AI verkoopt chats van gebruikers na faillissement",
   "Anthropic zegt dat zijn AI huidige encryptie niet heeft gekraakt",
-  "OpenAI roept op tot tempo matigen bij superintelligentie"
+  "OpenAI roept op tot tempo matigen bij superintelligentie",
+  "Gemini Titanium: Google's nieuwe AI voor cyberdefensie",
+  "GPT-Live-1.2 brengt live video naar ChatGPT en de API",
+  "Technologische singulariteit: techbazen zeggen dat het begonnen is"
  ]
 }

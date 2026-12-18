@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: declaratie van mantelzorgkosten bij de belasting",
+ "situation": "Je zorgt structureel voor een hulpbehoevende ouder of naaste en wilt weten welke kosten je in 2026 kunt aftrekken. Deze prompt zet je bonnetjes en afspraken om in een overzichtelijke declaratie.",
+ "prompt": "Je bent fiscalist gespecialiseerd in zorgkosten en mantelzorg voor particulieren. Ik zorg sinds [STARTMAAND JAAR] voor mijn [RELATIE, BIJVOORBEELD MOEDER] die bij mij in [WOONPLAATS] woont. Ik wil mijn aftrekbare zorgkosten voor de belastingaangifte van [JAAR] in kaart brengen. Hier is mijn overzicht van kosten: [PLAK JE LIJST MET KOSTEN, BEDRAGEN EN DATUMS]. Geef per post aan of deze aftrekbaar is als zorgkosten of als buitengewone uitgaven, en waarom. Maak een tabel met kolommen: post, bedrag, status (aftrekbaar, niet aftrekbaar, twijfel), toelichting. Wijs op de drempel en het bedrag dat boven de drempel uitkomt. Noem welke bewijzen ik moet bewaren, zoals facturen en een verklaring van de huisarts. Geef aan welke vragen de Belastingdienst kan stellen en hoe ik die kort beantwoord. Sluit af met drie concrete acties voor deze week. Gebruik gewone taal en geen juridisch jargon.",
+ "tip": "Vul de lijst met kosten zo compleet mogelijk in, inclusief kleine bedragen zoals vervoer naar ziekenhuisbezoek; die tellen vaak mee.",
+ "tags": [
+  "belasting",
+  "mantelzorg",
+  "zorgkosten",
+  "thuis"
+ ],
+ "date": "2026-12-18",
+ "slug": "prompt-declaratie-van-mantelzorgkosten-bij-de-belasting",
+ "path": "/prompts/2026-12-18-prompt-declaratie-van-mantelzorgkosten-bij-de-belasting/"
+}

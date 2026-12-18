@@ -1,81 +1,5 @@
 [
  {
-  "at": "2026-10-24T10:14:56",
-  "slug": "",
-  "title": "OpenAI traint topmodellen zonder internet na hackincidenten",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T10:15:07",
-  "slug": "",
-  "title": "OpenAI maakt beslismodel breed beschikbaar als concurrentie met Jev groeit",
-  "kind": "news",
-  "rood": [
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T10:15:16",
-  "slug": "",
-  "title": "AI medische diagnose: Microsoft verslaat artsen bij lastige cases",
-  "kind": "news",
-  "rood": [
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T10:16:02",
-  "slug": "",
-  "title": "n8n review: prima tool, maar ik codeer liever zelf",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S11",
-   "S4",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T16:50:23",
-  "slug": "",
-  "title": "AI-deepfakes in Spanje: PP verspreidt nepvideo's over PSOE",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-24T16:50:34",
-  "slug": "",
-  "title": "AI-lab laat robots zelf nieuwe metalen ontwikkelen",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-24T16:50:44",
   "slug": "",
   "title": "AI-agenten in je sms: wat TechCrunch zag en wat jij merkt",
@@ -6421,6 +6345,77 @@
   "kind": "column",
   "rood": [
    "S5"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T17:54:05",
+  "slug": "",
+  "title": "Gemini Titanium: Google's nieuwe AI voor cyberdefensie",
+  "kind": "news",
+  "rood": [
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T17:54:12",
+  "slug": "",
+  "title": "GPT-Live-1.2 brengt live video naar ChatGPT en de API",
+  "kind": "news",
+  "rood": [
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T17:54:19",
+  "slug": "",
+  "title": "Technologische singulariteit: techbazen zeggen dat het begonnen is",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T17:54:48",
+  "slug": "",
+  "title": "ChatGPT bedrijfsvermelding: zo zorg je dat je zaak genoemd wordt",
+  "kind": "evergreen",
+  "rood": [
+   "S6",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T17:55:05",
+  "slug": "",
+  "title": "Technologische singulariteit: eerst zien, dan geloven",
+  "kind": "column",
+  "rood": [
+   "S5",
+   "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-18T17:55:16",
+  "slug": "",
+  "title": "Technologische singulariteit: eerst zien, dan geloven",
+  "kind": "column",
+  "rood": [
+   "S5",
+   "S6"
   ],
   "andere_fouten": 0,
   "stand": "meten"

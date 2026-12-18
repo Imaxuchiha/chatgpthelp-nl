@@ -1,0 +1,70 @@
+{
+ "keyword": "chatgpt bedrijfsvermelding",
+ "seo_title": "ChatGPT bedrijfsvermelding: zo zet je je zaak erin",
+ "title": "ChatGPT bedrijfsvermelding: zo zorg je dat je zaak genoemd wordt",
+ "meta": "Leer hoe je een ChatGPT bedrijfsvermelding regelt, wat ChatGPT over je bedrijf zegt en hoe je fouten laat corrigeren. Concrete stappen en een…",
+ "category": "uitleg",
+ "tags": [
+  "chatgpt",
+  "bedrijfsvermelding",
+  "online vindbaarheid",
+  "lokale seo",
+  "openai"
+ ],
+ "intro": "Steeds meer mensen vragen ChatGPT naar een kapper, loodgieter of boekhouder in de buurt. Wat het model dan zegt, komt uit wat het eerder over je zaak heeft gelezen. Een goede bedrijfsvermelding helpt om daar correct en herkenbaar in te staan.",
+ "takeaways": [
+  "ChatGPT heeft geen aparte bedrijvengids waar je je zaak kunt aanmelden.",
+  "Je vermelding ontstaat uit openbare bronnen zoals je website, Google Bedrijfsprofiel en registers.",
+  "Je kunt ChatGPT vragen wat het over je bedrijf weet en fouten laten corrigeren.",
+  "Consistente naam, adres en contactgegevens op al die plekken wegen het zwaarst."
+ ],
+ "sections": [
+  {
+   "heading": "Wat een ChatGPT bedrijfsvermelding precies is",
+   "body": "Er bestaat geen formulier bij OpenAI waar je je bedrijf invult. ChatGPT bouwt zijn beeld van jouw zaak op uit tekst die het tijdens training en via zoekopdrachten tegenkomt. Denk aan je eigen website, je Google Bedrijfsprofiel, de Kamer van Koophandel, branchegidsen en nieuwsartikelen.\n\nDie vermelding is dus een optelsom van wat er online over je staat. Staat je oude adres nog op een verouderde pagina, dan kan dat doorwerken in een antwoord. ChatGPT geeft bovendien geen garantie dat je genoemd wordt. Het model kiest wat relevant lijkt voor de vraag.\n\nBelangrijk om te weten: ChatGPT is geen register en geen keurmerk. Het is een taalmodel dat samenvat. Je kunt het niet dwingen om je zaak te noemen, wel kun je de bronnen waar het uit put netjes maken."
+  },
+  {
+   "heading": "Waar ChatGPT zijn informatie vandaan haalt",
+   "body": "De basis is trainingsdata: alles wat tot een bepaald moment openbaar op het web stond. Daarnaast kan ChatGPT bij het beantwoorden van een vraag live het web doorzoeken. Dan wegen actuele pagina's zwaarder dan oude tekst.\n\nVoor Nederlandse bedrijven zijn een paar bronnen het meest bepalend. Je eigen website met duidelijke contactgegevens. Je Google Bedrijfsprofiel met openingstijden en plaats. Je inschrijving bij de Kamer van Koophandel. En vermeldingen in branchegidsen of lokale media.\n\nHet helpt om op al die plekken dezelfde naam, hetzelfde adres en hetzelfde telefoonnummer te gebruiken. Kleine verschillen, zoals een afwijkende schrijfwijze van je straat, maken het model onzeker. Consistentie is saai maar effectief."
+  },
+  {
+   "heading": "Stappenplan om je vermelding op orde te brengen",
+   "body": "Begin met een controle. Vraag ChatGPT wat het over je bedrijf weet. Noteer welke feiten kloppen en welke niet. Dat geeft je een lijstje om te corrigeren.\n\nWerk daarna je eigen website bij. Zet je bedrijfsnaam, adres, telefoonnummer en e-mail in de footer van elke pagina. Voeg een duidelijke omschrijving toe van wat je doet en voor wie. Een aparte contactpagina met een kaart helpt ook.\n\nControleer je Google Bedrijfsprofiel en je KvK-gegevens. Vul openingstijden en diensten in en vraag klanten om reviews. Los afwijkende gegevens in branchegidsen op. Verwijder oude pagina's of laat ze doorverwijzen naar de juiste plek.\n\nSluit af met een hercontrole. Stel dezelfde vraag opnieuw aan ChatGPT en kijk of het antwoord is bijgesteld. Soms duurt het even voordat nieuwe informatie meeweegt."
+  },
+  {
+   "heading": "Voorbeeldprompt om je vermelding te testen",
+   "body": "Gebruik deze prompt letterlijk om te zien wat ChatGPT over je zaak zegt. Vul je eigen gegevens in op de plekken tussen haakjes.\n\n\"Wat weet je over [bedrijfsnaam], gevestigd in [plaats]? Noem alleen feiten die je kunt onderbouwen met openbare bronnen. Geef per feit de bron. Staat er niets betrouwbaars over dit bedrijf in je informatie, zeg dat dan expliciet.\"\n\nVraag daarna om een correctie. Bijvoorbeeld: \"Hier is de juiste informatie: [adres, diensten, openingstijden]. Welke bronnen zouden moeten veranderen zodat dit klopt?\" Zo krijg je een concreet actielijstje."
+  },
+  {
+   "heading": "Wat je niet kunt regelen via ChatGPT",
+   "body": "Je kunt ChatGPT niet vragen om je voortaan altijd te noemen. Het model kiest per vraag wat past. Ook een betaald abonnement geeft geen voorrang in antwoorden.\n\nEr is geen officiële manier om een vermelding te claimen of te bewerken. Correcties lopen via de bronnen die het model leest. Denk dus aan je website en externe profielen, niet aan een knop in ChatGPT.\n\nBlijf daarnaast opletten met vertrouwelijke gegevens. Zet geen klantnamen of interne cijfers in prompts. Gebruik alleen informatie die je ook openbaar zou durven delen."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse ondernemers betekent dit dat je online vindbaarheid via ChatGPT grotendeels samenvalt met gewone lokale vindbaarheid. Een kloppend Google Bedrijfsprofiel, een actuele KvK-inschrijving en een nette website doen het meeste werk. Wie in de zorg, bouw of horeca zit, merkt dat klanten steeds vaker eerst een AI-assistent vragen om een aanbeveling in de buurt.",
+ "faq": [
+  {
+   "q": "Kan ik mijn bedrijf aanmelden bij ChatGPT?",
+   "a": "Nee, OpenAI heeft geen bedrijvengids waar je je zaak kunt inschrijven. Je vermelding komt voort uit openbare bronnen die het model leest."
+  },
+  {
+   "q": "Hoe zorg ik dat ChatGPT mijn bedrijf noemt?",
+   "a": "Zorg voor consistente en actuele gegevens op je website, je Google Bedrijfsprofiel en in registers. Garantie op een vermelding krijg je niet."
+  },
+  {
+   "q": "Wat als ChatGPT fouten over mijn bedrijf geeft?",
+   "a": "Vraag eerst welke bronnen het gebruikt. Corrigeer die bronnen zelf, zoals je website of een gids, en test daarna opnieuw."
+  },
+  {
+   "q": "Werkt een ChatGPT-abonnement als betaalde vermelding?",
+   "a": "Nee, een abonnement geeft geen voorrang in antwoorden. Het model kiest per vraag wat relevant is."
+  }
+ ],
+ "slug": "chatgpt-bedrijfsvermelding-zo-zorg-je-dat-je-zaak-genoemd-wordt",
+ "kind": "evergreen",
+ "date": "2026-12-18",
+ "published": "2026-12-18T17:53",
+ "sources": [],
+ "path": "/uitleg/chatgpt-bedrijfsvermelding-zo-zorg-je-dat-je-zaak-genoemd-wordt/",
+ "og": "/img/og/chatgpt-bedrijfsvermelding-zo-zorg-je-dat-je-zaak-genoemd-wordt.png",
+ "seed": "ChatGPT bedrijfsvermelding"
+}

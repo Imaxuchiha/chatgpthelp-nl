@@ -1,0 +1,74 @@
+{
+ "keyword": "gemini titanium",
+ "seo_title": "Gemini Titanium: Google's AI voor cyberdefensie",
+ "title": "Gemini Titanium: Google's nieuwe AI voor cyberdefensie",
+ "meta": "Gemini Titanium is Google's nieuwe AI-model voor cyberdefensie. Lees wat het doet, waar het beschikbaar is en wat dit betekent voor bedrijven in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "gemini titanium",
+  "google",
+  "deepmind",
+  "cyberdefensie",
+  "ai",
+  "beveiliging"
+ ],
+ "intro": "Google DeepMind heeft Gemini Titanium aangekondigd, een AI-model dat is gericht op cyberdefensie. Het model moet organisaties helpen bij het detecteren en afweren van digitale aanvallen. De aankondiging komt op het moment dat cyberdreigingen toenemen en bedrijven worstelen met het vinden van voldoende beveiligingsexpertise.",
+ "takeaways": [
+  "Gemini Titanium is een nieuw AI-model van Google DeepMind voor cyberdefensie.",
+  "Het model is ontworpen om digitale aanvallen sneller te detecteren en te analyseren.",
+  "Google positioneert het model als hulpmiddel voor beveiligingsteams, niet als vervanging.",
+  "Beschikbaarheid en prijsstelling voor Nederlandse klanten zijn nog niet bekend."
+ ],
+ "sections": [
+  {
+   "heading": "Wat is Gemini Titanium?",
+   "body": "Gemini Titanium is een gespecialiseerd AI-model dat Google DeepMind heeft ontwikkeld voor taken op het gebied van cyberbeveiliging. Het bouwt voort op de Gemini-familie en is getraind op beveiligingsdata. Het model moet patronen in netwerkverkeer herkennen en afwijkend gedrag signaleren.\n\nVolgens Google DeepMind is het model bedoeld om beveiligingsteams te ondersteunen bij het analyseren van incidenten. Het kan grote hoeveelheden logdata verwerken en verdachte activiteiten markeren. De focus ligt op het versnellen van de reactie op aanvallen.\n\nHet model is geen volledig autonome beveiligingsoplossing. Google benadrukt dat menselijke experts de uiteindelijke beslissingen nemen. Gemini Titanium fungeert als een hulpmiddel dat informatie prioriteert en context biedt."
+  },
+  {
+   "heading": "Waarom dit relevant is",
+   "body": "Cyberaanvallen worden complexer en frequenter. Organisaties kampen met een tekort aan beveiligingsexperts. AI kan helpen om de werkdruk te verlagen door routinetaken over te nemen.\n\nGoogle positioneert Gemini Titanium als een manier om de reactietijd te verkorten. Het model kan bijvoorbeeld wijzen op ongebruikelijke inlogpogingen of datatransfers. Beveiligers kunnen zich richten op de meest urgente meldingen.\n\nDe aankondiging past in een bredere trend waarbij AI-bedrijven zich richten op cybersecurity. Concurrenten zoals Microsoft en OpenAI werken ook aan vergelijkbare toepassingen. De markt voor AI-ondersteunde beveiliging groeit snel."
+  },
+  {
+   "heading": "Beschikbaarheid en prijs",
+   "body": "Google heeft nog geen details vrijgegeven over de beschikbaarheid van Gemini Titanium. Het is niet duidelijk of het model via Google Cloud wordt aangeboden of als aparte dienst. Ook de prijsstelling is nog onbekend.\n\nVoor Nederlandse bedrijven betekent dit dat ze voorlopig niet kunnen inschatten wat de kosten zijn. Google zal naar verwachting eerst een beperkte groep klanten toegang geven. Daarna volgt mogelijk een bredere uitrol.\n\nHet is ook de vraag of het model voldoet aan Europese regelgeving, zoals de AI Act. Google heeft daar nog niets over gezegd. Bedrijven die het willen gebruiken, moeten rekening houden met compliance-eisen."
+  },
+  {
+   "heading": "Wat betekent dit voor Nederland?",
+   "body": "Nederlandse organisaties hebben te maken met toenemende cyberdreigingen. Vooral mkb-bedrijven hebben vaak beperkte beveiligingscapaciteit. Een AI-model dat helpt bij detectie kan waardevol zijn.\n\nToch is voorzichtigheid geboden. AI-systemen kunnen fouten maken en vereisen menselijke controle. Beveiligingsteams moeten de aanbevelingen van het model kunnen interpreteren. Zonder goede training kan een AI-tool eerder verwarring scheppen.\n\nDe komst van Gemini Titanium kan de concurrentie op de Nederlandse markt aanwakkeren. Aanbieders van beveiligingssoftware zullen hun eigen AI-functionaliteit benadrukken. Voor klanten kan dat leiden tot meer keuze en mogelijk lagere prijzen."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse bedrijven en overheden is Gemini Titanium voorlopig nog niet beschikbaar. Google heeft geen releasedatum genoemd. Zodra het model beschikbaar komt, moeten organisaties beoordelen of het past binnen hun beveiligingsbeleid en voldoet aan Europese eisen. De AI Act stelt eisen aan hoogrisico-AI-systemen, waaronder bepaalde beveiligingstoepassingen. Het is verstandig om nu al na te denken over hoe AI in de beveiligingsstrategie past.",
+ "faq": [
+  {
+   "q": "Wat is Gemini Titanium?",
+   "a": "Gemini Titanium is een AI-model van Google DeepMind dat is ontworpen voor cyberdefensie. Het helpt beveiligingsteams bij het detecteren en analyseren van digitale aanvallen."
+  },
+  {
+   "q": "Wanneer is Gemini Titanium beschikbaar in Nederland?",
+   "a": "Google heeft nog geen releasedatum bekendgemaakt. Het is ook niet duidelijk of het model via Google Cloud wordt aangeboden."
+  },
+  {
+   "q": "Wat kost Gemini Titanium?",
+   "a": "De prijsstelling is nog niet bekend. Google heeft geen informatie gegeven over de kosten of het verdienmodel."
+  }
+ ],
+ "slug": "gemini-titanium-google-s-nieuwe-ai-voor-cyberdefensie",
+ "kind": "news",
+ "date": "2026-12-18",
+ "published": "2026-12-18T17:53",
+ "sources": [
+  {
+   "name": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+  },
+  {
+   "name": "Google (The Keyword)",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  }
+ ],
+ "path": "/nieuws/gemini-titanium-google-s-nieuwe-ai-voor-cyberdefensie/",
+ "og": "/img/og/gemini-titanium-google-s-nieuwe-ai-voor-cyberdefensie.png",
+ "take": "Een model dat aanvallen moet afvangen, daar krijg je pas waarde uit als je eigen logging en meldingen op orde zijn. Bij advertentieaccounts zie ik dat probleem vaak: een schijnbare daling blijkt een meetfout, en dan optimaliseert de AI vol overtuiging de verkeerde kant op. Laat Google eerst bewijzen dat dit in de praktijk klopt, voordat ik er vertrouwen of budget op zet."
+}
