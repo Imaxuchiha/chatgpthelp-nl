@@ -1,37 +1,5 @@
 {
  "seen": {
-  "5a4d849559": {
-   "at": "2026-09-20T11:52:09.170543",
-   "why": "poort"
-  },
-  "b07baf65d3": {
-   "at": "2026-09-20T11:52:09.170543",
-   "why": "ok"
-  },
-  "607ffaad2d": {
-   "at": "2026-09-20T11:53:09.170543",
-   "why": "poort"
-  },
-  "fd93cc7ddf": {
-   "at": "2026-09-20T11:53:09.170543",
-   "why": "ok"
-  },
-  "6cd029fa2f": {
-   "at": "2026-09-20T11:54:09.170543",
-   "why": "high-risk"
-  },
-  "66fb6faf12": {
-   "at": "2026-09-20T11:54:09.170543",
-   "why": "poort"
-  },
-  "7604036275": {
-   "at": "2026-09-20T11:54:09.170543",
-   "why": "poort"
-  },
-  "373f3d22cf": {
-   "at": "2026-09-20T11:54:09.170543",
-   "why": "ok"
-  },
   "b8d5da45fa": {
    "at": "2026-09-20T16:50:09.914604",
    "why": "poort"
@@ -3675,12 +3643,29 @@
   "d714817ae2": {
    "at": "2026-12-19T10:26:07.599068",
    "why": "ok"
+  },
+  "f1c7e56b96": {
+   "at": "2026-12-19T17:01:20.003191",
+   "why": "ok"
+  },
+  "6971c9a03c": {
+   "at": "2026-12-19T17:02:20.003191",
+   "why": "poort"
+  },
+  "7b0c8c499e": {
+   "at": "2026-12-19T17:02:20.003191",
+   "why": "poort"
+  },
+  "c7554e30fa": {
+   "at": "2026-12-19T17:02:20.003191",
+   "why": "ok"
+  },
+  "3a5199a68e": {
+   "at": "2026-12-19T17:03:20.003191",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Vijf AI safety-sessies op TechCrunch Disrupt 2026",
-  "AI krijgt de leiding over ruimtevaartuig van AstroForge",
-  "GPT-6 Sol en Luna: OpenAI kondigt twee nieuwe modellen aan",
   "Meta geeft toe: Muse lijkt bewust op OpenClaw",
   "OpenAI lanceert GPT-6 Sol en Luna: goedkoper en minder fouten",
   "Prompt caching in GPT-6: sneller en goedkoper werken",
@@ -4277,6 +4262,9 @@
   "Kerstman in ChatGPT is terug, maar niet iedereen is blij",
   "AI beveiliging risico: investeerder Casado vreest geen ramp",
   "ChatGPT Skydive: spraakbesturing nu ook op Windows",
-  "ChatGPT krijgt live video chat: je camera delen met de chatbot"
+  "ChatGPT krijgt live video chat: je camera delen met de chatbot",
+  "Grok zelfdoding: familie klaagt Musk en SpaceX aan",
+  "YouTube Music toont nu AI-muziek, maar mist belangrijke functie",
+  "Meta gebruikt gesprekken met AI-bot Muse voor advertenties op Instagram"
  ]
 }
