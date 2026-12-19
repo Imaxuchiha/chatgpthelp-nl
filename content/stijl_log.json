@@ -1,99 +1,5 @@
 [
  {
-  "at": "2026-10-25T09:33:10",
-  "slug": "",
-  "title": "AI-projecten mislukt: TechCrunch houdt een lijst bij",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S11",
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T09:33:20",
-  "slug": "",
-  "title": "Google DeepMind maakt wereldkaart van bostypes per 10 meter",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T09:33:55",
-  "slug": "",
-  "title": "AI-week 43: DeepSeek haalt 15 miljard op en Claude Duet opent wachtlijst",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T16:02:19",
-  "slug": "",
-  "title": "AI wearables in één overzicht: van Muse Charm tot Bee en Friend",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T16:02:27",
-  "slug": "",
-  "title": "r/opensource bant ai-projecten en niet-Engelstaligen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S11"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T16:02:37",
-  "slug": "",
-  "title": "Google AI zoeken verandert de krantenwereld: wat merkt Nederland?",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-25T16:02:50",
-  "slug": "",
-  "title": "AI serving harness: de laag om het model wordt de voorsprong",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-25T16:03:12",
   "slug": "",
   "title": "AI-week 43: geld voor DeepSeek, agent-apps en AI-wearables",
@@ -6407,6 +6313,94 @@
   "kind": "column",
   "rood": [
    "S5",
+   "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:24:17",
+  "slug": "",
+  "title": "AI beveiliging risico: investeerder Casado vreest geen ramp",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:24:23",
+  "slug": "",
+  "title": "ChatGPT Skydive: spraakbesturing nu ook op Windows",
+  "kind": "news",
+  "rood": [
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:24:29",
+  "slug": "",
+  "title": "EFF wil AI uitzetten in Google zoeken mogelijk maken",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:24:35",
+  "slug": "",
+  "title": "Anthropic wil ai-ontwikkeling remmen, beleggers mikken op groei",
+  "kind": "news",
+  "rood": [
+   "S8"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:24:41",
+  "slug": "",
+  "title": "ChatGPT krijgt live video chat: je camera delen met de chatbot",
+  "kind": "news",
+  "rood": [
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:25:18",
+  "slug": "",
+  "title": "Higgsfield: veel modellen onder één dak, maar let op de kosten",
+  "kind": "column",
+  "rood": [
+   "S10",
+   "S11",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-19T10:25:38",
+  "slug": "",
+  "title": "ChatGPT live video: leuke gimmick, maar dit koop ik niet",
+  "kind": "column",
+  "rood": [
+   "S10",
    "S6"
   ],
   "andere_fouten": 0,

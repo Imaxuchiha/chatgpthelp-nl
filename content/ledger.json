@@ -1,17 +1,5 @@
 {
  "seen": {
-  "0d9f27f5ae": {
-   "at": "2026-09-19T20:33:38.188897",
-   "why": "ok"
-  },
-  "0080ce44a5": {
-   "at": "2026-09-19T20:34:38.188897",
-   "why": "ok"
-  },
-  "86ab101ea2": {
-   "at": "2026-09-19T20:35:38.188897",
-   "why": "ok"
-  },
   "5a4d849559": {
    "at": "2026-09-20T11:52:09.170543",
    "why": "poort"
@@ -3667,12 +3655,29 @@
   "aa1fb77ec3": {
    "at": "2026-12-18T21:29:47.721600",
    "why": "ok"
+  },
+  "5d21ce2fab": {
+   "at": "2026-12-19T10:24:07.599068",
+   "why": "ok"
+  },
+  "2fe628f83e": {
+   "at": "2026-12-19T10:25:07.599068",
+   "why": "ok"
+  },
+  "7df8069ab8": {
+   "at": "2026-12-19T10:26:07.599068",
+   "why": "poort"
+  },
+  "3b71120326": {
+   "at": "2026-12-19T10:26:07.599068",
+   "why": "poort"
+  },
+  "d714817ae2": {
+   "at": "2026-12-19T10:26:07.599068",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI winkelen: Apple-topman Ron Johnson zet vraagtekens",
-  "OpenAI Academy breidt uit met nieuwe leerroutes voor werk en studie",
-  "Meta Muse verbod: AI-shopassistent weg bij Amazon",
   "Vijf AI safety-sessies op TechCrunch Disrupt 2026",
   "AI krijgt de leiding over ruimtevaartuig van AstroForge",
   "GPT-6 Sol en Luna: OpenAI kondigt twee nieuwe modellen aan",
@@ -4269,6 +4274,9 @@
   "Technologische singulariteit: techbazen zeggen dat het begonnen is",
   "ChatGPT Intelligent UI: hoe OpenAI antwoorden zelf laat renderen",
   "Gamestudio Paradox verplicht medewerkers tot gebruik van AI",
-  "Kerstman in ChatGPT is terug, maar niet iedereen is blij"
+  "Kerstman in ChatGPT is terug, maar niet iedereen is blij",
+  "AI beveiliging risico: investeerder Casado vreest geen ramp",
+  "ChatGPT Skydive: spraakbesturing nu ook op Windows",
+  "ChatGPT krijgt live video chat: je camera delen met de chatbot"
  ]
 }

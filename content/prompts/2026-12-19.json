@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: garagefactuur laten uitlezen en checken",
+ "situation": "Je auto is net terug van de garage en je wilt weten of elke regel op de factuur logisch is. Zo zie je snel of je moet bellen of gewoon betalen.",
+ "prompt": "Je bent een ervaren automonteur met kennis van Nederlandse garages en onderhoudscontracten. Ik heb hieronder de factuur van mijn garage geplakt. Mijn auto is een [MERK EN MODEL, BOUWJAAR] met [KILOMETERSTAND] km op de teller. De klus was: [OMSCHRIJVING KLUS, BIJVOORBEELD APK EN ONDERHOUD]. Hier is de factuur: [PLAK DE FACTUURTEKST OF REGELS]. Loop elke regel na en geef per regel aan: wat het onderdeel of de handeling is, of het past bij deze klus en kilometerstand, en of het tarief redelijk lijkt. Zet eventuele twijfels in een aparte lijst met vragen die ik aan de garage kan stellen. Sluit af met een korte conclusie: betalen, eerst bellen, of een second opinion vragen. Gebruik gewone taal en houd het overzichtelijk.",
+ "tip": "Voeg de kilometerstand van de vorige beurt toe, dan kan ChatGPT onderhoudsintervallen beter beoordelen.",
+ "tags": [
+  "auto",
+  "factuur",
+  "onderhoud",
+  "geld"
+ ],
+ "date": "2026-12-19",
+ "slug": "prompt-garagefactuur-laten-uitlezen-en-checken",
+ "path": "/prompts/2026-12-19-prompt-garagefactuur-laten-uitlezen-en-checken/"
+}

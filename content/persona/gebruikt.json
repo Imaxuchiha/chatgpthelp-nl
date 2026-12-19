@@ -45,12 +45,16 @@
   "linkedin-klonk-als-ai",
   "claude-code-abonnement",
   "Les cookiebanner-brak-conversies",
-  "Les budget-verhogen-niets"
+  "Les budget-verhogen-niets",
+  "Les sora-tekst-in-beeld",
+  "Les budget-verhogen-niets",
+  "Les hersync-wist-labels"
  ],
  "tools": [
   "Claude Code (Anthropic)",
   "DeepSeek (API)",
-  "ChatGPT Pro (OpenAI)"
+  "ChatGPT Pro (OpenAI)",
+  "Higgsfield"
  ],
  "columns": [
   "niet-snoeien-op-gevoel-je-beste-producten-verkopen-later",
@@ -74,6 +78,7 @@
   "deepseek-denken-uitzetten-lost-lege-antwoorden-op",
   "ai-agenten-falen-bij-dagelijkse-taken-maar-dat-wist-ik-al",
   "claude-code-abonnement-zo-bespaar-je-op-api-kosten",
-  "ai-klantenservice-chatbots-waarom-ik-er-niet-in-geloof"
+  "ai-klantenservice-chatbots-waarom-ik-er-niet-in-geloof",
+  "chatgpt-live-video-leuke-gimmick-maar-dit-koop-ik-niet"
  ]
 }
