@@ -49,7 +49,8 @@
   "Les sora-tekst-in-beeld",
   "Les budget-verhogen-niets",
   "Les hersync-wist-labels",
-  "elevenlabs-opgezegd"
+  "elevenlabs-opgezegd",
+  "budget-knoppen-mens"
  ],
  "tools": [
   "Claude Code (Anthropic)",
@@ -80,6 +81,7 @@
   "ai-agenten-falen-bij-dagelijkse-taken-maar-dat-wist-ik-al",
   "claude-code-abonnement-zo-bespaar-je-op-api-kosten",
   "ai-klantenservice-chatbots-waarom-ik-er-niet-in-geloof",
-  "chatgpt-live-video-leuke-gimmick-maar-dit-koop-ik-niet"
+  "chatgpt-live-video-leuke-gimmick-maar-dit-koop-ik-niet",
+  "ai-agent-budgetten-mijn-harde-grens-bij-de-geldknop"
  ]
 }

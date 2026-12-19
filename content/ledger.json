@@ -1,25 +1,5 @@
 {
  "seen": {
-  "b8d5da45fa": {
-   "at": "2026-09-20T16:50:09.914604",
-   "why": "poort"
-  },
-  "58800dcf9f": {
-   "at": "2026-09-20T16:50:09.914604",
-   "why": "high-risk"
-  },
-  "1e8dff1956": {
-   "at": "2026-09-20T16:50:09.914604",
-   "why": "ok"
-  },
-  "d6d9aec5a8": {
-   "at": "2026-09-20T16:51:09.914604",
-   "why": "ok"
-  },
-  "b12f4df503": {
-   "at": "2026-09-20T16:52:09.914604",
-   "why": "ok"
-  },
   "60dfeba445": {
    "at": "2026-09-20T20:42:33.246024",
    "why": "poort"
@@ -3663,12 +3643,33 @@
   "3a5199a68e": {
    "at": "2026-12-19T17:03:20.003191",
    "why": "ok"
+  },
+  "cfe66f116c": {
+   "at": "2026-12-19T20:44:23.997494",
+   "why": "ok"
+  },
+  "151016fa25": {
+   "at": "2026-12-19T20:45:23.997494",
+   "why": "ok"
+  },
+  "62ac0a4ffa": {
+   "at": "2026-12-19T20:46:23.997494",
+   "why": "poort"
+  },
+  "e6d959b1ae": {
+   "at": "2026-12-19T20:46:23.997494",
+   "why": "poort"
+  },
+  "1d8802d127": {
+   "at": "2026-12-19T20:46:23.997494",
+   "why": "high-risk"
+  },
+  "82e2ef08ec": {
+   "at": "2026-12-19T20:46:23.997494",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Meta geeft toe: Muse lijkt bewust op OpenClaw",
-  "OpenAI lanceert GPT-6 Sol en Luna: goedkoper en minder fouten",
-  "Prompt caching in GPT-6: sneller en goedkoper werken",
   "AI overheid voorbereiding: Griekse premier waarschuwt",
   "GPT-6 Astra halveert tijd en kosten van AI-onderzoek bij Parallel",
   "OpenAI Academy bestaat twee jaar: gratis AI-lessen voor iedereen",
@@ -4265,6 +4266,9 @@
   "ChatGPT krijgt live video chat: je camera delen met de chatbot",
   "Grok zelfdoding: familie klaagt Musk en SpaceX aan",
   "YouTube Music toont nu AI-muziek, maar mist belangrijke functie",
-  "Meta gebruikt gesprekken met AI-bot Muse voor advertenties op Instagram"
+  "Meta gebruikt gesprekken met AI-bot Muse voor advertenties op Instagram",
+  "India wil sociale media-algoritmes voor kinderen uitschakelen",
+  "Neel Nanda stopt bij Google DeepMind en waarschuwt voor AI-incident",
+  "ChatGPT voor kleine bedrijven: vermogensbeheerder automatiseert papierwerk"
  ]
 }
