@@ -1,77 +1,5 @@
 [
  {
-  "at": "2026-10-27T10:09:49",
-  "slug": "",
-  "title": "GPT 6.1 Terra klinkt leuk, maar ik geloof het pas als ik het zie",
-  "kind": "column",
-  "rood": [],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T10:10:04",
-  "slug": "",
-  "title": "GPT 6.1 Terra klinkt leuk, maar ik geloof het pas als ik het zie",
-  "kind": "column",
-  "rood": [
-   "S10"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T17:50:02",
-  "slug": "",
-  "title": "Engels praten tegen AI-modellen is verreweg het goedkoopst",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T17:50:13",
-  "slug": "",
-  "title": "AI-gesprekken op Android terugvinden: dit kunnen speurders nu",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S4",
-   "S5",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T17:50:22",
-  "slug": "",
-  "title": "Firefox Smart Window vult formulieren in met gegevens uit je tabs",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T17:50:53",
-  "slug": "",
-  "title": "Engels typen tegen AI is gewoon goedkoper. Zo zit dat",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S5"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-27T17:51:04",
   "slug": "",
   "title": "Engels typen tegen AI is gewoon goedkoper. Zo zit dat",
@@ -6393,6 +6321,84 @@
   "rood": [
    "S10",
    "S6"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T20:57:17",
+  "slug": "",
+  "title": "AI en belastinginkomsten: overheid kan straks geld mislopen",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T20:57:29",
+  "slug": "",
+  "title": "Chalamet sluit SNL af met oproep om AI-guardrails",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T20:57:33",
+  "slug": "",
+  "title": "Anthropic zet zijwieltjes op Claude Opus voor veiliger AI-onderzoek",
+  "kind": "news",
+  "rood": [
+   "S8"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T20:57:39",
+  "slug": "",
+  "title": "OpenAI claimt oplossing van nieuw millenniumprijs-probleem",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T20:57:46",
+  "slug": "",
+  "title": "Qodo reviewt code sneller met GPT-5.6 en gebruikt minder tokens",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T20:58:01",
+  "slug": "",
+  "title": "AI-week 51: Gemini Helium, snellere codereviews en AI-guardrails",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8"
   ],
   "andere_fouten": 1,
   "stand": "meten"

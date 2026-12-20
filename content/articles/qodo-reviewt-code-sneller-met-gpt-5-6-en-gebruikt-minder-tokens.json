@@ -1,0 +1,69 @@
+{
+ "keyword": "qodo code review gpt-5.6",
+ "seo_title": "Qodo code review met GPT-5.6: sneller en minder tokens",
+ "title": "Qodo reviewt code sneller met GPT-5.6 en gebruikt minder tokens",
+ "meta": "Qodo reviewt code 1,5 keer sneller met GPT-5.6 en 50% minder tokens. Lees wat OpenAI meldt en wat dit betekent voor ontwikkelteams in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "gpt-5.6",
+  "gpt-6",
+  "code review",
+  "qodo",
+  "ontwikkelaars"
+ ],
+ "intro": "Qodo, een tool die code automatisch laat nakijken, werkt sneller sinds de komst van GPT-5.6. Volgens OpenAI gaan reviews 1,5 keer sneller en is het tokengebruik gehalveerd ten opzichte van GPT-5.5. GPT-6 zorgt er daarnaast voor dat gebruikers 20% vaker iets doen met gevonden bugs.",
+ "takeaways": [
+  "Qodo reviewt code 1,5 keer sneller met GPT-5.6 dan met GPT-5.5.",
+  "Het tokengebruik daalt met 50% bij dezelfde reviewtaak.",
+  "GPT-6 verhoogt het aandeel bugmeldingen waar gebruikers actie op ondernemen met 20%.",
+  "De cijfers komen uit een klantverhaal van OpenAI over Qodo."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Qodo met GPT-5.6 doet",
+   "body": "Qodo is een hulpmiddel dat code nakijkt voordat die naar de hoofdversie gaat. Ontwikkelaars laten het programma wijzigingen beoordelen en krijgen meldingen over fouten en risico's terug. Volgens OpenAI verloopt die controle met GPT-5.6 anderhalf keer sneller dan met GPT-5.5.\n\nDie snelheidswinst gaat samen met een flinke daling in het aantal tokens. Tokens zijn de eenheden waarmee een taalmodel tekst verwerkt, en ze bepalen een groot deel van de kosten. Qodo gebruikt volgens de cijfers de helft minder tokens voor dezelfde review.\n\nMinder tokens betekent lagere rekeningen bij de aanbieder van het model. Snellere reviews schelen ontwikkelaars wachttijd. Beide effecten tellen op wanneer een team dagelijks tientallen wijzigingen laat controleren."
+  },
+  {
+   "heading": "GPT-6 en de kwaliteit van bugmeldingen",
+   "body": "OpenAI noemt ook een effect van GPT-6. Het aandeel bugmeldingen waar gebruikers daadwerkelijk iets mee doen, ligt 20% hoger dan bij eerdere modellen. Dat gaat over de vraag of een gemelde fout echt een fout is en of iemand er werk van maakt.\n\nEen reviewtool die veel onterechte meldingen geeft, kost ontwikkelaars tijd. Ze moeten elke melding zelf nalopen. Een hoger aandeel bruikbare meldingen scheelt dat nawerk.\n\nOpenAI publiceert de cijfers in een klantverhaal over Qodo. Hoe de meting precies is opgezet, staat niet in de samenvatting. Ook is niet bekend over hoeveel projecten of hoeveel regels code het gaat."
+  },
+  {
+   "heading": "Wat dit betekent voor ontwikkelteams in Nederland",
+   "body": "Nederlandse teams die Qodo gebruiken, merken de winst vooral in de kosten en in de wachttijd. De prijs van tokens verschilt per model en wordt in dollars afgerekend. Een halvering van het tokengebruik drukt de maandfactuur, maar hoeveel euro's dat scheelt, hangt af van het aantal reviews en het gekozen model.\n\nSnellere reviews helpen bij korte doorlooptijden. Wie meerdere keren per dag code laat nakijken, merkt dat het antwoord eerder binnen is. Bij grotere wijzigingen kan de tijdwinst oplopen.\n\nEr is nog geen Nederlandse prijsinformatie bekend. Qodo en OpenAI hebben geen bedragen genoemd voor de Nederlandse markt. Bedrijven die willen rekenen, kunnen het beste hun eigen tokenverbruik vergelijken tussen GPT-5.5 en GPT-5.6."
+  },
+  {
+   "heading": "Wat nog niet bekend is",
+   "body": "De bron geeft geen releasedatum voor GPT-6 en noemt geen prijzen. Ook ontbreekt informatie over beschikbaarheid in de Europese Unie. Of Qodo de nieuwe modellen standaard aanzet, is niet vermeld.\n\nVoor teams die met gevoelige code werken, blijft de vraag waar de code wordt verwerkt. OpenAI zegt daar in dit klantverhaal niets over. Wie met persoonsgegevens of bedrijfsgeheimen werkt, moet dat zelf uitzoeken bij de leverancier."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse ontwikkelteams is de belangrijkste vraag of de kosten dalen zonder dat de kwaliteit van de meldingen achteruitgaat. Volgens OpenAI gebeurt dat bij Qodo: sneller reviewen, de helft minder tokens en 20% meer bruikbare bugmeldingen met GPT-6. Bedrijven die met gevoelige code werken, moeten zelf nagaan waar de code wordt verwerkt en of dat past bij hun afspraken over gegevensbescherming. Prijzen in euro's en beschikbaarheid in de EU zijn nog niet bekend.",
+ "faq": [
+  {
+   "q": "Wat is Qodo?",
+   "a": "Qodo is een tool die code automatisch laat nakijken op fouten en risico's. Ontwikkelaars gebruiken het voordat wijzigingen naar de hoofdversie gaan."
+  },
+  {
+   "q": "Hoeveel sneller is GPT-5.6 bij code review?",
+   "a": "Volgens OpenAI reviewt Qodo 1,5 keer sneller met GPT-5.6 dan met GPT-5.5. Het tokengebruik ligt 50% lager."
+  },
+  {
+   "q": "Wat betekent 20% meer bruikbare bugmeldingen?",
+   "a": "Bij GPT-6 doen gebruikers 20% vaker iets met een gevonden bug dan bij eerdere modellen. Dat scheelt tijd bij het nalopen van onterechte meldingen."
+  }
+ ],
+ "slug": "qodo-reviewt-code-sneller-met-gpt-5-6-en-gebruikt-minder-tokens",
+ "kind": "news",
+ "date": "2026-12-20",
+ "published": "2026-12-20T20:58",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo"
+  }
+ ],
+ "path": "/nieuws/qodo-reviewt-code-sneller-met-gpt-5-6-en-gebruikt-minder-tokens/",
+ "og": "/img/og/qodo-reviewt-code-sneller-met-gpt-5-6-en-gebruikt-minder-tokens.png",
+ "take": "Sneller reviewen en de helft minder tokens, dat zijn cijfers van OpenAI zelf en die wil ik eerst op mijn eigen code zien. Mijn regel voor AI-tekst geldt hier net zo hard: als de review als machine klinkt, klopt er iets niet. Ik lees liever een commentaar dat één echte bug aanwijst dan een lap die overal gelijk over wil hebben."
+}

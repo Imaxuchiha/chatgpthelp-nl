@@ -1,17 +1,5 @@
 {
  "seen": {
-  "125da7f7ed": {
-   "at": "2026-09-21T19:10:25.428272",
-   "why": "ok"
-  },
-  "d1749ba76a": {
-   "at": "2026-09-21T19:11:25.428272",
-   "why": "ok"
-  },
-  "4c9291d46e": {
-   "at": "2026-09-21T19:12:25.428272",
-   "why": "ok"
-  },
   "a7ca59844a": {
    "at": "2026-09-21T22:23:41.210297",
    "why": "ok"
@@ -3667,12 +3655,29 @@
   "42f62d9a91": {
    "at": "2026-12-20T17:19:38.055637",
    "why": "ok"
+  },
+  "19fc0649ab": {
+   "at": "2026-12-20T20:56:59.886548",
+   "why": "ok"
+  },
+  "ca4e492657": {
+   "at": "2026-12-20T20:57:59.886548",
+   "why": "ok"
+  },
+  "abb1d480e4": {
+   "at": "2026-12-20T20:58:59.886548",
+   "why": "poort"
+  },
+  "c42d354102": {
+   "at": "2026-12-20T20:58:59.886548",
+   "why": "poort"
+  },
+  "d0c14dbf5a": {
+   "at": "2026-12-20T20:58:59.886548",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "GPT-6 Astra juridisch: Harvey maakt sterkere concepten",
-  "Odido-hackers zeggen FBI te hebben gehackt: wat nu?",
-  "Meta Muse AI komt naar slimme bril en nieuwe wearable",
   "Australië boos: OpenAI AI krijgt toegang tot overheidswebsite",
   "YouTube AI-tools nemen bijna al het werk van makers over",
   "AI zonder fouten bouwen: TechCrunch Disrupt 2026",
@@ -4269,6 +4274,9 @@
   "Gemini Helium: Google's nieuwe lichte AI-model vervangt Gemini 4 Hydrogen",
   "OpenAI claimt oplossing voor vermoeden van Birch en Swinnerton-Dyer",
   "Gemini Decision 2: nieuw Google-model voor YouTube-aanbevelingen",
-  "Martin Casado bouwt eigen Westworld met AI en Grokbot"
+  "Martin Casado bouwt eigen Westworld met AI en Grokbot",
+  "AI en belastinginkomsten: overheid kan straks geld mislopen",
+  "Chalamet sluit SNL af met oproep om AI-guardrails",
+  "Qodo reviewt code sneller met GPT-5.6 en gebruikt minder tokens"
  ]
 }
