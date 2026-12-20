@@ -1,86 +1,5 @@
 [
  {
-  "at": "2026-10-26T21:59:35",
-  "slug": "",
-  "title": "GPT-6.1 Terra: OpenAI maakt computergebruik voor iedereen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-26T21:59:58",
-  "slug": "",
-  "title": "ChatGPT prompts in het Nederlands: zo krijg je betere antwoorden",
-  "kind": "evergreen",
-  "rood": [
-   "S10",
-   "S5",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T10:08:33",
-  "slug": "",
-  "title": "Greptile zet GPT-6 Astra in om bugs buiten codereview te vinden",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T10:08:43",
-  "slug": "",
-  "title": "Nederlandse overheid wil AI inzetten voor efficiëntie, invulling nog onbekend",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S11",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T10:08:55",
-  "slug": "",
-  "title": "OpenAI deelt wiskunderesultaten met academici",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T10:09:05",
-  "slug": "",
-  "title": "GPT-6.1 Sol helpt CodeRabbit bij security in complexe code",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-27T10:09:49",
   "slug": "",
   "title": "GPT 6.1 Terra klinkt leuk, maar ik geloof het pas als ik het zie",
@@ -6396,6 +6315,84 @@
    "S10",
    "S8",
    "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T17:17:46",
+  "slug": "",
+  "title": "Anthropic bouwt Rattle, een programmeertaal die AI-code controleert",
+  "kind": "news",
+  "rood": [
+   "S11",
+   "S8"
+  ],
+  "andere_fouten": 2,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T17:17:53",
+  "slug": "",
+  "title": "OpenAI claimt oplossing voor vermoeden van Birch en Swinnerton-Dyer",
+  "kind": "news",
+  "rood": [
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T17:17:58",
+  "slug": "",
+  "title": "Gemini Decision 2: nieuw Google-model voor YouTube-aanbevelingen",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T17:18:03",
+  "slug": "",
+  "title": "Apple werkt aan AI-agenten: Siri moet zelfstandig taken uitvoeren",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T17:18:10",
+  "slug": "",
+  "title": "Martin Casado bouwt eigen Westworld met AI en Grokbot",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S4",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T17:18:30",
+  "slug": "",
+  "title": "AI-week 51: Gemini Helium, ChatGPT live video en Grok-zaken",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6"
   ],
   "andere_fouten": 1,
   "stand": "meten"

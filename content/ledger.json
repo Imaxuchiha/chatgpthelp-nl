@@ -1,17 +1,5 @@
 {
  "seen": {
-  "94d0db2af4": {
-   "at": "2026-09-21T12:49:33.897407",
-   "why": "ok"
-  },
-  "fbef9683fb": {
-   "at": "2026-09-21T12:50:33.897407",
-   "why": "ok"
-  },
-  "2ff39cdd15": {
-   "at": "2026-09-21T12:51:33.897407",
-   "why": "ok"
-  },
   "125da7f7ed": {
    "at": "2026-09-21T19:10:25.428272",
    "why": "ok"
@@ -3659,12 +3647,29 @@
   "06d6426bd3": {
    "at": "2026-12-20T10:34:06.054279",
    "why": "ok"
+  },
+  "ef1624d9b1": {
+   "at": "2026-12-20T17:17:38.055637",
+   "why": "poort"
+  },
+  "2a21a71a05": {
+   "at": "2026-12-20T17:17:38.055637",
+   "why": "ok"
+  },
+  "fed22bd0ea": {
+   "at": "2026-12-20T17:18:38.055637",
+   "why": "ok"
+  },
+  "f29bb3140d": {
+   "at": "2026-12-20T17:19:38.055637",
+   "why": "poort"
+  },
+  "42f62d9a91": {
+   "at": "2026-12-20T17:19:38.055637",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "OpenAI geeft Oekraïne toegang tot Daybreak voor cyberverdediging",
-  "AI-websites lijken allemaal op elkaar en dat werkt averechts",
-  "OpenAI AI-agent Ringg lost tot 65% van klantvragen op",
   "GPT-6 Astra juridisch: Harvey maakt sterkere concepten",
   "Odido-hackers zeggen FBI te hebben gehackt: wat nu?",
   "Meta Muse AI komt naar slimme bril en nieuwe wearable",
@@ -4261,6 +4266,9 @@
   "ChatGPT voor kleine bedrijven: vermogensbeheerder automatiseert papierwerk",
   "AI luchtverkeersleiding FAA: verkeersleiders ontevreden over SMART",
   "Anthropic beperkt AI-onderzoek voor concurrenten",
-  "Gemini Helium: Google's nieuwe lichte AI-model vervangt Gemini 4 Hydrogen"
+  "Gemini Helium: Google's nieuwe lichte AI-model vervangt Gemini 4 Hydrogen",
+  "OpenAI claimt oplossing voor vermoeden van Birch en Swinnerton-Dyer",
+  "Gemini Decision 2: nieuw Google-model voor YouTube-aanbevelingen",
+  "Martin Casado bouwt eigen Westworld met AI en Grokbot"
  ]
 }

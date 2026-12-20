@@ -1,0 +1,68 @@
+{
+ "keyword": "openai wiskundeprobleem",
+ "seo_title": "OpenAI wiskundeprobleem: claim over Birch en Swinnerton-Dyer",
+ "title": "OpenAI claimt oplossing voor vermoeden van Birch en Swinnerton-Dyer",
+ "meta": "OpenAI zegt een van de zeven grootste wiskundeproblemen te hebben opgelost. Lees wat de claim inhoudt, waarom controle ontbreekt en wat dit betekent.",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "wiskunde",
+  "birch en swinnerton-dyer",
+  "ai-onderzoek",
+  "wetenschap"
+ ],
+ "intro": "OpenAI beweert het vermoeden van Birch en Swinnerton-Dyer te hebben opgelost. Dat is een van de zeven moeilijkste open wiskundeproblemen. De claim is nog niet onafhankelijk gecontroleerd.",
+ "takeaways": [
+  "OpenAI zegt het vermoeden van Birch en Swinnerton-Dyer te hebben bewezen.",
+  "Het probleem houdt wiskundigen al ongeveer zestig jaar bezig.",
+  "De oplossing is nog niet door onafhankelijke experts gecontroleerd.",
+  "Het gaat om een van de zeven Millennium Prize Problems."
+ ],
+ "sections": [
+  {
+   "heading": "Wat OpenAI claimt",
+   "body": "OpenAI stelt dat het een oplossing heeft gevonden voor het vermoeden van Birch en Swinnerton-Dyer. Dat vermoeden gaat over elliptische krommen en het verband met de zogenoemde L-functie. Het is een van de zeven Millennium Prize Problems, een lijst van grote open wiskundevragen. OpenAI heeft de claim naar buiten gebracht, maar heeft nog geen volledig bewijs gepubliceerd dat door vakgenoten is beoordeeld.\n\nHet vermoeden bestaat al sinds de jaren zestig. Wiskundigen proberen al die tijd te bewijzen dat de rang van een elliptische kromme gelijk is aan de orde van nul van de bijbehorende L-functie. Dat klinkt technisch, maar het raakt aan diepe vragen over getallen en vergelijkingen. Een oplossing zou een doorbraak zijn in de getaltheorie."
+  },
+  {
+   "heading": "Waarom controle ontbreekt",
+   "body": "De bewering is nog niet gecontroleerd door onafhankelijke wiskundigen. Bij grote wiskundige doorbraken is het gebruikelijk dat het bewijs eerst wordt gepubliceerd en daarna door experts wordt nagelopen. Dat kan maanden of jaren duren. Tot die tijd blijft het een claim van OpenAI.\n\nEr is ook geen officiële aankondiging van het Clay Mathematics Institute, de organisatie die de Millennium Prize Problems beheert. Dat instituut kent een prijs van één miljoen dollar toe aan een correcte oplossing. Zonder formele beoordeling blijft de status van de claim onzeker."
+  },
+  {
+   "heading": "Wat dit betekent voor AI en wiskunde",
+   "body": "Als de claim klopt, is het een opvallende stap voor AI in de wiskunde. OpenAI is niet de eerste die een groot probleem zegt te hebben opgelost. Eerder werden al claims gedaan over andere moeilijke vraagstukken, maar die bleken vaak omstreden of onvolledig. Deskundigen wijzen erop dat AI-systemen soms overtuigende maar foutieve bewijzen kunnen produceren.\n\nToch laat de aankondiging zien dat AI-bedrijven steeds serieuzer proberen bij te dragen aan fundamenteel onderzoek. Voor wiskundigen is de vraag of de methode van OpenAI navolgbaar en reproduceerbaar is. Dat is belangrijker dan de claim zelf."
+  },
+  {
+   "heading": "Reacties en vervolg",
+   "body": "Wiskundigen hebben nog niet officieel gereageerd op de claim. OpenAI heeft beloofd meer details te publiceren, maar een datum daarvoor is nog niet bekend. Zodra het bewijs openbaar is, zullen experts het naar verwachting grondig bestuderen.\n\nHet is dus nog te vroeg om te zeggen of het vermoeden echt is opgelost. De komende maanden moeten uitwijzen of de claim standhoudt."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse wiskundigen en AI-onderzoekers is deze claim relevant, maar nog geen reden voor feest. De Universiteit Leiden en het Centrum Wiskunde & Informatica houden zich bezig met getaltheorie en AI. Zij zullen de publicatie van OpenAI nauwlettend volgen. Als de oplossing klopt, kan dat de positie van AI in wetenschappelijk onderzoek versterken. Nederlandse studenten en onderzoekers kunnen er inspiratie uit halen, maar moeten eerst de officiële beoordeling afwachten.",
+ "faq": [
+  {
+   "q": "Wat is het vermoeden van Birch en Swinnerton-Dyer?",
+   "a": "Het is een wiskundig vermoeden over elliptische krommen en L-functies. Het voorspelt dat de rang van de kromme gelijk is aan de orde van nul van de L-functie."
+  },
+  {
+   "q": "Is de oplossing van OpenAI al gecontroleerd?",
+   "a": "Nee, de claim is nog niet onafhankelijk gecontroleerd. OpenAI heeft nog geen volledig bewijs gepubliceerd dat door vakgenoten is beoordeeld."
+  },
+  {
+   "q": "Wat betekent dit voor Nederland?",
+   "a": "Nederlandse wiskundigen en AI-onderzoekers volgen de ontwikkeling met interesse. De claim kan de rol van AI in fundamenteel onderzoek versterken, maar eerst moet de oplossing worden gecontroleerd."
+  }
+ ],
+ "slug": "openai-claimt-oplossing-voor-vermoeden-van-birch-en-swinnerton-dyer",
+ "kind": "news",
+ "date": "2026-12-20",
+ "published": "2026-12-20T17:17",
+ "sources": [
+  {
+   "name": "Bright",
+   "title": "OpenAI claimt een van de moeilijkste wiskundige problemen te hebben opgelost",
+   "url": "https://www.bright.nl/nieuws/2172288/openai-claimt-een-van-de-zeven-moeilijkste-wiskundige-problemen-te-hebben-opgelost.html"
+  }
+ ],
+ "path": "/nieuws/openai-claimt-oplossing-voor-vermoeden-van-birch-en-swinnerton-dyer/",
+ "og": "/img/og/openai-claimt-oplossing-voor-vermoeden-van-birch-en-swinnerton-dyer.png",
+ "take": "Een van de zeven grootste open wiskundeproblemen oplossen is een claim die je pas serieus neemt na onafhankelijke controle. OpenAI heeft nog niets laten zien dat een wiskundige kan natrekken, dus dit is voorlopig een persbericht met een grote kop. Ik geloof het zodra iemand anders het bewijs heeft doorgenomen, en tot die tijd is het gebakken lucht."
+}

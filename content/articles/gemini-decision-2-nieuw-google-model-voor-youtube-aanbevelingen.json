@@ -1,0 +1,69 @@
+{
+ "keyword": "gemini decision 2",
+ "seo_title": "Gemini Decision 2: nieuw Google-model voor YouTube",
+ "title": "Gemini Decision 2: nieuw Google-model voor YouTube-aanbevelingen",
+ "meta": "Google bracht Gemini Decision 2 uit. Lees wat het model doet, hoe het verschilt van gewone Gemini en wat het betekent voor YouTube in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "gemini",
+  "google",
+  "youtube",
+  "ai-modellen",
+  "aanbevelingen"
+ ],
+ "intro": "Google heeft afgelopen week Gemini Decision 2 uitgebracht. Het model werkt sneller dan Decision 1 en presteert beter bij veel context als invoer. Volgens Bright wordt het onder meer gebruikt om YouTube-aanbevelingen te verbeteren.",
+ "takeaways": [
+  "Gemini Decision 2 is afgelopen week door Google uitgebracht.",
+  "Het model werkt sneller dan het eerste model Decision 1.",
+  "Bij veel context als invoer presteert Decision 2 beter.",
+  "Google zet het model onder meer in voor YouTube-aanbevelingen."
+ ],
+ "sections": [
+  {
+   "heading": "Wat is Gemini Decision 2",
+   "body": "Gemini Decision 2 is een nieuw AI-model van Google. Het bouwt voort op Decision 1 en is sneller geworden. Volgens Bright werkt het vooral goed wanneer het heel veel context als invoer krijgt.\n\nGoogle gebruikt het model onder meer voor YouTube-aanbevelingen. Dat betekent dat het meewerkt aan welke video's je te zien krijgt. Het model is afgelopen week uitgebracht."
+  },
+  {
+   "heading": "Verschil met gewone Gemini",
+   "body": "Naast Decision 2 bestaat de gewone Gemini. Bright vraagt zich af wat het verschil is en waarvoor het nieuwe model dient. Het antwoord ligt in de naam: Decision 2 is gericht op het nemen van beslissingen.\n\nHet model krijgt veel context en moet daaruit een keuze maken. Denk aan het bepalen welke video past bij wat je eerder bekeek. De gewone Gemini is breder inzetbaar. Hoe groot het verschil precies is, maakt Bright niet concreet."
+  },
+  {
+   "heading": "Wat het betekent voor YouTube",
+   "body": "YouTube gebruikt AI om aanbevelingen te maken. Met Decision 2 kan Google sneller schakelen bij veel invoer. Of kijkers daar direct iets van merken, is nog niet bekend.\n\nGoogle heeft geen details gegeven over welke onderdelen van YouTube het model precies aanstuurt. Ook is niet duidelijk of alle gebruikers het al krijgen. Bright noemt alleen dat het model voor YouTube-aanbevelingen wordt gebruikt."
+  },
+  {
+   "heading": "Nog niet bekend",
+   "body": "Er zijn nog geen cijfers over snelheidswinst of kwaliteit. Google noemt geen prijs en geen releasedatum voor Nederland. Ook is onbekend of ontwikkelaars het model via een API kunnen gebruiken.\n\nWie wil weten of Decision 2 in de EU beschikbaar komt, moet wachten op meer informatie van Google. Voor nu blijft het bij de aankondiging en de inzet voor YouTube."
+  }
+ ],
+ "nl_angle": "Voor kijkers in Nederland verandert er op korte termijn weinig zichtbaars. YouTube-aanbevelingen worden al door AI gemaakt en Decision 2 is een update van dat proces. Makers van video's kunnen er indirect mee te maken krijgen, omdat het model bepaalt welke video's worden voorgesteld. Google heeft niet gezegd of het model in Nederland of de EU beschikbaar is. Ook een prijs of API-toegang is nog niet bekend.",
+ "faq": [
+  {
+   "q": "Wat is Gemini Decision 2?",
+   "a": "Een nieuw AI-model van Google dat sneller werkt dan Decision 1 en beter presteert bij veel context als invoer. Google gebruikt het onder meer voor YouTube-aanbevelingen."
+  },
+  {
+   "q": "Wat is het verschil tussen Gemini Decision 2 en gewone Gemini?",
+   "a": "Decision 2 is gericht op het nemen van beslissingen op basis van veel context. De gewone Gemini is breder inzetbaar. Bright maakt het verschil niet concreet."
+  },
+  {
+   "q": "Merken Nederlandse YouTube-gebruikers hier iets van?",
+   "a": "Dat is nog niet bekend. Google heeft niet gezegd welke onderdelen van YouTube het model precies aanstuurt of of alle gebruikers het al krijgen."
+  }
+ ],
+ "type": "news",
+ "slug": "gemini-decision-2-nieuw-google-model-voor-youtube-aanbevelingen",
+ "kind": "news",
+ "date": "2026-12-20",
+ "published": "2026-12-20T17:18",
+ "sources": [
+  {
+   "name": "Bright",
+   "title": "Nieuw AI-model van Google verbetert YouTube-aanbevelingen",
+   "url": "https://www.bright.nl/nieuws/2172255/google-lanceert-nieuw-ai-model-om-snel-beslissingen-te-maken.html"
+  }
+ ],
+ "path": "/nieuws/gemini-decision-2-nieuw-google-model-voor-youtube-aanbevelingen/",
+ "og": "/img/og/gemini-decision-2-nieuw-google-model-voor-youtube-aanbevelingen.png",
+ "take": "Een nieuw model dat sneller is en beter werkt met veel context, dat is mooi voor Google. Wat het voor mijn advertentiebudget oplevert, is nog niet bekend. Ik kijk liever wat het doet met echte data dan dat ik een aankondiging als waarheid aanneem."
+}
