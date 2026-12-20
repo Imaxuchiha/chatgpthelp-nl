@@ -1,0 +1,68 @@
+{
+ "keyword": "ai luchtverkeersleiding faa",
+ "seo_title": "AI luchtverkeersleiding FAA: klachten van verkeersleiders",
+ "title": "AI luchtverkeersleiding FAA: verkeersleiders ontevreden over SMART",
+ "meta": "Klokkenluider bij de FAA zegt dat de AI-tool SMART verkeersleiders verward en gefrustreerd achterlaat. Lees wat er speelt en wat het voor Nederland…",
+ "category": "nieuws",
+ "tags": [
+  "faa",
+  "luchtverkeersleiding",
+  "ai",
+  "luchtvaart",
+  "smart"
+ ],
+ "intro": "Een luchtverkeersleider van de Amerikaanse luchtvaartautoriteit FAA zegt dat de snelle invoering van een AI-tool genaamd SMART zijn collega's verward en gefrustreerd achterlaat. De klacht gaat over de manier waarop de technologie in de luchtverkeersleiding wordt gezet. Dat raakt ook de vraag hoe ver je moet gaan met AI in veiligheidskritische systemen.",
+ "takeaways": [
+  "Een FAA-verkeersleider noemt de invoering van de AI-tool SMART haastig.",
+  "Collega's zouden verward en gefrustreerd zijn over het systeem.",
+  "De FAA heeft nog niet inhoudelijk gereageerd op de klacht.",
+  "Voor Nederland is nog niet bekend of vergelijkbare systemen hier worden gebruikt."
+ ],
+ "sections": [
+  {
+   "heading": "Wat de klokkenluider zegt",
+   "body": "De luchtverkeersleider werkt bij de Federal Aviation Administration, de Amerikaanse tegenhanger van de Nederlandse luchtverkeersleiding. Hij beschrijft de uitrol van SMART als een haastige integratie. Volgens hem zijn collega's daardoor verward en gefrustreerd.\n\nDe uitspraken zijn gedaan aan TechCrunch. De FAA heeft nog niet inhoudelijk gereageerd op de klacht. Ook is niet duidelijk hoe wijdverspreid de problemen zijn."
+  },
+  {
+   "heading": "Wat SMART precies doet",
+   "body": "SMART is een AI-tool die de FAA inzet in de luchtverkeersleiding. Wat het systeem precies berekent of aanstuurt, staat niet in de bronnen. Ook de technische werking is niet bekend.\n\nDuidelijk is wel dat de tool onderdeel is van een bredere AI-uitrol bij de Amerikaanse luchtvaartautoriteit. De klokkenluider richt zijn kritiek op de snelheid van die uitrol."
+  },
+  {
+   "heading": "Waarom dit gevoelig ligt",
+   "body": "Luchtverkeersleiding is werk waar fouten direct gevolgen hebben voor de veiligheid. Nieuwe software moet daarom zorgvuldig worden getest en ingevoerd. Als verkeersleiders het systeem niet goed begrijpen, kan dat het vertrouwen in de tool ondermijnen.\n\nDe klacht past bij een breder debat over AI in veiligheidskritische sectoren. Overheden en bedrijven willen snel schakelen, terwijl medewerkers op de werkvloer vaak als laatste worden meegenomen."
+  },
+  {
+   "heading": "Wat er nog niet bekend is",
+   "body": "Er zijn geen cijfers over hoeveel verkeersleiders met SMART werken. Ook ontbreekt informatie over incidenten of veiligheidsmeldingen rond het systeem. De FAA heeft de klacht nog niet bevestigd of weerlegd.\n\nOf de invoering wordt aangepast, is niet bekend. TechCrunch meldt alleen de uitspraken van de klokkenluider."
+  }
+ ],
+ "nl_angle": "In Nederland valt luchtverkeersleiding onder Luchtverkeersleiding Nederland, dat samenwerkt met Defensie. Uit de bronnen blijkt niet of hier vergelijkbare AI-systemen draaien of gepland staan. Wel laat de klacht zien waar het mis kan gaan bij snelle invoering: als medewerkers het systeem niet begrijpen, groeit de weerstand. Voor Nederlandse organisaties die AI in veiligheidskritische processen willen gebruiken, is training en uitleg aan de werkvloer dus geen bijzaak.",
+ "faq": [
+  {
+   "q": "Wat is het SMART-systeem van de FAA?",
+   "a": "SMART is een AI-tool die de Amerikaanse luchtvaartautoriteit FAA inzet in de luchtverkeersleiding. Wat het systeem precies doet, is niet bekend uit de bronnen."
+  },
+  {
+   "q": "Wat betekent dit voor vliegen in Nederland?",
+   "a": "Er is geen aanwijzing dat dit direct gevolgen heeft voor Nederland. Uit de bronnen blijkt niet of Luchtverkeersleiding Nederland vergelijkbare AI-systemen gebruikt."
+  },
+  {
+   "q": "Heeft de FAA al gereageerd?",
+   "a": "Nee, de FAA heeft nog niet inhoudelijk gereageerd op de klacht van de verkeersleider."
+  }
+ ],
+ "slug": "ai-luchtverkeersleiding-faa-verkeersleiders-ontevreden-over-smart",
+ "kind": "news",
+ "date": "2026-12-20",
+ "published": "2026-12-20T10:32",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  }
+ ],
+ "path": "/nieuws/ai-luchtverkeersleiding-faa-verkeersleiders-ontevreden-over-smart/",
+ "og": "/img/og/ai-luchtverkeersleiding-faa-verkeersleiders-ontevreden-over-smart.png",
+ "take": "Een AI-tool die je verkeersleiders verward en gefrustreerd achterlaat, is geen vooruitgang maar een probleem dat je zelf hebt gecreëerd. Als de mensen die het systeem moeten vertrouwen er niets van snappen, dan heb je gewoon een duur dashboard neergezet. Eerst bewijzen dat het werkt in de praktijk, dan pas uitrollen."
+}

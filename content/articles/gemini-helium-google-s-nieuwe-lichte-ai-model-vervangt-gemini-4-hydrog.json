@@ -1,0 +1,68 @@
+{
+ "keyword": "gemini helium",
+ "seo_title": "Gemini Helium: Google's nieuwe lichte AI-model vervangt",
+ "title": "Gemini Helium: Google's nieuwe lichte AI-model vervangt Gemini 4 Hydrogen",
+ "meta": "Gemini Helium is Google's nieuwe lichte AI-model. Het vervangt Gemini 4 Hydrogen, gebruikt minder tokens en is vandaag beschikbaar. Lees wat dit voor jou…",
+ "category": "nieuws",
+ "tags": [
+  "gemini helium",
+  "google",
+  "ai-modellen",
+  "gemini 4 hydrogen",
+  "tokens"
+ ],
+ "intro": "Google heeft Gemini Helium uitgebracht. Dit nieuwe lichte AI-model vervangt het maand oude Gemini 4 Hydrogen. Volgens Ars Technica presteert Helium beter en gebruikt het minder tokens.",
+ "takeaways": [
+  "Gemini Helium is per 18 december 2026 beschikbaar en vervangt Gemini 4 Hydrogen.",
+  "Het model presteert beter dan Hydrogen en verbruikt minder tokens.",
+  "Google stapt over op namen voor AI-modellen in plaats van versienummers.",
+  "Voor Nederlandse gebruikers en bedrijven kan dit lagere kosten en snellere reacties betekenen."
+ ],
+ "sections": [
+  {
+   "heading": "Wat is Gemini Helium?",
+   "body": "Gemini Helium is een nieuw AI-model van Google. Het is een lichte variant, bedoeld voor taken waarbij snelheid en kosten belangrijk zijn. Het model vervangt Gemini 4 Hydrogen, dat pas een maand geleden uitkwam.\n\nVolgens Ars Technica is Helium beter dan Hydrogen. Het gebruikt ook minder tokens. Tokens zijn de kleine stukjes tekst die een AI-model verwerkt. Minder tokens betekent meestal lagere kosten en snellere antwoorden."
+  },
+  {
+   "heading": "Waarom stopt Google met versienummers?",
+   "body": "Google verlaat de nummering in modelnamen. In plaats van Gemini 4 Hydrogen en Gemini 4 Helium krijgen modellen namen. Dat meldt Ars Technica. De naam Helium past bij een licht model.\n\nDe overstap kan verwarring voorkomen. Gebruikers zien zo beter welk model zwaar of licht is. Google heeft nog niet uitgelegd of alle toekomstige modellen namen krijgen."
+  },
+  {
+   "heading": "Wat betekent dit voor gebruikers?",
+   "body": "Gemini Helium is vandaag beschikbaar. Waar precies is nog niet bekend. Google heeft geen prijzen genoemd. Ook is niet duidelijk of Helium in de gratis versie van Gemini komt.\n\nVoor ontwikkelaars kan het model interessant zijn. Minder tokens bij betere prestaties kan de kosten van AI-toepassingen verlagen. Of dat in de praktijk zo uitpakt, moet blijken."
+  },
+  {
+   "heading": "Hoe verhoudt Helium zich tot andere modellen?",
+   "body": "Ars Technica noemt Helium een lichtgewicht optie. Het model is dus geen vervanging voor zwaardere Gemini-modellen. Google heeft geen benchmarks gepubliceerd. Onafhankelijke tests zijn er nog niet.\n\nHet is onduidelijk welke taken Helium precies aankan. Ook de contextgrootte en ondersteunde talen zijn niet gemeld. Wie het model wil gebruiken, moet wachten op documentatie van Google."
+  }
+ ],
+ "nl_angle": "Nederlandse bedrijven die AI via Google's API gebruiken, kunnen mogelijk profiteren van lagere kosten. Minder tokens betekent minder verbruik. Of Gemini Helium in Nederland beschikbaar is, is nog niet bevestigd. Google heeft geen Europese uitrol gemeld. Ontwikkelaars kunnen de API-documentatie in de gaten houden.",
+ "faq": [
+  {
+   "q": "Wat is Gemini Helium?",
+   "a": "Gemini Helium is een nieuw licht AI-model van Google. Het vervangt Gemini 4 Hydrogen en gebruikt minder tokens."
+  },
+  {
+   "q": "Is Gemini Helium beschikbaar in Nederland?",
+   "a": "Dat is nog niet bekend. Google heeft geen uitrol voor Nederland of Europa gemeld."
+  },
+  {
+   "q": "Wat kost Gemini Helium?",
+   "a": "Google heeft nog geen prijzen bekendgemaakt."
+  }
+ ],
+ "slug": "gemini-helium-google-s-nieuwe-lichte-ai-model-vervangt-gemini-4-hydrog",
+ "kind": "news",
+ "date": "2026-12-20",
+ "published": "2026-12-20T10:34",
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+  }
+ ],
+ "path": "/nieuws/gemini-helium-google-s-nieuwe-lichte-ai-model-vervangt-gemini-4-hydrog/",
+ "og": "/img/og/gemini-helium-google-s-nieuwe-lichte-ai-model-vervangt-gemini-4-hydrog.png",
+ "take": "Een nieuw licht model dat minder tokens gebruikt, daar heb ik pas iets aan als het in echte scripts ook echt goedkoper uitpakt. Google gooit modellen snel op elkaar, en een maand oud model dat alweer vervangen wordt zegt mij weinig over de kwaliteit van de opvolger. Mijn ervaring met goedkope modellen is dat ze best werken voor volume, tot je een keer een leeg antwoord terugkrijgt en zelf moet uitzoeken waar het misging."
+}

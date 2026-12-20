@@ -1,52 +1,5 @@
 [
  {
-  "at": "2026-10-26T18:38:28",
-  "slug": "",
-  "title": "Anthropic beursgang onthult strategie voor zakelijke klanten",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-26T18:38:55",
-  "slug": "",
-  "title": "ChatGPT prompts in het Nederlands: zo krijg je betere antwoorden",
-  "kind": "evergreen",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-26T21:59:15",
-  "slug": "",
-  "title": "ChatGPT voor werk: OpenAI brengt gebruik in kaart in bijna 100 landen",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-26T21:59:25",
-  "slug": "",
-  "title": "Codex Ultrafast: zo lost OpenAI incidenten in minuten op",
-  "kind": "news",
-  "rood": [],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-26T21:59:35",
   "slug": "",
   "title": "GPT-6.1 Terra: OpenAI maakt computergebruik voor iedereen",
@@ -6397,6 +6350,54 @@
    "S6"
   ],
   "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T10:32:17",
+  "slug": "",
+  "title": "AI luchtverkeersleiding FAA: verkeersleiders ontevreden over SMART",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T10:32:24",
+  "slug": "",
+  "title": "Anthropic beperkt AI-onderzoek voor concurrenten",
+  "kind": "news",
+  "rood": [
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T10:32:29",
+  "slug": "",
+  "title": "Gemini Helium: Google's nieuwe lichte AI-model vervangt Gemini 4 Hydrogen",
+  "kind": "news",
+  "rood": [],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-20T10:32:56",
+  "slug": "",
+  "title": "AI-week 51: Gemini Helium, ChatGPT met video en Meta-advertenties",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
   "stand": "meten"
  }
 ]

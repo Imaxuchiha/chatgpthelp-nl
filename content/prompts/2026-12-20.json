@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: garantieclaim bij kapotte apparatuur",
+ "situation": "Je apparaat is binnen de garantietermijn kapot en de winkel of webshop wijst je claim af. Met deze prompt zet je een stevige, feitelijke reactie op papier.",
+ "prompt": "Je bent consumentenjurist en gespecialiseerd in Nederlandse garantie- en consumentenrecht. Ik heb een [APPARAAT] gekocht op [AANKOOPDATUM] bij [WINKEL OF WEBSHOP] voor [BEDRAG] euro. Het apparaat is kapot: [BESCHRIJF DE STORING]. De winkel weigert mijn claim met de reactie: [PLAK DE REACTIE VAN DE WINKEL]. Schrijf een reactie van maximaal 250 woorden die feitelijk blijft en verwijst naar de wettelijke garantie en het bewijsvermoeden. Noem concreet welke herstel- of vervangingsstap ik vraag en binnen welke termijn. Sluit af met een korte zin dat ik de zaak doorspeel naar de geschillencommissie als er geen oplossing komt. Geef de tekst als e-mail met een korte onderwerpregel. Voorbeeld van de toon: 'Op 3 maart kocht ik hier een wasmachine. Sinds 20 mei maakt de trommel lawaai. Ik vraag om reparatie binnen veertien dagen.'",
+ "tip": "Voeg de exacte aankoopdatum en je bonnummer toe, dan kan ChatGPT de verwijzing naar de garantietermijn preciezer maken.",
+ "tags": [
+  "garantie",
+  "consumentenrecht",
+  "klacht",
+  "aankoop"
+ ],
+ "date": "2026-12-20",
+ "slug": "prompt-garantieclaim-bij-kapotte-apparatuur",
+ "path": "/prompts/2026-12-20-prompt-garantieclaim-bij-kapotte-apparatuur/"
+}

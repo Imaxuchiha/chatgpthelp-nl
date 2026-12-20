@@ -1,25 +1,5 @@
 {
  "seen": {
-  "60dfeba445": {
-   "at": "2026-09-20T20:42:33.246024",
-   "why": "poort"
-  },
-  "f1375cd824": {
-   "at": "2026-09-20T20:42:33.246024",
-   "why": "ok"
-  },
-  "ba91ca5849": {
-   "at": "2026-09-20T20:43:33.246024",
-   "why": "high-risk"
-  },
-  "d11b689309": {
-   "at": "2026-09-20T20:43:33.246024",
-   "why": "ok"
-  },
-  "58f2b00778": {
-   "at": "2026-09-20T20:44:33.246024",
-   "why": "ok"
-  },
   "94d0db2af4": {
    "at": "2026-09-21T12:49:33.897407",
    "why": "ok"
@@ -3667,12 +3647,21 @@
   "82e2ef08ec": {
    "at": "2026-12-19T20:46:23.997494",
    "why": "ok"
+  },
+  "db38421563": {
+   "at": "2026-12-20T10:32:06.054279",
+   "why": "ok"
+  },
+  "a0810aa18a": {
+   "at": "2026-12-20T10:33:06.054279",
+   "why": "ok"
+  },
+  "06d6426bd3": {
+   "at": "2026-12-20T10:34:06.054279",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI overheid voorbereiding: Griekse premier waarschuwt",
-  "GPT-6 Astra halveert tijd en kosten van AI-onderzoek bij Parallel",
-  "OpenAI Academy bestaat twee jaar: gratis AI-lessen voor iedereen",
   "OpenAI geeft Oekraïne toegang tot Daybreak voor cyberverdediging",
   "AI-websites lijken allemaal op elkaar en dat werkt averechts",
   "OpenAI AI-agent Ringg lost tot 65% van klantvragen op",
@@ -4269,6 +4258,9 @@
   "Meta gebruikt gesprekken met AI-bot Muse voor advertenties op Instagram",
   "India wil sociale media-algoritmes voor kinderen uitschakelen",
   "Neel Nanda stopt bij Google DeepMind en waarschuwt voor AI-incident",
-  "ChatGPT voor kleine bedrijven: vermogensbeheerder automatiseert papierwerk"
+  "ChatGPT voor kleine bedrijven: vermogensbeheerder automatiseert papierwerk",
+  "AI luchtverkeersleiding FAA: verkeersleiders ontevreden over SMART",
+  "Anthropic beperkt AI-onderzoek voor concurrenten",
+  "Gemini Helium: Google's nieuwe lichte AI-model vervangt Gemini 4 Hydrogen"
  ]
 }
