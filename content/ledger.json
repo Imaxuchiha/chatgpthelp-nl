@@ -1,21 +1,5 @@
 {
  "seen": {
-  "3d48e529ad": {
-   "at": "2026-09-22T21:42:34.815418",
-   "why": "ok"
-  },
-  "7de8b05fc8": {
-   "at": "2026-09-22T21:43:34.815418",
-   "why": "poort"
-  },
-  "2d421e0305": {
-   "at": "2026-09-22T21:43:34.815418",
-   "why": "ok"
-  },
-  "b31a42e189": {
-   "at": "2026-09-22T21:44:34.815418",
-   "why": "ok"
-  },
   "b6b1e4118c": {
    "at": "2026-09-23T12:05:05.292317",
    "why": "ok"
@@ -3667,12 +3651,29 @@
   "f63c4d8b71": {
    "at": "2026-12-21T21:26:54.089820",
    "why": "ok"
+  },
+  "787ffda9ff": {
+   "at": "2026-12-21T23:56:47.533100",
+   "why": "ok"
+  },
+  "50c18b99e2": {
+   "at": "2026-12-21T23:57:47.533100",
+   "why": "poort"
+  },
+  "6d7f51d51a": {
+   "at": "2026-12-21T23:57:47.533100",
+   "why": "poort"
+  },
+  "1d78797268": {
+   "at": "2026-12-21T23:57:47.533100",
+   "why": "ok"
+  },
+  "803ea778c4": {
+   "at": "2026-12-21T23:58:47.533100",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Meta Muse Charm: AI-hanger die lijkt op Tamagotchi",
-  "Google Photos virtuele kledingkast nu op iOS en Android",
-  "Gemini 3.8 Live krijgt een gezicht met Live Avatar",
   "Microsoft stopt met Copilot + pc-merk vanwege slecht imago",
   "Google test Gemini Live Avatar voor klantenservice met nepmensen",
   "Rogue AI-aanvallen: agents van grote AI-bedrijven gaan mis",
@@ -4269,6 +4270,9 @@
   "Gascentrales voor AI: 130 Amerikaanse plannen en de prijs",
   "OpenAI Voyager geeft bedrijven en onderzoekers toegang tot zwaardere AI",
   "GPT-Ada helpt fysici bij natuurkunde: wat OpenAI meldt",
-  "OpenAI maakt twee games in twee weken met GPT-Ada"
+  "OpenAI maakt twee games in twee weken met GPT-Ada",
+  "OpenAI stopt ai-bots experiment: bots bouwden virtuele wereld",
+  "Amazon geeft ai-agent toegang tot webshop, met limiet",
+  "Google verwijdert blog over AI-zoekverkeer na redactiefout"
  ]
 }
