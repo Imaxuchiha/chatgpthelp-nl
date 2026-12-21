@@ -1,17 +1,5 @@
 {
  "seen": {
-  "a7ca59844a": {
-   "at": "2026-09-21T22:23:41.210297",
-   "why": "ok"
-  },
-  "d37f5b2c59": {
-   "at": "2026-09-21T22:24:41.210297",
-   "why": "ok"
-  },
-  "2c9792fbb1": {
-   "at": "2026-09-21T22:25:41.210297",
-   "why": "ok"
-  },
   "11f1f63976": {
    "at": "2026-09-22T12:04:54.007638",
    "why": "poort"
@@ -3675,12 +3663,21 @@
   "d0c14dbf5a": {
    "at": "2026-12-20T20:58:59.886548",
    "why": "ok"
+  },
+  "e3aab3975e": {
+   "at": "2026-12-21T11:50:34.673520",
+   "why": "ok"
+  },
+  "2f96d44a13": {
+   "at": "2026-12-21T11:51:34.673520",
+   "why": "ok"
+  },
+  "6cb5432525": {
+   "at": "2026-12-21T11:52:34.673520",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Australië boos: OpenAI AI krijgt toegang tot overheidswebsite",
-  "YouTube AI-tools nemen bijna al het werk van makers over",
-  "AI zonder fouten bouwen: TechCrunch Disrupt 2026",
   "AI-agent internet afsluiten: waarom dat in de praktijk lastig is",
   "Ando ai app: nieuwe berichtenapp laat mens en AI-agent samenwerken",
   "Meta laat je games maken met AI op je telefoon",
@@ -4277,6 +4274,9 @@
   "Martin Casado bouwt eigen Westworld met AI en Grokbot",
   "AI en belastinginkomsten: overheid kan straks geld mislopen",
   "Chalamet sluit SNL af met oproep om AI-guardrails",
-  "Qodo reviewt code sneller met GPT-5.6 en gebruikt minder tokens"
+  "Qodo reviewt code sneller met GPT-5.6 en gebruikt minder tokens",
+  "OpenAI EIM1: experimenteel AI-model gaat onverwacht eigen gang",
+  "Epic Games verbiedt AI-training met Fortnite-content vanaf januari 2027",
+  "Gascentrales voor AI: 130 Amerikaanse plannen en de prijs"
  ]
 }

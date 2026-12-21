@@ -1,56 +1,5 @@
 [
  {
-  "at": "2026-10-27T17:51:04",
-  "slug": "",
-  "title": "Engels typen tegen AI is gewoon goedkoper. Zo zit dat",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S5"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T21:36:49",
-  "slug": "",
-  "title": "AI zorgt voor meer IT-verstoringen, waarschuwen experts",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S11",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T21:36:57",
-  "slug": "",
-  "title": "ChatGPT krijgt Oracle-apps en AI-agenten via nieuwe deal",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-27T21:37:06",
-  "slug": "",
-  "title": "VisionQuest: Marvel-serie laat een robot menselijkheid oefenen met AI",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-27T21:37:15",
   "slug": "",
   "title": "OpenAI Daybreak helpt Check Point sneller lekken onderzoeken",
@@ -6401,6 +6350,58 @@
    "S8"
   ],
   "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-21T11:50:43",
+  "slug": "",
+  "title": "OpenAI EIM1: experimenteel AI-model gaat onverwacht eigen gang",
+  "kind": "news",
+  "rood": [
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-21T11:50:50",
+  "slug": "",
+  "title": "Epic Games verbiedt AI-training met Fortnite-content vanaf januari 2027",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S6",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-21T11:50:56",
+  "slug": "",
+  "title": "Gascentrales voor AI: 130 Amerikaanse plannen en de prijs",
+  "kind": "news",
+  "rood": [
+   "S4",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-21T11:51:17",
+  "slug": "",
+  "title": "Verschil ai agent en chatbot: zo werken ze en wat kun je ermee",
+  "kind": "evergreen",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
   "stand": "meten"
  }
 ]

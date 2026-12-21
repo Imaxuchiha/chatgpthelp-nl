@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: eindejaarsafspraken met je baas voorbereiden",
+ "situation": "Gebruik deze prompt als je voor het nieuwe jaar wilt vastleggen wat je met je leidinggevende hebt afgesproken over je taken, ontwikkeling en salaris. Je krijgt een gespreksverslag dat je kunt versturen.",
+ "prompt": "Je bent een ervaren HR-adviseur die gespreksverslagen opstelt voor medewerkers in Nederland. Ik werk als [FUNCTIE] bij [BEDRIJF] en had vandaag een gesprek met mijn leidinggevende [NAAM] over het komende jaar. Hieronder staan mijn aantekeningen: [AANTEKENINGEN]. Zet deze om in een zakelijk en neutraal gespreksverslag in het Nederlands. Structuur: datum en deelnemers, besproken onderwerpen, gemaakte afspraken met per afspraak een deadline en wie verantwoordelijk is, en openstaande punten. Schrijf in de wij-vorm namens mij en mijn leidinggevende. Verzin niets bij: staat iets onduidelijk in mijn aantekeningen, zet dat dan als vraag voor bevestiging in een aparte lijst. Voeg bovenaan een korte samenvatting van maximaal vier zinnen toe. Sluit af met een alinea waarmee ik het verslag per e-mail kan versturen om akkoord te vragen. Houd de toon nuchter en professioneel, zonder overdreven enthousiasme.",
+ "tip": "Vul de aantekeningen zo letterlijk mogelijk in, inclusief eigen woorden en twijfels; dan zie je meteen welke punten nog bevestiging nodig hebben.",
+ "tags": [
+  "werk",
+  "gesprek",
+  "afspraken",
+  "hr"
+ ],
+ "date": "2026-12-21",
+ "slug": "prompt-eindejaarsafspraken-met-je-baas-voorbereiden",
+ "path": "/prompts/2026-12-21-prompt-eindejaarsafspraken-met-je-baas-voorbereiden/"
+}

@@ -1,0 +1,68 @@
+{
+ "keyword": "epic games ai voorwaarden",
+ "seo_title": "Epic Games AI-voorwaarden: verbod op training vanaf 2027",
+ "title": "Epic Games verbiedt AI-training met Fortnite-content vanaf januari 2027",
+ "meta": "Epic Games voegt een clausule toe aan zijn voorwaarden: vanaf 21 januari 2027 mag je code of content uit Fortnite niet gebruiken om AI te trainen. Dit…",
+ "category": "nieuws",
+ "tags": [
+  "epic games",
+  "fortnite",
+  "ai-training",
+  "voorwaarden",
+  "generatieve ai"
+ ],
+ "intro": "Epic Games past zijn voorwaarden aan. Vanaf 21 januari 2027 is het verboden om code of content uit games als Fortnite, Rocket League en Fall Guys te gebruiken voor het trainen van generatieve AI. Opvallend, omdat Epic zelf volop inzet op AI.",
+ "takeaways": [
+  "Epic Games verbiedt per 21 januari 2027 het gebruik van gamecode en content voor AI-training.",
+  "Het verbod geldt voor Fortnite, Rocket League en Fall Guys.",
+  "Epic gebruikt AI zelf wel, maar wil niet dat anderen dat met hun content doen.",
+  "De nieuwe voorwaarden gelden voor iedereen die de games gebruikt of eraan bijdraagt."
+ ],
+ "sections": [
+  {
+   "heading": "Wat verandert er precies?",
+   "body": "Epic Games heeft een nieuwe clausule toegevoegd aan de algemene voorwaarden. Die clausule verbiedt het gebruik van code of content uit de games van Epic voor het trainen van generatieve AI. Het gaat om alle titels van de uitgever, waaronder Fortnite, Rocket League en Fall Guys. De wijziging gaat in op 21 januari 2027.\n\nDe regel is breed: je mag geen materiaal uit de games gebruiken om een AI-model te trainen. Dat geldt voor ontwikkelaars, onderzoekers en andere partijen die toegang hebben tot de content. Epic wil zo controle houden over hoe zijn intellectueel eigendom wordt ingezet."
+  },
+  {
+   "heading": "Epic is zelf wel fan van AI",
+   "body": "De maatregel valt op omdat Epic Games zelf actief met AI bezig is. Het bedrijf gebruikt de technologie voor eigen doeleinden, maar wil niet dat anderen dat met zijn spullen doen. Volgens Bright is Epic een groot fan van AI, maar alleen als het bedrijf het zelf inzet.\n\nDie dubbelheid roept vragen op. Enerzijds beschermt Epic zijn content tegen ongecontroleerd gebruik. Anderzijds profiteert het zelf van AI-technieken. Critici zullen wijzen op een dubbele maatstaf, maar juridisch gezien staat het bedrijf vrij om voorwaarden te stellen aan het gebruik van zijn eigendom."
+  },
+  {
+   "heading": "Waarom dit juridisch interessant is",
+   "body": "AI-training met bestaande content is juridisch omstreden. Veel makers van content willen niet dat hun werk zonder toestemming wordt gebruikt om modellen te trainen. Epic kiest nu voor een expliciet verbod in de voorwaarden. Dat maakt handhaving makkelijker: wie de regels overtreedt, schendt het contract.\n\nOf zo'n verbod standhoudt in de rechtbank is nog niet duidelijk. Er lopen wereldwijd meerdere zaken over AI-training en auteursrecht. Epic zet in ieder geval een duidelijk signaal neer: hun content is niet vrij beschikbaar voor AI-ontwikkelaars."
+  },
+  {
+   "heading": "Wat betekent dit voor gebruikers?",
+   "body": "Voor gewone spelers verandert er weinig. Je kunt Fortnite blijven spelen en content bekijken. Het verbod richt zich op het gebruik van code en content voor AI-training. Mods of tools die geen AI trainen, vallen buiten de nieuwe regel.\n\nOntwikkelaars die met Epic-content werken, moeten hun plannen tegen het licht houden. Wie van plan was om een AI-model te trainen op Fortnite-assets, heeft tot 21 januari 2027 om dat aan te passen. Daarna kan Epic optreden tegen overtreders."
+  }
+ ],
+ "nl_angle": "Nederlandse bedrijven en ontwikkelaars die met gamecontent van Epic werken, moeten hun AI-projecten heroverwegen. De nieuwe voorwaarden gelden ook in Nederland, omdat Epic wereldwijd opereert. Wie een AI-model wil trainen op Fortnite-code of -content, doet er verstandig aan om juridisch advies in te winnen. De kans is groot dat dit soort clausules vaker opduiken, nu AI-training steeds meer onderwerp van discussie is.",
+ "faq": [
+  {
+   "q": "Mag ik Fortnite-content gebruiken om een AI-model te trainen?",
+   "a": "Nee, vanaf 21 januari 2027 verbiedt Epic Games dat expliciet in de voorwaarden. Je mag geen code of content uit de games gebruiken voor het trainen van generatieve AI."
+  },
+  {
+   "q": "Geldt het verbod ook voor Rocket League en Fall Guys?",
+   "a": "Ja, de nieuwe clausule geldt voor alle games van Epic Games, waaronder Fortnite, Rocket League en Fall Guys."
+  },
+  {
+   "q": "Wat gebeurt er als ik de nieuwe voorwaarden overtreed?",
+   "a": "Epic kan dan optreden, bijvoorbeeld door je toegang tot de diensten te beperken of juridische stappen te nemen. De voorwaarden zijn onderdeel van je overeenkomst met Epic."
+  }
+ ],
+ "slug": "epic-games-verbiedt-ai-training-met-fortnite-content-vanaf-januari-202",
+ "kind": "news",
+ "date": "2026-12-21",
+ "published": "2026-12-21T11:51",
+ "sources": [
+  {
+   "name": "Bright",
+   "title": "Fortnite-maker verandert spelregels rondom AI en dat is best wel opvallend",
+   "url": "https://www.bright.nl/nieuws/2172590/epic-games-is-groot-fan-van-ai-maar-wel-alleen-als-ze-het-zelf-gebruiken.html"
+  }
+ ],
+ "path": "/nieuws/epic-games-verbiedt-ai-training-met-fortnite-content-vanaf-januari-202/",
+ "og": "/img/og/epic-games-verbiedt-ai-training-met-fortnite-content-vanaf-januari-202.png",
+ "take": "Epic gaat zijn eigen voorwaarden dicteren en dat is hun goed recht, maar de timing is opvallend. Ik geloof pas dat ze het menen als er ook iets tegen hun eigen AI-plannen gebeurt. Tot die tijd lees ik dit als een aankondiging, geen product."
+}

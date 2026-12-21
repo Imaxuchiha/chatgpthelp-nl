@@ -1,0 +1,67 @@
+{
+ "keyword": "gascentrales voor ai",
+ "seo_title": "Gascentrales voor AI: 130 plannen in de VS",
+ "title": "Gascentrales voor AI: 130 Amerikaanse plannen en de prijs",
+ "meta": "Amerikaanse techbedrijven willen minstens 130 eigen gascentrales bouwen voor AI. Lees wat dat kost en wat het voor Nederland betekent.",
+ "category": "nieuws",
+ "tags": [
+  "ai",
+  "energie",
+  "gascentrales",
+  "klimaat",
+  "verenigde staten"
+ ],
+ "intro": "Amerikaanse techbedrijven willen zelf gascentrales bouwen om de stroomvraag van AI op te vangen. Het gaat om minstens 130 centrales, meldt Bright. Gaan alle plannen door, dan stoten die samen jaarlijks meer broeikasgassen uit dan heel Canada in 2024.",
+ "takeaways": [
+  "Techbedrijven in de VS hebben plannen voor minstens 130 eigen gascentrales.",
+  "De gezamenlijke uitstoot kan die van heel Canada in 2024 overtreffen.",
+  "De stroomvraag van AI groeit sneller dan het bestaande net aankan.",
+  "Voor Nederland is nog niet bekend wat dit betekent voor stroomprijzen of leveringszekerheid."
+ ],
+ "sections": [
+  {
+   "heading": "Waarom AI zoveel stroom vraagt",
+   "body": "Rekencentra voor AI draaien op grote aantallen servers die dag en nacht stroom gebruiken. De vraag groeit zo hard dat het bestaande netwerk in delen van de Verenigde Staten krap wordt. Techbedrijven willen daarom niet wachten op nieuwe netverbindingen.\n\nHun oplossing is eigen opwek: gascentrales die naast of bij de datacenters staan. Volgens Bright zijn er inmiddels minstens 130 van zulke plannen. Die centrales leveren stroom direct aan de rekencentra, zonder tussenkomst van het publieke net."
+  },
+  {
+   "heading": "De uitstoot van 130 centrales",
+   "body": "Gascentrales stoten CO2 uit, ook al zijn ze schoner dan kolencentrales. Bij elkaar kunnen de plannen jaarlijks meer broeikasgassen opleveren dan Canada in heel 2024 uitstootte. Dat cijfer komt uit de inventarisatie van Bright.\n\nHet gaat om plannen. Of alle 130 centrales er echt komen, is nog niet bekend. Vergunningen, kosten en lokale bezwaren kunnen het aantal omlaag brengen."
+  },
+  {
+   "heading": "Wie betaalt de rekening",
+   "body": "De bedrijven bouwen de centrales zelf en betalen dus ook de brandstof. Toch is de rekening niet alleen voor hen. Meer gasverbruik kan de gasprijs en de stroomprijs in de regio opdrijven.\n\nOok het klimaatbeleid van staten en steden komt onder druk. Een gascentrale voor een datacenter telt mee in de uitstoot van de staat waar hij staat. Amerikaanse toezichthouders hebben nog geen duidelijk kader voor deze losse centrales."
+  },
+  {
+   "heading": "Wat Nederland hiervan merkt",
+   "body": "Nederlandse datacenters draaien nu vooral op stroom van het landelijke net. Grote AI-projecten in de VS kunnen de wereldwijde vraag naar stroom en gas opstuwen. Dat raakt ook de Europese gasprijs, en dus je energierekening.\n\nVoorlopig is er geen Nederlands equivalent van deze golf eigen gascentrales. Of dat verandert, hangt af van netcapaciteit en vergunningen. Concrete cijfers voor Nederland zijn nog niet bekend."
+  }
+ ],
+ "nl_angle": "In Nederland is nog niet bekend of techbedrijven hier eigen gascentrales willen bouwen. Wel telt mee dat meer gasverbruik in de VS de internationale gasprijs kan opdrijven. Dat merk je op termijn op je energierekening. Ook de discussie over stroom voor datacenters in Nederland krijgt zo een extra dimensie: netcapaciteit is schaars en vergunningen duren lang.",
+ "faq": [
+  {
+   "q": "Hoeveel gascentrales willen techbedrijven bouwen?",
+   "a": "Volgens Bright gaat het om minstens 130 plannen, vooral in de Verenigde Staten. Of ze allemaal doorgaan, is nog niet bekend."
+  },
+  {
+   "q": "Hoeveel broeikasgassen stoten die centrales uit?",
+   "a": "Samen kunnen ze jaarlijks meer uitstoten dan heel Canada in 2024 deed. Dat geldt als alle plannen worden uitgevoerd."
+  },
+  {
+   "q": "Merken we hier in Nederland iets van?",
+   "a": "Direct nog niet. Meer gasverbruik in de VS kan de gasprijs op termijn opdrijven, en dat raakt de energierekening."
+  }
+ ],
+ "slug": "gascentrales-voor-ai-130-amerikaanse-plannen-en-de-prijs",
+ "kind": "news",
+ "date": "2026-12-21",
+ "published": "2026-12-21T11:52",
+ "sources": [
+  {
+   "name": "Bright",
+   "title": "Deze enorme gascentrales zijn nodig voor AI en dat heeft een prijs",
+   "url": "https://www.bright.nl/nieuws/2172558/130-gascentrales-voor-ai-dreigen-meer-uit-te-stoten-dan-canada.html"
+  }
+ ],
+ "path": "/nieuws/gascentrales-voor-ai-130-amerikaanse-plannen-en-de-prijs/",
+ "og": "/img/og/gascentrales-voor-ai-130-amerikaanse-plannen-en-de-prijs.png"
+}
