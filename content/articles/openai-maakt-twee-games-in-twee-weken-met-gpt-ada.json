@@ -1,0 +1,68 @@
+{
+ "keyword": "gpt-ada games",
+ "seo_title": "GPT-Ada games: OpenAI bouwt twee spellen in twee weken",
+ "title": "OpenAI maakt twee games in twee weken met GPT-Ada",
+ "meta": "OpenAI bouwde met GPT-Ada twee games in twee weken: CRITTERZ en Bite Size Town. Lees wat dit betekent voor gameontwikkeling in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "gpt-ada",
+  "gameontwikkeling",
+  "ai-tools",
+  "nederland"
+ ],
+ "intro": "OpenAI heeft met zijn nieuwe model GPT-Ada twee games in twee weken tijd gemaakt. Het ene spel, CRITTERZ, is aangepast samen met filmmakers. Het andere, Bite Size Town, is vanaf nul opgebouwd. De vraag is wat dit betekent voor ontwikkelaars en uitgevers in Nederland.",
+ "takeaways": [
+  "OpenAI bouwde twee games in veertien dagen met GPT-Ada.",
+  "CRITTERZ is aangepast in samenwerking met filmmakers.",
+  "Bite Size Town is volledig vanaf nul ontwikkeld.",
+  "Het is nog onduidelijk of GPT-Ada beschikbaar komt voor het publiek."
+ ],
+ "sections": [
+  {
+   "heading": "Twee spellen in veertien dagen",
+   "body": "OpenAI meldt dat het met GPT-Ada twee games heeft gemaakt in twee weken. Het gaat om CRITTERZ en Bite Size Town. CRITTERZ is een bestaand spel dat is aangepast samen met filmmakers. Bite Size Town is een nieuw spel dat vanaf nul is opgebouwd.\n\nDe tijdsduur van twee weken is opvallend kort voor gameontwikkeling. Normaal gesproken kosten dit soort projecten maanden. OpenAI geeft geen details over de omvang van het team of de gebruikte tools.\n\nHet is niet bekend of GPT-Ada ook door externe ontwikkelaars kan worden gebruikt. OpenAI heeft daar nog niets over gezegd."
+  },
+  {
+   "heading": "Wat GPT-Ada precies doet",
+   "body": "GPT-Ada is een model van OpenAI. Het bedrijf noemt het de volgende generatie voor gameontwikkeling. Wat het model precies kan, maakt OpenAI niet duidelijk in de aankondiging.\n\nDe bron vermeldt alleen dat GPT-Ada is gebruikt om de twee games te bouwen. Of het gaat om code, ontwerp of beide, blijft onduidelijk. Ook de prijs of beschikbaarheid is niet genoemd.\n\nVoor ontwikkelaars is dat een belangrijk gemis. Zonder concrete specificaties kun je niet inschatten of het model bruikbaar is in je eigen werk."
+  },
+  {
+   "heading": "CRITTERZ en Bite Size Town",
+   "body": "CRITTERZ is aangepast met filmmakers. Dat suggereert dat het spel een visuele of verhalende component heeft. OpenAI geeft geen voorbeelden van de aanpassingen.\n\nBite Size Town is volledig nieuw. De naam doet vermoeden dat het om een kleinschalig spel gaat. Details over gameplay, platform of releasedatum ontbreken.\n\nBeide games zijn nog niet beschikbaar voor het publiek. OpenAI heeft geen releasedatum genoemd."
+  },
+  {
+   "heading": "Wat betekent dit voor Nederlandse ontwikkelaars",
+   "body": "Nederland heeft een actieve game-industrie met veel kleine studio's. Als GPT-Ada sneller en goedkoper kan bouwen, kan dat kleine teams helpen. Maar zonder toegang tot het model blijft dat speculatief.\n\nGrote uitgevers in Nederland zullen vooral kijken naar de kwaliteit van de games. OpenAI geeft geen beelden of demo's. De aankondiging is dus vooral een signaal dat het bedrijf serieus werk maakt van gameontwikkeling.\n\nVoor freelancers en studenten is het relevant om te volgen of GPT-Ada later beschikbaar komt. Nu is er nog geen prijs of abonnement bekend."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse gameontwikkelaars en uitgevers is de aankondiging vooral een signaal. OpenAI laat zien dat het met GPT-Ada games kan bouwen in twee weken. Of dat in de praktijk werkt voor kleine studio's in Nederland is nog niet te zeggen. Het model is niet publiek beschikbaar en er zijn geen prijzen of specificaties genoemd. Wie wil experimenteren met AI in gameontwikkeling moet dus nog wachten op meer informatie van OpenAI.",
+ "faq": [
+  {
+   "q": "Wat is GPT-Ada?",
+   "a": "GPT-Ada is een model van OpenAI dat is gebruikt om twee games te bouwen. OpenAI noemt het de volgende generatie voor gameontwikkeling, maar geeft weinig details."
+  },
+  {
+   "q": "Kan ik GPT-Ada gebruiken voor mijn eigen game?",
+   "a": "Dat is nog niet bekend. OpenAI heeft geen informatie gegeven over beschikbaarheid, prijs of toegang voor externe ontwikkelaars."
+  },
+  {
+   "q": "Wanneer komen CRITTERZ en Bite Size Town uit?",
+   "a": "OpenAI heeft geen releasedatum genoemd. De games zijn nog niet beschikbaar voor het publiek."
+  }
+ ],
+ "slug": "openai-maakt-twee-games-in-twee-weken-met-gpt-ada",
+ "kind": "news",
+ "date": "2026-12-21",
+ "published": "2026-12-21T21:26",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development"
+  }
+ ],
+ "path": "/nieuws/openai-maakt-twee-games-in-twee-weken-met-gpt-ada/",
+ "og": "/img/og/openai-maakt-twee-games-in-twee-weken-met-gpt-ada.png",
+ "take": "Twee games in twee weken zegt me weinig over wat dit voor een Nederlandse studio oplevert. GPT-Ada kan een prototype neerzetten, en dat is leuk, maar een game die geld verdient vraagt om veel meer dan een werkende demo. Ik betaal pas voor zoiets als het me aantoonbaar tijd of geld scheelt, en dat bewijs ontbreekt hier nog."
+}
