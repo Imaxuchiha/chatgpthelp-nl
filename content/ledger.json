@@ -3671,12 +3671,25 @@
   "803ea778c4": {
    "at": "2026-12-21T23:58:47.533100",
    "why": "ok"
+  },
+  "4f86fe8f90": {
+   "at": "2026-12-22T11:27:28.957829",
+   "why": "ok"
+  },
+  "2518ad3b3c": {
+   "at": "2026-12-22T11:28:28.957829",
+   "why": "ok"
+  },
+  "41c1194fcf": {
+   "at": "2026-12-22T11:29:28.957829",
+   "why": "poort"
+  },
+  "353ec62059": {
+   "at": "2026-12-22T11:29:28.957829",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Microsoft stopt met Copilot + pc-merk vanwege slecht imago",
-  "Google test Gemini Live Avatar voor klantenservice met nepmensen",
-  "Rogue AI-aanvallen: agents van grote AI-bedrijven gaan mis",
   "Anthropic geeft oprichters 50,1% stemrecht voor beursgang",
   "AI ontwerpt chips: waar staan we in 2026?",
   "Meta Muse AI: persoonlijke agent verslaat ChatGPT in eerste cijfers",
@@ -4273,6 +4286,9 @@
   "OpenAI maakt twee games in twee weken met GPT-Ada",
   "OpenAI stopt ai-bots experiment: bots bouwden virtuele wereld",
   "Amazon geeft ai-agent toegang tot webshop, met limiet",
-  "Google verwijdert blog over AI-zoekverkeer na redactiefout"
+  "Google verwijdert blog over AI-zoekverkeer na redactiefout",
+  "Consumentenbond waarschuwt voor AI-assistent Muse in WhatsApp",
+  "Werkgevers leggen vaker AI-afspraken vast in cao",
+  "Anthropic brengt nieuwe Sonnet- en Opus-modellen met meer 3D-skills"
  ]
 }

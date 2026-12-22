@@ -1,0 +1,15 @@
+{
+ "title": "Wachtlijst in de zorg: jouw situatie op papier",
+ "situation": "Je staat al maanden op een wachtlijst voor een behandeling of onderzoek en wilt weten waar je staat en wat je kunt doen. Met deze prompt zet je je situatie en je vragen helder op een rij.",
+ "prompt": "Je bent een ervaren patiëntenadviseur in Nederland. Ik sta op een wachtlijst en wil mijn situatie op papier zetten voordat ik contact opneem met de zorgverlener. Mijn situatie: [beschrijf je klacht of behandeling, sinds wanneer je wacht en bij welke instelling]. Mijn vraag: [wat wil je bereiken, bijvoorbeeld eerder terechtkunnen of duidelijkheid over de wachttijd]. Maak een kort overzicht van: 1) mijn situatie in vijf punten, 2) drie concrete vragen die ik aan de instelling kan stellen, 3) een korte neutrale e-mail van maximaal 150 woorden die ik kan versturen, met ruimte voor mijn naam en telefoonnummer. Gebruik gewone taal, geen medische termen die ik niet ken. Verzin geen wachttijden of regels; noem alleen wat ik zelf heb aangeleverd. Sluit af met één tip over wat ik het beste als eerste kan doen.",
+ "tip": "Vul bij je klacht ook in hoe lang je al wacht en of je al eerder contact hebt gehad, dan wordt de e-mail persoonlijker.",
+ "tags": [
+  "gezondheid",
+  "zorg",
+  "wachtlijst",
+  "prompt"
+ ],
+ "date": "2026-12-22",
+ "slug": "wachtlijst-in-de-zorg-jouw-situatie-op-papier",
+ "path": "/prompts/2026-12-22-wachtlijst-in-de-zorg-jouw-situatie-op-papier/"
+}

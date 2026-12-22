@@ -1,0 +1,64 @@
+{
+ "keyword": "ai-assistent whatsapp muse",
+ "seo_title": "AI-assistent WhatsApp Muse: risico's volgens Consumentenbond",
+ "title": "Consumentenbond waarschuwt voor AI-assistent Muse in WhatsApp",
+ "meta": "De Consumentenbond ziet risico's in Muse, de AI-assistent van Meta in WhatsApp. Lees wat de bot kan, waar het misgaat en wat je zelf kunt doen.",
+ "category": "nieuws",
+ "tags": [
+  "whatsapp",
+  "meta",
+  "ai-assistent",
+  "consumentenbond",
+  "privacy"
+ ],
+ "intro": "De AI-assistent Muse van Meta kan in WhatsApp zelfstandig vakanties boeken en bestellingen plaatsen. De Consumentenbond waarschuwt dat fouten of misleiding je ongewenste kosten kunnen opleveren. Dat meldt NU.nl Tech.",
+ "takeaways": [
+  "Muse is de AI-assistent van Meta in WhatsApp en handelt zelfstandig.",
+  "De bot kan vakanties boeken en bestellingen plaatsen namens de gebruiker.",
+  "Bij een fout of misleiding kun je met ongewenste kosten blijven zitten.",
+  "De Consumentenbond roept op tot voorzichtigheid bij het inschakelen van de assistent."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Muse precies doet",
+   "body": "Muse is een digitale assistent die Meta in WhatsApp heeft gezet. Je kunt de bot opdrachten geven in het gesprek, bijvoorbeeld om iets te regelen of te kopen. Volgens NU.nl Tech kan Muse daarbij zelfstandig vakanties boeken en bestellingen plaatsen.\n\nDat gaat verder dan een chatbot die alleen antwoord geeft. De assistent voert stappen uit in je naam. Zodra er een koop of boeking uit volgt, zit je vast aan de gevolgen."
+  },
+  {
+   "heading": "Waar het mis kan gaan",
+   "body": "De Consumentenbond wijst op twee risico's. Muse kan een fout maken, bijvoorbeeld bij het invullen van gegevens of het kiezen van een optie. Ook kan de bot worden misleid, bijvoorbeeld door een verkeerde instructie of door iemand die zich voordoet als betrouwbare partij.\n\nIn beide gevallen kan de rekening bij jou terechtkomen. Denk aan een boeking die je niet wilde, of een bestelling die je nooit hebt bevestigd. De bond noemt dat ongewenste kosten."
+  },
+  {
+   "heading": "Wat je zelf kunt doen",
+   "body": "Gebruik Muse alleen voor taken die je goed kunt overzien. Controleer altijd wat de assistent heeft geregeld voordat je akkoord gaat. Geef geen betaalgegevens of inloggegevens mee als dat niet nodig is.\n\nTwijfel je over een opdracht? Doe het dan zelf in de app of op de website van de aanbieder. Zo houd je de controle in eigen hand."
+  }
+ ],
+ "nl_angle": "Voor WhatsApp-gebruikers in Nederland betekent dit dat je extra moet opletten zodra Muse iets namens jou regelt. De Consumentenbond is een Nederlandse organisatie en wijst op kosten die hier kunnen ontstaan. Betaal je met een Nederlandse rekening of creditcard, dan is terugdraaien vaak lastiger dan je denkt. Het is nog niet bekend of Meta in Nederland extra waarschuwingen toevoegt voordat Muse een aankoop doet.",
+ "faq": [
+  {
+   "q": "Wat is Muse in WhatsApp?",
+   "a": "Muse is de AI-assistent van Meta die in WhatsApp kan meedenken en opdrachten kan uitvoeren, zoals het boeken van een vakantie of het plaatsen van een bestelling."
+  },
+  {
+   "q": "Kan Muse zomaar iets voor mij kopen?",
+   "a": "Volgens de Consumentenbond kan de assistent zelfstandig bestellingen plaatsen en vakanties boeken. Maak je een fout of word je misleid, dan kun je met de kosten blijven zitten."
+  },
+  {
+   "q": "Hoe voorkom ik ongewenste kosten met Muse?",
+   "a": "Controleer altijd wat de bot heeft geregeld voordat je akkoord gaat. Geef geen betaal- of inloggegevens mee als dat niet nodig is en regel twijfelachtige aankopen zelf."
+  }
+ ],
+ "slug": "consumentenbond-waarschuwt-voor-ai-assistent-muse-in-whatsapp",
+ "kind": "news",
+ "date": "2026-12-22",
+ "published": "2026-12-22T11:27",
+ "sources": [
+  {
+   "name": "NU.nl Tech",
+   "title": "Consumentenbond waarschuwt voor risico's AI-bot op Whatsapp",
+   "url": "https://www.nu.nl/economie/6420656/consumentenbond-waarschuwt-voor-risicos-ai-bot-op-whatsapp.html"
+  }
+ ],
+ "path": "/nieuws/consumentenbond-waarschuwt-voor-ai-assistent-muse-in-whatsapp/",
+ "og": "/img/og/consumentenbond-waarschuwt-voor-ai-assistent-muse-in-whatsapp.png",
+ "take": "Een bot die zelfstandig vakanties boekt en bestellingen plaatst, daar zou ik zelf nooit op vertrouwen. Fouten of misleiding kosten je gewoon geld, en de Consumentenbond heeft daar een punt. Laat AI het denkwerk doen, maar de knoppen waarmee je iets bestelt of betaalt horen bij een mens."
+}

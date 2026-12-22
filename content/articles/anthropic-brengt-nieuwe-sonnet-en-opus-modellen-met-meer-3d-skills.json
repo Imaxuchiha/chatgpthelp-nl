@@ -1,0 +1,68 @@
+{
+ "keyword": "anthropic sonnet opus 3d",
+ "seo_title": "Anthropic Sonnet en Opus: nieuwe 3D-skills, zelfde prijs",
+ "title": "Anthropic brengt nieuwe Sonnet- en Opus-modellen met meer 3D-skills",
+ "meta": "Anthropic lanceert nieuwe Sonnet- en Opus-modellen met betere 3D-skills. De prijzen blijven gelijk. Lees wat dit betekent voor gebruikers en bedrijven in…",
+ "category": "nieuws",
+ "tags": [
+  "anthropic",
+  "claude",
+  "ai-modellen",
+  "3d",
+  "prijzen"
+ ],
+ "intro": "Anthropic heeft nieuwe versies van zijn Sonnet- en Opus-modellen uitgebracht. Beide modellen zijn beter in 3D-werk, meldt TechCrunch. De prijzen blijven hetzelfde als bij de vorige versies.",
+ "takeaways": [
+  "Anthropic brengt nieuwe Sonnet- en Opus-modellen uit.",
+  "De modellen hebben verbeterde 3D-skills, meldt TechCrunch.",
+  "De prijzen voor beide modellen blijven gelijk.",
+  "Anthropic is het bedrijf achter Claude."
+ ],
+ "sections": [
+  {
+   "heading": "Wat er nieuw is aan de modellen",
+   "body": "Anthropic heeft nieuwe versies van Sonnet en Opus uitgebracht. De modellen zijn beter geworden in 3D-taken, volgens TechCrunch. Wat dat precies inhoudt, maakt de bron niet duidelijk.\n\nSonnet en Opus zijn twee modellen van Anthropic, het bedrijf achter Claude. Sonnet is doorgaans het snellere model, Opus het zwaardere model voor lastiger werk. De nieuwe versies bouwen daarop voort.\n\nOver de technische details is nog weinig bekend. TechCrunch noemt geen cijfers of benchmarks. Ook is niet duidelijk welke 3D-taken precies beter gaan."
+  },
+  {
+   "heading": "Prijzen blijven gelijk",
+   "body": "Gebruikers betalen voor de nieuwe modellen hetzelfde als voor de vorige versies. Dat schrijft TechCrunch. Anthropic verhoogt de prijzen dus niet bij deze release.\n\nVoor bedrijven die Claude via de API gebruiken, betekent dit dat de kosten per token gelijk blijven. De rekening wordt dus niet hoger door de overstap naar de nieuwe modellen.\n\nOf de prijzen in euro's ook gelijk blijven, meldt de bron niet. Anthropic rekent doorgaans in dollars, waardoor de koers invloed heeft op wat Nederlandse klanten betalen."
+  },
+  {
+   "heading": "3D-skills: wat dat kan betekenen",
+   "body": "3D-skills zijn relevant voor werk met driedimensionale modellen en scènes. Denk aan ontwerp, visualisatie en het maken van 3D-content. AI-modellen kunnen daarbij helpen met code, beschrijvingen of aanpassingen.\n\nTechCrunch geeft geen voorbeelden van wat de nieuwe modellen precies beter doen. Het blijft dus gissen hoe groot de sprong is. Wie 3D-werk met Claude doet, kan de nieuwe versies zelf testen.\n\nAnthropic heeft nog geen uitgebreide documentatie gedeeld over de 3D-verbeteringen. Meer details kunnen later volgen."
+  },
+  {
+   "heading": "Beschikbaarheid in Nederland",
+   "body": "Claude is in Nederland beschikbaar via de website en de app. Ook de API is hier te gebruiken. De nieuwe Sonnet- en Opus-modellen komen daarmee in principe ook voor Nederlandse gebruikers beschikbaar.\n\nTechCrunch meldt geen aparte uitrol per land. Het is dus niet bekend of Nederland anders wordt behandeld dan andere markten. Anthropic heeft daar niets over gezegd."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse gebruikers en bedrijven verandert er weinig aan de kosten. Wie Claude al gebruikt, kan de nieuwe Sonnet- en Opus-modellen inzetten tegen dezelfde prijs. Bedrijven die 3D-werk doen, zoals ontwerpbureaus of visualisatiestudio's, kunnen de verbeterde skills testen. Let wel op de dollarprijzen: de wisselkoers bepaalt wat je in euro's betaalt. Concrete cijfers over de 3D-verbeteringen ontbreken nog.",
+ "faq": [
+  {
+   "q": "wat is het verschil tussen Sonnet en Opus?",
+   "a": "Sonnet en Opus zijn twee modellen van Anthropic. Sonnet is meestal sneller, Opus zwaarder voor lastiger taken. Beide kregen nu een nieuwe versie met betere 3D-skills."
+  },
+  {
+   "q": "blijven de prijzen van Claude gelijk?",
+   "a": "Ja, volgens TechCrunch blijven de prijzen voor de nieuwe Sonnet- en Opus-modellen gelijk aan die van de vorige versies."
+  },
+  {
+   "q": "zijn de nieuwe modellen in Nederland beschikbaar?",
+   "a": "Claude is in Nederland beschikbaar via website, app en API. TechCrunch meldt geen aparte uitrol per land, dus de nieuwe modellen komen in principe ook hier beschikbaar."
+  }
+ ],
+ "slug": "anthropic-brengt-nieuwe-sonnet-en-opus-modellen-met-meer-3d-skills",
+ "kind": "news",
+ "date": "2026-12-22",
+ "published": "2026-12-22T11:29",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+  }
+ ],
+ "path": "/nieuws/anthropic-brengt-nieuwe-sonnet-en-opus-modellen-met-meer-3d-skills/",
+ "og": "/img/og/anthropic-brengt-nieuwe-sonnet-en-opus-modellen-met-meer-3d-skills.png",
+ "take": "Gelijke prijzen bij een modelupdate vind ik prima, want dan hoef je niet opnieuw te rekenen. Of die 3D-skills iets opleveren voor mijn werk zie ik pas als ik het zelf draai. Tot die tijd blijft het een aankondiging."
+}

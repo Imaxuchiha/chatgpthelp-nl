@@ -1,83 +1,5 @@
 [
  {
-  "at": "2026-10-28T18:20:30",
-  "slug": "",
-  "title": "ChatGPT prompts in het Nederlands: praktische gids",
-  "kind": "evergreen",
-  "rood": [
-   "S10",
-   "S4",
-   "S6",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-28T21:58:16",
-  "slug": "",
-  "title": "Gemini 4 Carbon: Google's nieuwste AI-model dat je niet kunt gebruiken",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-28T21:58:25",
-  "slug": "",
-  "title": "OpenAI en ServiceNow breiden samenwerking uit naar workflows",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S6",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-28T21:58:35",
-  "slug": "",
-  "title": "AI in de organisatie: OpenAI schetst drie plekken in het org chart",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T11:09:30",
-  "slug": "",
-  "title": "ChatGPT sms sturen via Google Berichten en iMessage",
-  "kind": "news",
-  "rood": [
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T11:09:40",
-  "slug": "",
-  "title": "AP geeft incassobureaus advies over verantwoorde inzet van AI",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-29T11:09:47",
   "slug": "",
   "title": "Meta lanceert Waddle World, een AI-huisdier dat lijkt op Tamagotchi",
@@ -6393,6 +6315,79 @@
   "rood": [
    "S8",
    "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T11:27:40",
+  "slug": "",
+  "title": "Consumentenbond waarschuwt voor AI-assistent Muse in WhatsApp",
+  "kind": "news",
+  "rood": [
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T11:27:50",
+  "slug": "",
+  "title": "Werkgevers leggen vaker AI-afspraken vast in cao",
+  "kind": "news",
+  "rood": [],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T11:27:56",
+  "slug": "",
+  "title": "Meta AI-assistent Muse in WhatsApp: Consumentenbond raadt gebruik af",
+  "kind": "news",
+  "rood": [
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T11:28:03",
+  "slug": "",
+  "title": "Anthropic brengt nieuwe Sonnet- en Opus-modellen met meer 3D-skills",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S6",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T11:28:41",
+  "slug": "",
+  "title": "Anthropic Sonnet Opus 3D: wat koop je ermee?",
+  "kind": "column",
+  "rood": [
+   "S2",
+   "S5",
+   "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T11:28:56",
+  "slug": "",
+  "title": "Anthropic Sonnet Opus 3D: wat koop je ermee?",
+  "kind": "column",
+  "rood": [
+   "S2",
+   "S5",
+   "S6"
   ],
   "andere_fouten": 0,
   "stand": "meten"
