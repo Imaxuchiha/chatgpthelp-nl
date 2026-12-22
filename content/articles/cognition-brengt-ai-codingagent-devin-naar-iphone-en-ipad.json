@@ -1,0 +1,68 @@
+{
+ "keyword": "devin iphone",
+ "seo_title": "Devin iphone: AI-codingagent van Cognition op iPhone",
+ "title": "Cognition brengt AI-codingagent Devin naar iPhone en iPad",
+ "meta": "Cognition lanceert Devin voor iPhone en iPad. Ontdek wat je als ontwikkelaar op je telefoon kunt doen en wat dit betekent voor teams in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "devin",
+  "cognition",
+  "ai-coding",
+  "ontwikkelaars",
+  "iphone"
+ ],
+ "intro": "Cognition heeft zijn AI-codingagent Devin beschikbaar gemaakt voor iPhone en iPad. Ontwikkelaars kunnen daardoor programmeertaken delegeren, pull requests beoordelen en code samenvoegen zonder achter hun computer te hoeven zitten. Dat meldt TechCrunch.",
+ "takeaways": [
+  "Devin van Cognition is nu beschikbaar op iPhone en iPad.",
+  "Je kunt op je telefoon codeertaken overdragen aan de agent.",
+  "Pull requests beoordelen en code samenvoegen kan ook mobiel.",
+  "Cognition noemt geen prijzen of een releasedatum voor Nederland."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Devin op je telefoon kan",
+   "body": "Devin is een AI-agent die programmeertaken uitvoert. Cognition brengt de agent nu naar de iPhone en iPad, meldt TechCrunch. Je kunt vanuit de app taken aan Devin geven en de voortgang volgen.\n\nOok het beoordelen van pull requests hoort erbij. Een pull request is een verzoek om wijzigingen in code samen te voegen. Op de telefoon kun je die wijzigingen bekijken en goedkeuren.\n\nDaarna kan Devin de code samenvoegen. Je hoeft dus niet meer achter je laptop te kruipen voor elke kleine controle."
+  },
+  {
+   "heading": "Waarom mobiel werken telt",
+   "body": "Veel ontwikkelaars krijgen vragen over code buiten werktijd. Een collega wil een review, of een taak moet snel door. Met Devin op de telefoon kun je zo'n verzoek oppakken zonder je computer te starten.\n\nCognition richt zich hiermee op het moment tussen vergaderingen door. De agent draait op de servers van het bedrijf. Je telefoon is het bedieningspaneel.\n\nTechCrunch noemt geen details over de app zelf. Over de prijs en de beschikbaarheid in Europa is nog niets bekend."
+  },
+  {
+   "heading": "Wat betekent dit voor Nederlandse ontwikkelaars",
+   "body": "Nederlandse ontwikkelaars kunnen Devin nu ook mobiel gebruiken, als ze al een account hebben. De app is gekoppeld aan dezelfde agent als op de desktop. Je taken en reviews blijven dus op één plek.\n\nVoor teams betekent dit meer flexibiliteit. Een review kan sneller worden afgerond, ook als iemand onderweg is. Dat scheelt wachttijd in een project.\n\nLet wel op je code en gegevens. Wie Devin gebruikt, geeft de agent toegang tot een repository. Spreek binnen je team af wie dat mag doen en welke rechten de agent krijgt."
+  },
+  {
+   "heading": "Nog geen prijzen of Europese details",
+   "body": "Cognition heeft geen prijzen genoemd voor de mobiele versie. Ook is niet duidelijk of er een apart abonnement nodig is. TechCrunch geeft daar geen antwoord op.\n\nOver de beschikbaarheid in Nederland en de rest van de EU is nog niets bekend. De app verschijnt in de App Store, maar een Europese lanceerdatum noemt de bron niet.\n\nWie Devin al gebruikt, kan de app waarschijnlijk direct koppelen aan een bestaand account. Bevestiging daarvan ontbreekt nog."
+  }
+ ],
+ "nl_angle": "Voor ontwikkelaars in Nederland betekent dit dat je Devin ook onderweg kunt inzetten. Je kunt een taak delegeren of een pull request bekijken vanuit de trein of tussen twee afspraken door. Teams moeten wel afspraken maken over toegang tot code en over wie wijzigingen mag goedkeuren. Prijzen en een Europese releasedatum zijn nog niet bekend.",
+ "faq": [
+  {
+   "q": "Wat is Devin van Cognition?",
+   "a": "Devin is een AI-agent die programmeertaken uitvoert. Cognition heeft de agent nu ook voor iPhone en iPad uitgebracht."
+  },
+  {
+   "q": "Kan ik Devin op mijn iPhone gebruiken?",
+   "a": "Ja, de app is beschikbaar voor iPhone en iPad. Je kunt er taken delegeren, pull requests beoordelen en code samenvoegen."
+  },
+  {
+   "q": "Wat kost Devin op mobiel?",
+   "a": "Cognition heeft nog geen prijzen genoemd voor de mobiele versie. Ook de beschikbaarheid in Nederland is nog niet bevestigd."
+  }
+ ],
+ "slug": "cognition-brengt-ai-codingagent-devin-naar-iphone-en-ipad",
+ "kind": "news",
+ "date": "2026-12-22",
+ "published": "2026-12-22T19:15",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  }
+ ],
+ "path": "/nieuws/cognition-brengt-ai-codingagent-devin-naar-iphone-en-ipad/",
+ "og": "/img/og/cognition-brengt-ai-codingagent-devin-naar-iphone-en-ipad.png",
+ "take": "Een codingagent op je telefoon klinkt leuk, maar ik vraag me af wat het per uur oplevert. Ik bouw mijn eigen automatisering met Claude Code, en dat werkt juist omdat het zelf bestanden en scripts aanstuurt. Devin op een iPhone is voor mij pas interessant als het aantoonbaar tijd scheelt die ik kan aanwijzen."
+}

@@ -1,83 +1,5 @@
 [
  {
-  "at": "2026-10-29T11:09:47",
-  "slug": "",
-  "title": "Meta lanceert Waddle World, een AI-huisdier dat lijkt op Tamagotchi",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T11:10:34",
-  "slug": "",
-  "title": "92% van je budget naar de verkeerde landversie: zo los je dat op",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S4",
-   "S5",
-   "S6"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T11:10:48",
-  "slug": "",
-  "title": "92% van je budget naar de verkeerde landversie: zo los je dat op",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S4",
-   "S5",
-   "S6"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T11:11:08",
-  "slug": "",
-  "title": "Meta Waddle World: AI-huisdier is vooral afleiding",
-  "kind": "column",
-  "rood": [
-   "S6"
-  ],
-  "andere_fouten": 2,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:31:27",
-  "slug": "",
-  "title": "Kamer wil verbod op generatieve AI voor basisschoolleerlingen",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:31:36",
-  "slug": "",
-  "title": "OpenAI detecteert ai-model misalignment met gelaagde monitoring",
-  "kind": "news",
-  "rood": [
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-29T18:31:48",
   "slug": "",
   "title": "AI energieverbruik: zoveel stroom kost een vraag aan ChatGPT",
@@ -6388,6 +6310,82 @@
    "S2",
    "S5",
    "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T19:13:44",
+  "slug": "",
+  "title": "AI-assistent in WhatsApp: Consumentenbond waarschuwt voor kosten",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 2,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T19:13:50",
+  "slug": "",
+  "title": "Experts: belofte van Anthropic om AI te vertragen betekent weinig",
+  "kind": "news",
+  "rood": [
+   "S10"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T19:13:57",
+  "slug": "",
+  "title": "Reclame in AI-gesprekken: Google wil advertenties in chats",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S5",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T19:14:02",
+  "slug": "",
+  "title": "OpenAI opent kantoor in Toronto en werft Canadezen",
+  "kind": "news",
+  "rood": [
+   "S11"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T19:14:08",
+  "slug": "",
+  "title": "Cognition brengt AI-codingagent Devin naar iPhone en iPad",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T19:14:42",
+  "slug": "",
+  "title": "Google wil advertenties in AI-chats: dit is mijn zorg",
+  "kind": "column",
+  "rood": [
+   "S10",
+   "S4"
   ],
   "andere_fouten": 0,
   "stand": "meten"

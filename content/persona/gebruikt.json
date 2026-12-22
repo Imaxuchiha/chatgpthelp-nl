@@ -50,7 +50,9 @@
   "Les budget-verhogen-niets",
   "Les hersync-wist-labels",
   "elevenlabs-opgezegd",
-  "budget-knoppen-mens"
+  "budget-knoppen-mens",
+  "Les budget-verhogen-niets",
+  "Les juni-doorbraak-schalen"
  ],
  "tools": [
   "Claude Code (Anthropic)",
@@ -82,6 +84,7 @@
   "claude-code-abonnement-zo-bespaar-je-op-api-kosten",
   "ai-klantenservice-chatbots-waarom-ik-er-niet-in-geloof",
   "chatgpt-live-video-leuke-gimmick-maar-dit-koop-ik-niet",
-  "ai-agent-budgetten-mijn-harde-grens-bij-de-geldknop"
+  "ai-agent-budgetten-mijn-harde-grens-bij-de-geldknop",
+  "google-wil-advertenties-in-ai-chats-dit-is-mijn-zorg"
  ]
 }

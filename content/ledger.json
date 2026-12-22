@@ -1,29 +1,5 @@
 {
  "seen": {
-  "b6b1e4118c": {
-   "at": "2026-09-23T12:05:05.292317",
-   "why": "ok"
-  },
-  "cb46fb2f83": {
-   "at": "2026-09-23T12:06:05.292317",
-   "why": "ok"
-  },
-  "ce45d8dc0f": {
-   "at": "2026-09-23T12:07:05.292317",
-   "why": "ok"
-  },
-  "9d02eeb8ce": {
-   "at": "2026-09-23T17:33:32.903190",
-   "why": "ok"
-  },
-  "1d77064cbe": {
-   "at": "2026-09-23T17:34:32.903190",
-   "why": "ok"
-  },
-  "95c888b471": {
-   "at": "2026-09-23T17:35:32.903190",
-   "why": "ok"
-  },
   "7cff1964bf": {
    "at": "2026-09-23T21:38:17.010850",
    "why": "ok"
@@ -3687,12 +3663,29 @@
   "353ec62059": {
    "at": "2026-12-22T11:29:28.957829",
    "why": "ok"
+  },
+  "48baf6c1a6": {
+   "at": "2026-12-22T19:13:33.056840",
+   "why": "poort"
+  },
+  "fd670813f0": {
+   "at": "2026-12-22T19:13:33.056840",
+   "why": "ok"
+  },
+  "70948406ba": {
+   "at": "2026-12-22T19:14:33.056840",
+   "why": "ok"
+  },
+  "28d968d7b7": {
+   "at": "2026-12-22T19:15:33.056840",
+   "why": "poort"
+  },
+  "a69e19d160": {
+   "at": "2026-12-22T19:15:33.056840",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Anthropic geeft oprichters 50,1% stemrecht voor beursgang",
-  "AI ontwerpt chips: waar staan we in 2026?",
-  "Meta Muse AI: persoonlijke agent verslaat ChatGPT in eerste cijfers",
   "Codex voor bedrijven: Proaction verkoopt 60% meer en bespaart 75 uur",
   "Anthropic betaalt Akamai 11,6 miljard dollar voor cloud",
   "AI-oplichters stelen 95 miljoen euro van Italiaanse bank",
@@ -4289,6 +4282,9 @@
   "Google verwijdert blog over AI-zoekverkeer na redactiefout",
   "Consumentenbond waarschuwt voor AI-assistent Muse in WhatsApp",
   "Werkgevers leggen vaker AI-afspraken vast in cao",
-  "Anthropic brengt nieuwe Sonnet- en Opus-modellen met meer 3D-skills"
+  "Anthropic brengt nieuwe Sonnet- en Opus-modellen met meer 3D-skills",
+  "Experts: belofte van Anthropic om AI te vertragen betekent weinig",
+  "Reclame in AI-gesprekken: Google wil advertenties in chats",
+  "Cognition brengt AI-codingagent Devin naar iPhone en iPad"
  ]
 }
