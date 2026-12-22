@@ -1,43 +1,5 @@
 [
  {
-  "at": "2026-10-29T18:31:48",
-  "slug": "",
-  "title": "AI energieverbruik: zoveel stroom kost een vraag aan ChatGPT",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:31:56",
-  "slug": "",
-  "title": "Dream bouwt AI-wereldmodel voor de bouw met 17 miljoen dollar",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:32:04",
-  "slug": "",
-  "title": "Microsoft biedt 60.000 werknemers vertrekregeling aan door ai",
-  "kind": "news",
-  "rood": [
-   "S6"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-29T18:32:13",
   "slug": "",
   "title": "NYT Cooking test AI die recepten aanpast en schaalt",
@@ -6386,6 +6348,50 @@
   "rood": [
    "S10",
    "S4"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T22:23:46",
+  "slug": "",
+  "title": "ChatGPT voor financiële diensten krijgt upgrade met GPT-6.3 Astra",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T22:23:52",
+  "slug": "",
+  "title": "OpenAI safety cases: wanneer een training start of pauzeert",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S5",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-22T22:23:57",
+  "slug": "",
+  "title": "Friend AI-hanger doet klusjes voor 999 dollar per maand",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S8",
+   "S9"
   ],
   "andere_fouten": 0,
   "stand": "meten"

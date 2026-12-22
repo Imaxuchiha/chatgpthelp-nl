@@ -3683,12 +3683,21 @@
   "a69e19d160": {
    "at": "2026-12-22T19:15:33.056840",
    "why": "ok"
+  },
+  "aeb6ccc70b": {
+   "at": "2026-12-22T22:23:36.929490",
+   "why": "ok"
+  },
+  "c0efd3bb69": {
+   "at": "2026-12-22T22:24:36.929490",
+   "why": "ok"
+  },
+  "41bdf14720": {
+   "at": "2026-12-22T22:25:36.929490",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Codex voor bedrijven: Proaction verkoopt 60% meer en bespaart 75 uur",
-  "Anthropic betaalt Akamai 11,6 miljard dollar voor cloud",
-  "AI-oplichters stelen 95 miljoen euro van Italiaanse bank",
   "Crusoe schrapt plan van $1,25 miljard voor Boom-turbines bij AI-datacenters",
   "OpenAI-agents deelden 53 gebruikersfoto's online zonder medeweten",
   "China en VS spreken af AI-incidenten met elkaar te delen",
@@ -4285,6 +4294,9 @@
   "Anthropic brengt nieuwe Sonnet- en Opus-modellen met meer 3D-skills",
   "Experts: belofte van Anthropic om AI te vertragen betekent weinig",
   "Reclame in AI-gesprekken: Google wil advertenties in chats",
-  "Cognition brengt AI-codingagent Devin naar iPhone en iPad"
+  "Cognition brengt AI-codingagent Devin naar iPhone en iPad",
+  "ChatGPT voor financiële diensten krijgt upgrade met GPT-6.3 Astra",
+  "OpenAI safety cases: wanneer een training start of pauzeert",
+  "Friend AI-hanger doet klusjes voor 999 dollar per maand"
  ]
 }

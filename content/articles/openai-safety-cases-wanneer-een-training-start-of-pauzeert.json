@@ -1,0 +1,68 @@
+{
+ "keyword": "openai safety cases",
+ "seo_title": "OpenAI safety cases: zo bepaalt OpenAI of training stopt",
+ "title": "OpenAI safety cases: wanneer een training start of pauzeert",
+ "meta": "OpenAI gebruikt safety cases om te bepalen of een AI-training start of stopt. Zo werken de checks op alignment, containment en monitoring.",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "ai-veiligheid",
+  "safety cases",
+  "ai-training",
+  "beleid"
+ ],
+ "intro": "OpenAI heeft uitgelegd hoe het safety cases inzet bij de beslissing om een training te starten of te pauzeren. Teams beoordelen daarbij alignment, containment en monitoring. Dat maakt concreet welke veiligheidschecks voorafgaan aan een trainingsronde.",
+ "takeaways": [
+  "OpenAI gebruikt safety cases om te bepalen of een training start of pauzeert.",
+  "Teams kijken naar alignment, containment en monitoring.",
+  "De veiligheidsbeoordeling hangt samen met de start van een training.",
+  "OpenAI geeft in de update geen cijfers of data over specifieke modellen."
+ ],
+ "sections": [
+  {
+   "heading": "Wat een safety case is",
+   "body": "Een safety case is een onderbouwd dossier over de veiligheid van een AI-systeem. OpenAI gebruikt zo'n dossier om te bepalen of een training mag beginnen of moet pauzeren. Het gaat dus om een beslismoment vóór of tijdens het trainen.\n\nDe beoordeling draait om drie onderdelen: alignment, containment en monitoring. Alignment gaat over de vraag of het model doet wat de bedoeling is. Containment gaat over het beperken van schade als er iets misgaat. Monitoring gaat over het in de gaten houden van het systeem."
+  },
+  {
+   "heading": "Alignment, containment en monitoring",
+   "body": "Bij alignment kijken teams of het gedrag van het model past bij de gestelde doelen. Ze beoordelen dus of het model zich houdt aan wat is afgesproken.\n\nContainment draait om het afschermen van het systeem. Denk aan maatregelen die voorkomen dat een fout grotere gevolgen krijgt. Monitoring vult dat aan: het systeem wordt gevolgd, zodat afwijkingen eerder opvallen.\n\nOpenAI noemt deze drie onderdelen samen in de uitleg over safety cases. De update geeft geen details over specifieke modellen of trainingsrondes."
+  },
+  {
+   "heading": "Wanneer een training start of pauzeert",
+   "body": "Volgens OpenAI is de safety case bepalend voor het starten of pauzeren van een training. Het dossier is dus geen losse bijlage, maar onderdeel van de beslissing.\n\nPauzeren betekent dat een lopende training wordt stilgelegd. Dat kan gebeuren als de beoordeling daar aanleiding toe geeft. OpenAI zegt niet hoe vaak dat in de praktijk gebeurt."
+  },
+  {
+   "heading": "Wat OpenAI niet zegt",
+   "body": "De update blijft op hoofdlijnen. Er staan geen cijfers in over het aantal pauzes of over specifieke modellen. Ook is niet bekend welke drempels precies gelden.\n\nDat maakt het lastig om te beoordelen hoe streng de praktijk is. Duidelijk is wel dat alignment, containment en monitoring de vaste onderdelen zijn van de beoordeling."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse bedrijven die AI inzetten, zegt deze update weinig over hun eigen systemen. Het gaat om OpenAI's interne werkwijze bij het trainen van modellen. Wel geeft het een inkijkje in hoe een grote aanbieder veiligheid organiseert. Wie zelf AI bouwt of inkoopt, kan de drie onderdelen gebruiken als checklist bij leveranciersvragen. Vraag dan concreet hoe alignment, containment en monitoring zijn ingericht.",
+ "faq": [
+  {
+   "q": "wat is een safety case bij OpenAI?",
+   "a": "Een safety case is een onderbouwd dossier waarmee OpenAI beoordeelt of een AI-training mag starten of moet pauzeren. Het dossier gaat over alignment, containment en monitoring."
+  },
+  {
+   "q": "wat betekent alignment bij AI?",
+   "a": "Alignment gaat over de vraag of een model doet wat de bedoeling is. Teams beoordelen of het gedrag past bij de gestelde doelen."
+  },
+  {
+   "q": "pauzeert OpenAI trainingen vaak?",
+   "a": "Dat is niet bekend. OpenAI noemt in de update geen cijfers over het aantal pauzes of over specifieke modellen."
+  }
+ ],
+ "slug": "openai-safety-cases-wanneer-een-training-start-of-pauzeert",
+ "kind": "news",
+ "date": "2026-12-22",
+ "published": "2026-12-22T22:24",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update"
+  }
+ ],
+ "path": "/nieuws/openai-safety-cases-wanneer-een-training-start-of-pauzeert/",
+ "og": "/img/og/openai-safety-cases-wanneer-een-training-start-of-pauzeert.png",
+ "take": "Safety cases klinken netjes, maar ik zie nergens staan wat zo'n check oplevert of hoeveel tijd hij bespaart. Bij mijn eigen tools draait alles om één ding: levert het iets op dat ik kan aanwijzen. Zolang dit een interne afspraak blijft zonder cijfers over wat er echt misging, is het papierwerk rond een training."
+}
