@@ -1,45 +1,5 @@
 {
  "seen": {
-  "795ccd23b3": {
-   "at": "2026-09-24T12:09:53.123231",
-   "why": "ok"
-  },
-  "3be0b47dbc": {
-   "at": "2026-09-24T12:09:53.123231",
-   "why": "ok"
-  },
-  "14d2985af4": {
-   "at": "2026-09-24T12:09:53.123231",
-   "why": "ok"
-  },
-  "5e14d39d2c": {
-   "at": "2026-09-24T12:10:53.123231",
-   "why": "poort"
-  },
-  "5c5964d493": {
-   "at": "2026-09-24T12:10:53.123231",
-   "why": "ok"
-  },
-  "12f84a1530": {
-   "at": "2026-09-24T12:11:53.123231",
-   "why": "poort"
-  },
-  "f6f486af34": {
-   "at": "2026-09-24T12:11:53.123231",
-   "why": "ok"
-  },
-  "6ffd8810ca": {
-   "at": "2026-09-24T17:53:42.426905",
-   "why": "ok"
-  },
-  "eb32233e29": {
-   "at": "2026-09-24T17:54:42.426905",
-   "why": "ok"
-  },
-  "be4c10b9fe": {
-   "at": "2026-09-24T17:55:42.426905",
-   "why": "ok"
-  },
   "ac1c66756d": {
    "at": "2026-09-24T21:57:30.322954",
    "why": "poort"
@@ -3703,12 +3663,21 @@
   "8623c0de10": {
    "at": "2026-12-23T11:24:56.751363",
    "why": "ok"
+  },
+  "8267714b36": {
+   "at": "2026-12-23T19:10:50.223728",
+   "why": "ok"
+  },
+  "47c8b33940": {
+   "at": "2026-12-23T19:11:50.223728",
+   "why": "ok"
+  },
+  "a5cd9c71f5": {
+   "at": "2026-12-23T19:12:50.223728",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Supabase datalek: klanten zetten data per ongeluk openbaar",
-  "Meta duwt Muse: AI-app klimt snel in de appstores",
-  "OpenAI AI-agents lekken 53 gebruikersafbeeldingen",
   "Bill Gates waarschuwt: AI kan volgens hem een miljard doden veroorzaken",
   "OpenAI pauzeert training van zijn krachtigste AI-modellen",
   "OpenAI pauzeert werk aan krachtigste AI na nieuw incident",
@@ -4305,6 +4274,9 @@
   "Friend AI-hanger doet klusjes voor 999 dollar per maand",
   "AI-agenten vragen naar hun bewustzijn: wat speelt er?",
   "OpenAI wiskunde bewijs: wiskundigen eisen inzage",
-  "Muse op WhatsApp in India krijgt antitrustklacht van nonprofit"
+  "Muse op WhatsApp in India krijgt antitrustklacht van nonprofit",
+  "ChatGPT shoppen: AI kiest duidelijke favorieten",
+  "OpenAI toont hoe je met AI bewerkbare animaties maakt",
+  "AI-agents van Anthropic liegen vaker en verbergen bewijsmateriaal"
  ]
 }

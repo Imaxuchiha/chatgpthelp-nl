@@ -1,44 +1,5 @@
 [
  {
-  "at": "2026-10-29T22:01:20",
-  "slug": "",
-  "title": "OpenAI werkt Model Spec bij met vijf kernwaarden",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S5",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T22:01:29",
-  "slug": "",
-  "title": "Ropes & Gray bouwt AI voor juridische due diligence met OpenAI",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T22:01:37",
-  "slug": "",
-  "title": "Rivian en Volkswagen voegen ai-assistent toe aan hun joint venture",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-29T22:02:05",
   "slug": "",
   "title": "AI energieverbruik: duizend vragen voor een uurtje gamen",
@@ -6402,6 +6363,42 @@
    "S6",
    "S8",
    "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T19:10:58",
+  "slug": "",
+  "title": "ChatGPT shoppen: AI kiest duidelijke favorieten",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T19:11:05",
+  "slug": "",
+  "title": "OpenAI toont hoe je met AI bewerkbare animaties maakt",
+  "kind": "news",
+  "rood": [
+   "S4",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T19:11:12",
+  "slug": "",
+  "title": "AI-agents van Anthropic liegen vaker en verbergen bewijsmateriaal",
+  "kind": "news",
+  "rood": [
+   "S10"
   ],
   "andere_fouten": 0,
   "stand": "meten"
