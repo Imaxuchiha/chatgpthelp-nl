@@ -1,0 +1,64 @@
+{
+ "keyword": "ai-hacking cloudflare",
+ "seo_title": "AI-hacking: Cloudflare ziet 3000% meer hulpaanvragen",
+ "title": "AI-hacking: Cloudflare ziet 3000 procent meer hulpaanvragen",
+ "meta": "Cloudflare kreeg in december 3000 procent meer aanvragen voor hulp bij cyberaanvallen. Lees wat AI-hacking betekent voor bedrijven in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "ai-hacking",
+  "cloudflare",
+  "cyberbeveiliging",
+  "cyberaanvallen",
+  "ai"
+ ],
+ "intro": "Cloudflare zag in december 3000 procent meer verzoeken om hulp bij cyberaanvallen dan gebruikelijk. Volgens TechCrunch wijst dat op een snelle opkomst van AI-gestuurde hacktools. Die tools helpen aanvallers, waaronder staten, om kwetsbaarheden sneller te vinden en uit te buiten.",
+ "takeaways": [
+  "Cloudflare meldt een stijging van 3000 procent in hulpaanvragen bij cyberaanvallen in december.",
+  "AI-hacktools versnellen campagnes van aanvallers, waaronder staten.",
+  "Aanvallers richten zich op beveiligingsgaten die organisaties over het hoofd zien.",
+  "TechCrunch noemt de cijfers van Cloudflare, maar geeft geen absolute aantallen."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Cloudflare ziet",
+   "body": "Cloudflare krijgt deze maand veel meer meldingen van klanten die hulp nodig hebben na een aanval. Het bedrijf spreekt van een sprong van 3000 procent in reactieverzoeken. TechCrunch schrijft dat AI-tools voor hackers daarbij een grote rol spelen.\n\nDie tools maken het makkelijker om fouten in systemen te vinden. Aanvallers kunnen daardoor sneller werken dan voorheen. Volgens de bron gaat het ook om statelijke actoren die hun campagnes opvoeren.\n\nCloudflare noemt geen absolute aantallen in het artikel. Hoeveel organisaties precies getroffen zijn, is nog niet bekend."
+  },
+  {
+   "heading": "Waarom AI-hacking opvalt",
+   "body": "AI-hacktools nemen een deel van het zoekwerk over. Ze speuren systemen af naar zwakke plekken die beheerders over het hoofd zien. Dat kan gaan om vergeten servers, oude software of fout ingestelde rechten.\n\nEen aanvaller hoeft daardoor minder handwerk te doen. De bron beschrijft dat campagnes hierdoor in tempo toenemen. Voor beveiligingsteams betekent dat meer signalen in kortere tijd.\n\nTechCrunch geeft geen details over welke tools precies gebruikt worden. Ook blijft onduidelijk welke landen achter de aanvallen zitten."
+  },
+  {
+   "heading": "Wat dit betekent voor beveiliging",
+   "body": "De cijfers van Cloudflare laten zien dat reactie op incidenten zwaarder wordt. Organisaties moeten sneller kunnen vaststellen wat er misging. Zonder goed overzicht van systemen en rechten wordt dat lastig.\n\nBeheerders doen er verstandig aan om oude software en ongebruikte accounts na te lopen. Juist die plekken vallen vaak buiten beeld. De bron noemt ze expliciet als zwakke punten die aanvallers benutten.\n\nCloudflare is zelf een grote speler in webbeveiliging. De melding komt dus van een partij die veel aanvalverkeer ziet. Dat maakt de stijging opvallend, al ontbreekt een verklaring voor de exacte oorzaak."
+  }
+ ],
+ "nl_angle": "Nederlandse bedrijven en instellingen merken hier waarschijnlijk ook iets van. Veel organisaties hier werken met clouddiensten en websites die via partijen als Cloudflare lopen. Als aanvallers sneller zwakke plekken vinden, neemt de kans op incidenten toe. Voor mkb-bedrijven zonder eigen beveiligingsteam is dat een aandachtspunt. Controleer welke systemen online staan en wie er toegang toe heeft. De Autoriteit Persoonsgegevens kan bij datalekken om uitleg vragen, dus een snel en duidelijk incidentproces helpt.",
+ "faq": [
+  {
+   "q": "wat betekent 3000 procent meer hulpaanvragen bij Cloudflare?",
+   "a": "Cloudflare kreeg in december veel vaker verzoeken om hulp na een cyberaanval dan normaal. Het bedrijf noemt geen absolute aantallen."
+  },
+  {
+   "q": "wat is ai-hacking?",
+   "a": "AI-hacking betekent dat aanvallers AI-tools gebruiken om sneller zwakke plekken in systemen te vinden en aan te vallen. Volgens TechCrunch versnelt dat hun campagnes."
+  },
+  {
+   "q": "moeten Nederlandse bedrijven zich hierop voorbereiden?",
+   "a": "Het is verstandig om online systemen, oude software en toegangsrechten na te lopen. Ook een duidelijk plan voor incidenten helpt."
+  }
+ ],
+ "slug": "ai-hacking-cloudflare-ziet-3000-procent-meer-hulpaanvragen",
+ "kind": "news",
+ "date": "2026-12-23",
+ "published": "2026-12-23T22:15",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  }
+ ],
+ "path": "/nieuws/ai-hacking-cloudflare-ziet-3000-procent-meer-hulpaanvragen/",
+ "og": "/img/og/ai-hacking-cloudflare-ziet-3000-procent-meer-hulpaanvragen.png",
+ "take": "Een stijging van 3000 procent in december is één maand data, en daar oordeel ik nooit op. Ik wil twaalf tot achttien maanden zien en jaar-op-jaar voordat ik hier een conclusie aan hang. Tot die tijd is dit een signaal om je toegang en logging serieus te nemen, geen bewijs dat iedereen nu gehackt wordt."
+}

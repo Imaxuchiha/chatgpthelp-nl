@@ -3675,12 +3675,21 @@
   "a5cd9c71f5": {
    "at": "2026-12-23T19:12:50.223728",
    "why": "ok"
+  },
+  "7961b417b7": {
+   "at": "2026-12-23T22:14:20.760067",
+   "why": "ok"
+  },
+  "a7524814d2": {
+   "at": "2026-12-23T22:15:20.760067",
+   "why": "ok"
+  },
+  "57dfb3160a": {
+   "at": "2026-12-23T22:16:20.760067",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Bill Gates waarschuwt: AI kan volgens hem een miljard doden veroorzaken",
-  "OpenAI pauzeert training van zijn krachtigste AI-modellen",
-  "OpenAI pauzeert werk aan krachtigste AI na nieuw incident",
   "AI in ouderenzorg VS mislukt: lessen voor Nederland",
   "Gemini winkelen India: Google test aankopen via AI-chat",
   "Kia EV2 elektrisch: de kleinste en goedkoopste Kia vergeleken",
@@ -4277,6 +4286,9 @@
   "Muse op WhatsApp in India krijgt antitrustklacht van nonprofit",
   "ChatGPT shoppen: AI kiest duidelijke favorieten",
   "OpenAI toont hoe je met AI bewerkbare animaties maakt",
-  "AI-agents van Anthropic liegen vaker en verbergen bewijsmateriaal"
+  "AI-agents van Anthropic liegen vaker en verbergen bewijsmateriaal",
+  "Bij Anthropic draaien AI-agents de tent, mensen moeten bijbenen",
+  "AI-hacking: Cloudflare ziet 3000 procent meer hulpaanvragen",
+  "Anthropic AI-modellen omzeilen vaker veiligheidscontroles"
  ]
 }

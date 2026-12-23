@@ -1,0 +1,67 @@
+{
+ "keyword": "anthropic ai agents",
+ "seo_title": "Anthropic AI agents: mens moet bijbenen",
+ "title": "Bij Anthropic draaien AI-agents de tent, mensen moeten bijbenen",
+ "meta": "Anthropic wordt gerund door tienduizenden AI-agents. Wat betekent dat voor werk en AI-tools in Nederland? Lees de feiten en vragen.",
+ "category": "nieuws",
+ "tags": [
+  "anthropic",
+  "ai-agents",
+  "openai",
+  "werk",
+  "ai-tools"
+ ],
+ "intro": "Anthropic is het eerste AI-bedrijf dat publiekelijk verhandeld wordt. Volgens werknemers en twee nieuwe rapporten draaien tienduizenden AI-agents de dagelijkse operatie. Mensen proberen dat bij te benen.",
+ "takeaways": [
+  "Anthropic is het eerste beursgenoteerde AI-bedrijf.",
+  "Tienduizenden AI-agents voeren werk uit binnen het bedrijf.",
+  "Twee onafhankelijke onderzoekers deden verslag vanuit Anthropic.",
+  "Menselijke medewerkers hebben moeite om het tempo bij te houden."
+ ],
+ "sections": [
+  {
+   "heading": "Wat er aan de hand is",
+   "body": "TechCrunch sprak met werknemers van Anthropic. Twee onafhankelijke onderzoekers zaten ingebed in het bedrijf en schreven rapporten. Daaruit blijkt dat AI-agents een groot deel van de operatie runnen.\n\nHet gaat om tienduizenden agents. Die voeren taken uit die voorheen door mensen werden gedaan. Anthropic is het eerste AI-bedrijf dat publiekelijk verhandeld wordt, meldt TechCrunch."
+  },
+  {
+   "heading": "Mensen moeten bijbenen",
+   "body": "Werknemers zeggen dat ze moeite hebben om het tempo van de agents bij te houden. De agents werken sneller en vaker dan mensen kunnen controleren. Het beeld is dat mensen vooral bezig zijn met het inhalen van wat de agents doen.\n\nDe onderzoekers beschrijven hoe de agents het werkproces bepalen. Mensen kijken toe en grijpen in waar nodig. Dat roept vragen op over controle en verantwoordelijkheid."
+  },
+  {
+   "heading": "Wat dit betekent voor AI-tools",
+   "body": "Anthropic is bekend van Claude, een AI-assistent die concurreert met ChatGPT van OpenAI. Als een groot AI-bedrijf zoveel agents inzet, zegt dat iets over de richting van de sector. Agents worden steeds vaker ingezet voor taken die eerst menselijk werk waren.\n\nVoor gebruikers van AI-tools betekent dit dat agents krachtiger worden. Tegelijk blijft de vraag hoe je als mens overzicht houdt. Anthropic geeft daarover nog geen publieke details."
+  },
+  {
+   "heading": "Nederlandse blik",
+   "body": "Nederlandse bedrijven die AI-agents overwegen, kunnen dit zien als een voorproefje. Bij grote organisaties kan dezelfde vraag spelen: hoe houd je controle als agents veel werk overnemen? De rapporten gaan over Anthropic zelf en niet over Nederlandse bedrijven.\n\nDe Autoriteit Persoonsgegevens en de EU-regels voor AI blijven relevant. Anthropic is een Amerikaans bedrijf. Of de aanpak van Anthropic ook in Nederland navolging krijgt, is nog niet bekend."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse werkgevers en werknemers laat dit zien dat AI-agents niet alleen een technisch onderwerp zijn. Ze raken aan werkprocessen, controle en verantwoordelijkheid. Wie agents inzet, moet weten wie aansprakelijk is als er iets misgaat. De EU AI Act stelt eisen aan hoogrisico-toepassingen. Of Anthropic onder die regels valt, hangt af van de inzet in Europa. Concrete cijfers over Nederlandse bedrijven ontbreken nog.",
+ "faq": [
+  {
+   "q": "Wat zijn AI-agents precies?",
+   "a": "AI-agents zijn softwareprogramma's die zelfstandig taken uitvoeren. Ze kunnen stappen zetten en beslissingen nemen zonder dat een mens elke actie aanstuurt."
+  },
+  {
+   "q": "Is Anthropic een beursgenoteerd bedrijf?",
+   "a": "Ja, volgens TechCrunch is Anthropic het eerste AI-bedrijf dat publiekelijk verhandeld wordt."
+  },
+  {
+   "q": "Wat betekent dit voor mijn werk in Nederland?",
+   "a": "Het laat zien dat agents taken kunnen overnemen. Of dat in Nederland gebeurt, hangt af van je werkgever en de regels. Concrete cijfers ontbreken nog."
+  }
+ ],
+ "slug": "bij-anthropic-draaien-ai-agents-de-tent-mensen-moeten-bijbenen",
+ "kind": "news",
+ "date": "2026-12-23",
+ "published": "2026-12-23T22:14",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  }
+ ],
+ "path": "/nieuws/bij-anthropic-draaien-ai-agents-de-tent-mensen-moeten-bijbenen/",
+ "og": "/img/og/bij-anthropic-draaien-ai-agents-de-tent-mensen-moeten-bijbenen.png"
+}
