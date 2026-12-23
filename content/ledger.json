@@ -1,17 +1,5 @@
 {
  "seen": {
-  "7cff1964bf": {
-   "at": "2026-09-23T21:38:17.010850",
-   "why": "ok"
-  },
-  "f7558dc5c9": {
-   "at": "2026-09-23T21:39:17.010850",
-   "why": "ok"
-  },
-  "8476b2856b": {
-   "at": "2026-09-23T21:40:17.010850",
-   "why": "ok"
-  },
   "795ccd23b3": {
    "at": "2026-09-24T12:09:53.123231",
    "why": "ok"
@@ -3695,12 +3683,29 @@
   "41bdf14720": {
    "at": "2026-12-22T22:25:36.929490",
    "why": "ok"
+  },
+  "bf0a893463": {
+   "at": "2026-12-23T11:22:56.751363",
+   "why": "poort"
+  },
+  "21babb00ff": {
+   "at": "2026-12-23T11:22:56.751363",
+   "why": "high-risk"
+  },
+  "e4e87d0308": {
+   "at": "2026-12-23T11:22:56.751363",
+   "why": "ok"
+  },
+  "17308d4c21": {
+   "at": "2026-12-23T11:23:56.751363",
+   "why": "ok"
+  },
+  "8623c0de10": {
+   "at": "2026-12-23T11:24:56.751363",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "Crusoe schrapt plan van $1,25 miljard voor Boom-turbines bij AI-datacenters",
-  "OpenAI-agents deelden 53 gebruikersfoto's online zonder medeweten",
-  "China en VS spreken af AI-incidenten met elkaar te delen",
   "Supabase datalek: klanten zetten data per ongeluk openbaar",
   "Meta duwt Muse: AI-app klimt snel in de appstores",
   "OpenAI AI-agents lekken 53 gebruikersafbeeldingen",
@@ -4297,6 +4302,9 @@
   "Cognition brengt AI-codingagent Devin naar iPhone en iPad",
   "ChatGPT voor financiële diensten krijgt upgrade met GPT-6.3 Astra",
   "OpenAI safety cases: wanneer een training start of pauzeert",
-  "Friend AI-hanger doet klusjes voor 999 dollar per maand"
+  "Friend AI-hanger doet klusjes voor 999 dollar per maand",
+  "AI-agenten vragen naar hun bewustzijn: wat speelt er?",
+  "OpenAI wiskunde bewijs: wiskundigen eisen inzage",
+  "Muse op WhatsApp in India krijgt antitrustklacht van nonprofit"
  ]
 }

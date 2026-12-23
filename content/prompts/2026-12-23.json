@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: werkgever om thuiswerkvergoeding vragen",
+ "situation": "Je werkt regelmatig thuis en krijgt geen vergoeding. Met deze prompt zet je een nette mail op die je rechten en de cao checkt.",
+ "prompt": "Je bent een Nederlandse arbeidsrechtadviseur met kennis van cao's en de thuiswerkvergoeding. Ik werk bij [BEDRIJFSNAAM] in de functie van [FUNCTIE] en werk gemiddeld [AANTAL] dagen per week thuis. Mijn werkgever vergoedt niets voor thuiswerken. Mijn cao is [CAO OF ONBEKEND]. Schrijf een zakelijke mail aan mijn leidinggevende [NAAM] waarin ik vraag om een thuiswerkvergoeding. Noem de wettelijke en cao-kaders kort, zonder te overdrijven. Geef aan welk bedrag gangbaar is per thuiswerkdag en wat de fiscale ruimte is. Sluit af met een concreet voorstel voor een gesprek. Houd de toon zakelijk en vriendelijk. Maximaal 250 woorden. Zet onder de mail drie punten waarop ik me moet voorbereiden als mijn werkgever weigert. Voorbeeldzin: 'Ik werk sinds [MAAND] structureel [AANTAL] dagen per week thuis en maak daarvoor kosten.'",
+ "tip": "Vul je cao in als je die kent; dan wordt het advies over de vergoeding veel specifieker.",
+ "tags": [
+  "werk",
+  "thuiswerken",
+  "arbeidsvoorwaarden",
+  "mail"
+ ],
+ "date": "2026-12-23",
+ "slug": "prompt-werkgever-om-thuiswerkvergoeding-vragen",
+ "path": "/prompts/2026-12-23-prompt-werkgever-om-thuiswerkvergoeding-vragen/"
+}

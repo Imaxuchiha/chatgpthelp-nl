@@ -1,0 +1,68 @@
+{
+ "keyword": "openai wiskunde bewijs",
+ "seo_title": "OpenAI wiskunde bewijs: wiskundigen eisen inzage",
+ "title": "OpenAI wiskunde bewijs: wiskundigen eisen inzage",
+ "meta": "Wiskundigen willen dat OpenAI en Anthropic hun bewijzen voor grote wiskundeproblemen delen. Lees wat er speelt en wat dit voor Nederland betekent.",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "wiskunde",
+  "ai",
+  "onderzoek",
+  "transparantie"
+ ],
+ "intro": "OpenAI en Anthropic zeggen dat ze enkele van de grootste wiskundeproblemen ter wereld hebben opgelost. Wiskundigen vragen nu om de bewijzen. Volgens The Verge willen de AI-bedrijven hun werk niet goed laten zien.",
+ "takeaways": [
+  "OpenAI en Anthropic claimen oplossingen voor grote wiskundeproblemen.",
+  "Wiskundigen eisen dat de bedrijven hun werk tonen, zoals gebruikelijk in het vak.",
+  "De bedrijven lijken hun ontdekkingen niet eens fatsoenlijk aan te kondigen.",
+  "Zonder bewijs kunnen wiskundigen de claims niet controleren."
+ ],
+ "sections": [
+  {
+   "heading": "Wat claimen OpenAI en Anthropic?",
+   "body": "OpenAI en Anthropic hebben gezegd dat ze enkele van de grootste wiskundeproblemen ter wereld hebben opgelost. Het gaat om problemen waar wiskundigen soms al tientallen jaren mee worstelen. De bedrijven maken hun claims via berichten en presentaties.\n\nVolgens The Verge hebben ze echter nagelaten om hun werk goed te presenteren. De gebruikelijke gang van zaken in de wiskunde is dat je laat zien hoe je tot een oplossing komt. Dat noemen wiskundigen 'show your work'. Zonder die uitleg kunnen anderen de claim niet controleren."
+  },
+  {
+   "heading": "Waarom is bewijs zo belangrijk in de wiskunde?",
+   "body": "Wiskunde draait om bewijs. Een oplossing telt pas als anderen kunnen nagaan dat elke stap klopt. Een claim zonder bewijs is in de wiskunde niets waard, ook als die van een bekend bedrijf komt.\n\nWiskundigen willen daarom dat OpenAI en Anthropic hun volledige redenering publiceren. Volgens The Verge lijken de bedrijven daar terughoudend in. Ze hebben hun ontdekkingen zelfs niet netjes aangekondigd. Dat roept vragen op over hoe serieus ze het vak nemen."
+  },
+  {
+   "heading": "Wat betekent dit voor de geloofwaardigheid van AI?",
+   "body": "AI-bedrijven presenteren hun modellen graag als krachtige denkers. Claims over grote wiskundeproblemen passen in dat beeld. Maar zonder controleerbaar bewijs blijft het bij een bewering.\n\nThe Verge meldt dat de wiskundigen aandringen op openheid. Als de bedrijven hun werk niet delen, kunnen ze hun claims niet staven. Dat kan het vertrouwen in AI als onderzoeksinstrument schaden."
+  },
+  {
+   "heading": "Hoe reageren de bedrijven?",
+   "body": "OpenAI en Anthropic hebben nog niet inhoudelijk gereageerd op de oproep van de wiskundigen. Volgens The Verge lijken ze terughoudend om hun volledige werk te laten zien. Waarom ze dat doen, is niet duidelijk.\n\nHet is nog niet bekend of de bedrijven hun bewijzen alsnog zullen publiceren. Wiskundigen blijven in ieder geval aandringen op inzage."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse onderzoekers en studenten maakt dit uit. Als AI-bedrijven claims over wiskundige doorbraken doen zonder bewijs, kunnen Nederlandse universiteiten die resultaten niet gebruiken of controleren. Ook voor bedrijven die AI inzetten bij technisch onderzoek is transparantie belangrijk. Zonder inzage blijft het lastig om te beoordelen of een AI-model echt betrouwbaar rekent.",
+ "faq": [
+  {
+   "q": "Wat eisen wiskundigen van OpenAI?",
+   "a": "Ze willen dat OpenAI en Anthropic hun volledige bewijs publiceren, zodat anderen de oplossingen kunnen controleren."
+  },
+  {
+   "q": "Waarom is 'show your work' belangrijk in de wiskunde?",
+   "a": "Omdat een oplossing pas telt als anderen kunnen nagaan dat elke stap klopt. Zonder bewijs is een claim niet controleerbaar."
+  },
+  {
+   "q": "Hebben OpenAI en Anthropic al gereageerd?",
+   "a": "Nee, volgens The Verge hebben de bedrijven nog niet inhoudelijk gereageerd op de oproep."
+  }
+ ],
+ "slug": "openai-wiskunde-bewijs-wiskundigen-eisen-inzage",
+ "kind": "news",
+ "date": "2026-12-23",
+ "published": "2026-12-23T11:23",
+ "sources": [
+  {
+   "name": "The Verge",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+  }
+ ],
+ "path": "/nieuws/openai-wiskunde-bewijs-wiskundigen-eisen-inzage/",
+ "og": "/img/og/openai-wiskunde-bewijs-wiskundigen-eisen-inzage.png",
+ "take": "Ik bouw mijn eigen analyses liever zelf met Claude Code dan dat ik ergens een prijzig dashboard voor afneem, en dat werkt. Dus ja, laat dat bewijs maar openbaar zien. Een claim over een groot wiskundeprobleem zonder controleerbaar bewijs is voor mij gewoon marketing, en daar prik ik doorheen."
+}

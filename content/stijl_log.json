@@ -1,61 +1,5 @@
 [
  {
-  "at": "2026-10-29T18:32:13",
-  "slug": "",
-  "title": "NYT Cooking test AI die recepten aanpast en schaalt",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:32:39",
-  "slug": "",
-  "title": "83% van je Google Ads budget gaat naar nooit verkopers",
-  "kind": "column",
-  "rood": [
-   "S10"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:32:49",
-  "slug": "",
-  "title": "83% van je Google Ads budget gaat naar nooit verkopers",
-  "kind": "column",
-  "rood": [
-   "S10"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:33:12",
-  "slug": "",
-  "title": "AI energieverbruik: duizend vragen kosten evenveel als een uur gamen",
-  "kind": "column",
-  "rood": [
-   "S10"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-29T18:33:26",
-  "slug": "",
-  "title": "AI energieverbruik: duizend vragen kosten evenveel als een uur gamen",
-  "kind": "column",
-  "rood": [
-   "S10"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-29T22:01:20",
   "slug": "",
   "title": "OpenAI werkt Model Spec bij met vijf kernwaarden",
@@ -6390,6 +6334,72 @@
   "rood": [
    "S10",
    "S11",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T11:23:10",
+  "slug": "",
+  "title": "AI-agents stellen vragen over hun eigen bewustzijn",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T11:23:22",
+  "slug": "",
+  "title": "AI-agenten vragen naar hun bewustzijn: wat speelt er?",
+  "kind": "news",
+  "rood": [
+   "S11",
+   "S4"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T11:23:32",
+  "slug": "",
+  "title": "OpenAI wiskunde bewijs: wiskundigen eisen inzage",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S11",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T11:23:42",
+  "slug": "",
+  "title": "Muse op WhatsApp in India krijgt antitrustklacht van nonprofit",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-23T11:24:11",
+  "slug": "",
+  "title": "ChatGPT expert: zo word je er een in je werk",
+  "kind": "evergreen",
+  "rood": [
+   "S10",
+   "S11",
+   "S4",
+   "S6",
    "S8",
    "S9"
   ],
