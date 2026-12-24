@@ -1,0 +1,68 @@
+{
+ "keyword": "claude opus 5.6",
+ "seo_title": "Claude Opus 5.6: Anthropic beperkt rekenwerk",
+ "title": "Claude Opus 5.6 rekent minder: Anthropic zet rem op wiskunde",
+ "meta": "Claude Opus 5.6 en Sonnet 5.6 zijn uit, maar Anthropic beperkt wat ze mogen doen. Lees wat de rem op wiskunde en training betekent voor jou.",
+ "category": "nieuws",
+ "tags": [
+  "claude",
+  "anthropic",
+  "ai-modellen",
+  "ai-training",
+  "veiligheid"
+ ],
+ "intro": "Anthropic bracht maandag Claude Opus 5.6 en Claude Sonnet 5.6 uit. Volgens The Verge zijn het twee van de sterkste modellen die het bedrijf ooit publiek maakte. Juist daarom heeft Anthropic de rem erop gezet: Claude mag niet meer helpen bij het pretrainen van nieuwe AI-modellen.",
+ "takeaways": [
+  "Anthropic lanceerde op maandag Claude Opus 5.6 en Claude Sonnet 5.6.",
+  "Claude mag niet helpen bij het pretrainen van nieuwe AI-modellen.",
+  "Anthropic spreekt over conservatieve veiligheidsmaatregelen.",
+  "Het bedrijf beperkt ook wiskundig rekenwerk van de modellen."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Anthropic precies heeft afgeschermd",
+   "body": "De twee nieuwe modellen zijn volgens The Verge de meest capabele die Anthropic ooit openbaar heeft gemaakt. Die capaciteit ging gepaard met een opvallende keuze. Het bedrijf blokkeert dat Claude helpt bij het pretrainen van nieuwe AI-modellen.\n\nDaarnaast heeft Anthropic maatregelen ingevoerd die het zelf conservatief noemt. In de praktijk betekent dat: Claude weigert een flink deel van de wiskundige opdrachten. The Verge meldt dat het model daar nu vaker nee tegen zegt."
+  },
+  {
+   "heading": "Waarom een sterk model juist wordt afgeremd",
+   "body": "Een model dat goed is in wiskunde kan ook helpen bij het bouwen van een nog sterker model. Dat maakt zo'n assistent interessant voor partijen die zelf AI willen trainen. Anthropic lijkt die route bewust dicht te zetten.\n\nHet bedrijf geeft zelf geen volledige uitleg over de afweging. Wat wel vaststaat: de beperkingen gelden voor de publieke modellen. Of er een aparte versie bestaat voor eigen gebruik, is niet bekend."
+  },
+  {
+   "heading": "Wat dit betekent voor gewone gebruikers",
+   "body": "Voor alledaagse taken verandert er weinig. Vragen over tekst, code of uitleg lopen gewoon door. Het verschil zit bij zware wiskundige opdrachten, waar Claude vaker weigert.\n\nWie Claude inzet voor statistiek, bewijsvoering of ingewikkelde berekeningen, merkt dat het model terughoudender is geworden. Reken erop dat je vaker een alternatief moet zoeken."
+  },
+  {
+   "heading": "De bredere trend in AI-land",
+   "body": "Anthropic is niet het eerste bedrijf dat een sterk model afschermt. Meer aanbieders kiezen ervoor om bepaalde capaciteiten niet open te zetten. De reden is meestal dat een model ook misbruikt kan worden.\n\nVoor ontwikkelaars betekent dit dat de beste modellen niet altijd de meest bruikbare zijn. Je moet per taak bekijken welk model nog meewerkt."
+  }
+ ],
+ "nl_angle": "Nederlandse bedrijven die Claude gebruiken voor data-analyse, boekhoudkundige modellen of technische berekeningen, kunnen tegen de nieuwe weigeringen aanlopen. Er is geen aparte Nederlandse regeling: de beperkingen gelden wereldwijd voor de publieke modellen. Wie Claude inzet in een product, doet er goed aan om te testen of de wiskundige taken nog werken. De prijzen in euro's en de beschikbaarheid via Europese aanbieders zijn nog niet bekendgemaakt.",
+ "faq": [
+  {
+   "q": "Mag Claude nog wel wiskunde doen?",
+   "a": "Ja, maar beperkt. Anthropic heeft het rekenwerk afgeschermd met wat het conservatieve maatregelen noemt. Een deel van de opdrachten wordt geweigerd."
+  },
+  {
+   "q": "Wat betekent pretrainen van AI-modellen?",
+   "a": "Pretrainen is de eerste trainingsfase van een AI-model, waarin het model patronen leert uit grote hoeveelheden data. Anthropic blokkeert dat Claude daarbij helpt."
+  },
+  {
+   "q": "Zijn Claude Opus 5.6 en Sonnet 5.6 beschikbaar in Nederland?",
+   "a": "De modellen zijn publiek uitgebracht, meldt The Verge. Concrete prijzen en voorwaarden voor Nederland zijn nog niet bekend."
+  }
+ ],
+ "slug": "claude-opus-5-6-rekent-minder-anthropic-zet-rem-op-wiskunde",
+ "kind": "news",
+ "date": "2026-12-24",
+ "published": "2026-12-24T22:15",
+ "sources": [
+  {
+   "name": "The Verge",
+   "title": "Claude is refusing to do a ton of math now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  }
+ ],
+ "path": "/nieuws/claude-opus-5-6-rekent-minder-anthropic-zet-rem-op-wiskunde/",
+ "og": "/img/og/claude-opus-5-6-rekent-minder-anthropic-zet-rem-op-wiskunde.png",
+ "take": "Anthropic zet zelf de rem op het pretrainen van nieuwe modellen met Claude. Prima, want wie zijn eigen wegen afsnijdt, hoeft niet te klagen als een ander dat eerder deed. Voor mijn werk maakt het weinig uit, want ik draai Claude Code op het Max-abonnement en betaal pas voor iets dat zichzelf terugverdient."
+}

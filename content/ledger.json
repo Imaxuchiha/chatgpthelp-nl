@@ -1,21 +1,5 @@
 {
  "seen": {
-  "1f14fef7c2": {
-   "at": "2026-09-25T17:55:16.155157",
-   "why": "poort"
-  },
-  "637d4699a5": {
-   "at": "2026-09-25T17:55:16.155157",
-   "why": "ok"
-  },
-  "6adb903e82": {
-   "at": "2026-09-25T17:56:16.155157",
-   "why": "ok"
-  },
-  "4fb7b8b01c": {
-   "at": "2026-09-25T17:57:16.155157",
-   "why": "ok"
-  },
   "fdba889df7": {
    "at": "2026-09-25T21:59:06.105998",
    "why": "ok"
@@ -3659,12 +3643,21 @@
   "59aa7564c3": {
    "at": "2026-12-24T18:56:40.332911",
    "why": "ok"
+  },
+  "dd87d41dc2": {
+   "at": "2026-12-24T22:14:45.943415",
+   "why": "ok"
+  },
+  "5998c93a59": {
+   "at": "2026-12-24T22:15:45.943415",
+   "why": "ok"
+  },
+  "6ef33df76d": {
+   "at": "2026-12-24T22:16:45.943415",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI werkgelegenheid starters: voorlopig geen massale baanverlies",
-  "Microsoft laat Copilot+ pc-label vallen bij nieuwe Surface",
-  "Variabele prijzen door algoritmes: ACM wil meer duidelijkheid",
   "Nvidia wil AI-agents beteugelen met Open Agent Safety Platform",
   "Microsoft geeft Copilot een Home-omgeving en meer AI-functies",
   "Nvidia komt met beveiliging voor ontsporende AI-agents",
@@ -4261,6 +4254,9 @@
   "Palo Alto Networks koopt Terra Security voor AI-aanvallen",
   "Google verwijdert blogpost over gevolgen van AI-antwoorden",
   "Things werkt nu met ChatGPT en Claude: taken maken via je assistent",
-  "OpenAI test EIM-1 opnieuw na gedrag dat tot pauze leidde"
+  "OpenAI test EIM-1 opnieuw na gedrag dat tot pauze leidde",
+  "Rabbit R1 krijgt OS3-software en moet opnieuw beginnen",
+  "Claude Opus 5.6 rekent minder: Anthropic zet rem op wiskunde",
+  "AI toekomstschok: Claude organiseert conferentie van 1600 mensen"
  ]
 }
