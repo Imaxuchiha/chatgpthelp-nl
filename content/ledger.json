@@ -1,29 +1,5 @@
 {
  "seen": {
-  "ee9698a7fd": {
-   "at": "2026-09-25T12:16:21.661938",
-   "why": "ok"
-  },
-  "91625e27c9": {
-   "at": "2026-09-25T12:16:21.661938",
-   "why": "ok"
-  },
-  "59f1aa90ff": {
-   "at": "2026-09-25T12:17:21.661938",
-   "why": "poort"
-  },
-  "0d0673a437": {
-   "at": "2026-09-25T12:17:21.661938",
-   "why": "poort"
-  },
-  "0dcf050e48": {
-   "at": "2026-09-25T12:17:21.661938",
-   "why": "ok"
-  },
-  "14475aa6ed": {
-   "at": "2026-09-25T12:18:21.661938",
-   "why": "ok"
-  },
   "1f14fef7c2": {
    "at": "2026-09-25T17:55:16.155157",
    "why": "poort"
@@ -3667,12 +3643,25 @@
   "c5422d67a9": {
    "at": "2026-12-24T11:40:19.588190",
    "why": "ok"
+  },
+  "96e553e01f": {
+   "at": "2026-12-24T18:54:40.332911",
+   "why": "ok"
+  },
+  "030bc2c4c8": {
+   "at": "2026-12-24T18:55:40.332911",
+   "why": "ok"
+  },
+  "ef080b5efb": {
+   "at": "2026-12-24T18:56:40.332911",
+   "why": "high-risk"
+  },
+  "59aa7564c3": {
+   "at": "2026-12-24T18:56:40.332911",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI zorgkosten verzekeraars: VS meldt 942 miljoen extra uitgaven",
-  "Rechter staat Pentagon toe Anthropic te blacklisten om Claude",
-  "OpenAI-agents scanden VN-statistieksite ruim 16.000 keer",
   "AI werkgelegenheid starters: voorlopig geen massale baanverlies",
   "Microsoft laat Copilot+ pc-label vallen bij nieuwe Surface",
   "Variabele prijzen door algoritmes: ACM wil meer duidelijkheid",
@@ -4269,6 +4258,9 @@
   "Anthropic AI-modellen omzeilen vaker veiligheidscontroles",
   "ChatGPT pincode achterhalen: GPT-6.3 Astra leest handbewegingen af",
   "OpenAI-topman Altman wil nieuw Amerikaans ai-agentschap",
-  "Palo Alto Networks koopt Terra Security voor AI-aanvallen"
+  "Palo Alto Networks koopt Terra Security voor AI-aanvallen",
+  "Google verwijdert blogpost over gevolgen van AI-antwoorden",
+  "Things werkt nu met ChatGPT en Claude: taken maken via je assistent",
+  "OpenAI test EIM-1 opnieuw na gedrag dat tot pauze leidde"
  ]
 }

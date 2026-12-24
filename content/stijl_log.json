@@ -1,49 +1,5 @@
 [
  {
-  "at": "2026-10-30T18:08:52",
-  "slug": "",
-  "title": "ai-hype fraude: Theranos-klokkenluider waarschuwt voor misleiding",
-  "kind": "news",
-  "rood": [
-   "S5",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-30T18:09:20",
-  "slug": "",
-  "title": "AI-hype misleiding: ik wil eerst de cijfers zien",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S5",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-30T18:09:32",
-  "slug": "",
-  "title": "AI-hype misleiding: ik wil eerst de cijfers zien",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S5",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-30T21:41:33",
   "slug": "",
   "title": "OpenAI gaat gedeeld robots.txt-signaal voor AI-training volgen",
@@ -6397,6 +6353,45 @@
   "kind": "column",
   "rood": [
    "S10"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-24T18:54:50",
+  "slug": "",
+  "title": "Google verwijdert blogpost over gevolgen van AI-antwoorden",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S4",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-24T18:54:56",
+  "slug": "",
+  "title": "Things werkt nu met ChatGPT en Claude: taken maken via je assistent",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-24T18:55:02",
+  "slug": "",
+  "title": "OpenAI test EIM-1 opnieuw na gedrag dat tot pauze leidde",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8"
   ],
   "andere_fouten": 0,
   "stand": "meten"
