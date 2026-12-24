@@ -114,7 +114,7 @@ gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_si
 <link rel="alternate" type="application/rss+xml" title="{E(SITE['name'])}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 {ld}{extra_head}
 </head>
 <body>
@@ -128,7 +128,7 @@ gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_si
 <div class="cols">
 <div><strong>{E(SITE['name'])}</strong><br>{E(SITE['tagline'])}<br><br>Deze site wordt volledig door AI gemaakt en gepubliceerd, zonder menselijke eindredactie. Elk artikel vermeldt zijn bronnen. <a href="/over/">Hoe dat werkt</a>.</div>
 <div><strong>Rubrieken</strong><br>{" · ".join(f'<a href="/{s}/">{E(n)}</a>' for s, (n, _) in CATEGORIES.items())}<br><a href="/prompts/">Prompt van de dag</a> · <a href="/memes/">Meme van de dag</a></div>
-<div><strong>Over</strong><br><a href="/over/">Over deze site</a> · <a href="/privacy/">Privacy</a> · <a href="/feed.xml">RSS</a> · <a href="{SITE['bluesky']}" rel="me noopener" target="_blank">Bluesky</a><br><br>Niet verbonden aan OpenAI of een andere AI-aanbieder. Uitgegeven door Adsvantage. ChatGPT is een merk van OpenAI.<br>© {datetime.now().year} {E(SITE['domain'])}</div>
+<div><strong>Over</strong><br><a href="/over/">Over deze site</a> · <a href="/privacy/">Privacy</a> · <a href="/feed.xml">RSS</a> · <a href="{SITE['bluesky']}" rel="me noopener" target="_blank">Bluesky</a><br><br>Niet verbonden aan OpenAI of een andere AI-aanbieder. Uitgegeven door Adsvantage, KvK 89424514. ChatGPT is een merk van OpenAI.<br>© {datetime.now().year} {E(SITE['domain'])}</div>
 </div>
 </footer>
 </div>
@@ -227,7 +227,7 @@ def home(arts: list[dict], memes: list[dict], prompts: list[dict]) -> str:
     lead = news[0] if news else None
     side = news[1:4]
     rest = [a for a in arts if not lead or a["slug"] != lead["slug"]][:12]
-    body = '<h1 class="home-h1">AI-nieuws en ChatGPT-uitleg in het Nederlands</h1>'
+    body = '<h1 class="home-h1">AI-nieuws en ChatGPT-uitleg in het Nederlands</h1><p class="home-indep">Onafhankelijke uitleg, niet verbonden aan OpenAI.</p>'
     if lead:
         body += f"""<section class="hero">
 <a class="lead" href="{lead['path']}"><span class="blob" style="width:420px;height:420px;background:var(--violet);right:-120px;top:-160px"></span><span class="blob" style="width:300px;height:300px;background:var(--accent);left:-90px;bottom:-140px"></span>
