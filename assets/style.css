@@ -93,6 +93,7 @@ footer a{color:var(--ink)}
 .take .av{background:var(--accent)}
 
 .home-h1{font-family:Fraunces,Georgia,serif;font-size:clamp(1.25rem,2.4vw,1.6rem);margin:18px 0 4px;font-weight:600}
+.home-indep{font-size:.82rem;line-height:1.4;color:var(--muted);margin:0 0 8px}
 .ai-note{font-size:.78rem;color:var(--muted);margin:28px 0 0;opacity:.8}
 .ai-note a{color:inherit}
 .pager{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px}
