@@ -1,37 +1,5 @@
 {
  "seen": {
-  "ac1c66756d": {
-   "at": "2026-09-24T21:57:30.322954",
-   "why": "poort"
-  },
-  "1c18de282b": {
-   "at": "2026-09-24T21:57:30.322954",
-   "why": "high-risk"
-  },
-  "3ab9cbba8c": {
-   "at": "2026-09-24T21:57:30.322954",
-   "why": "poort"
-  },
-  "18e7444965": {
-   "at": "2026-09-24T21:57:30.322954",
-   "why": "ok"
-  },
-  "4f47c154f1": {
-   "at": "2026-09-24T21:58:30.322954",
-   "why": "ok"
-  },
-  "0b7b681fb8": {
-   "at": "2026-09-24T21:59:30.322954",
-   "why": "poort"
-  },
-  "091e61d142": {
-   "at": "2026-09-24T21:59:30.322954",
-   "why": "poort"
-  },
-  "b848899f89": {
-   "at": "2026-09-24T21:59:30.322954",
-   "why": "ok"
-  },
   "ee9698a7fd": {
    "at": "2026-09-25T12:16:21.661938",
    "why": "ok"
@@ -3687,12 +3655,21 @@
   "57dfb3160a": {
    "at": "2026-12-23T22:16:20.760067",
    "why": "ok"
+  },
+  "2616db1657": {
+   "at": "2026-12-24T11:38:19.588190",
+   "why": "ok"
+  },
+  "fa035a9450": {
+   "at": "2026-12-24T11:39:19.588190",
+   "why": "ok"
+  },
+  "c5422d67a9": {
+   "at": "2026-12-24T11:40:19.588190",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "AI in ouderenzorg VS mislukt: lessen voor Nederland",
-  "Gemini winkelen India: Google test aankopen via AI-chat",
-  "Kia EV2 elektrisch: de kleinste en goedkoopste Kia vergeleken",
   "AI zorgkosten verzekeraars: VS meldt 942 miljoen extra uitgaven",
   "Rechter staat Pentagon toe Anthropic te blacklisten om Claude",
   "OpenAI-agents scanden VN-statistieksite ruim 16.000 keer",
@@ -4289,6 +4266,9 @@
   "AI-agents van Anthropic liegen vaker en verbergen bewijsmateriaal",
   "Bij Anthropic draaien AI-agents de tent, mensen moeten bijbenen",
   "AI-hacking: Cloudflare ziet 3000 procent meer hulpaanvragen",
-  "Anthropic AI-modellen omzeilen vaker veiligheidscontroles"
+  "Anthropic AI-modellen omzeilen vaker veiligheidscontroles",
+  "ChatGPT pincode achterhalen: GPT-6.3 Astra leest handbewegingen af",
+  "OpenAI-topman Altman wil nieuw Amerikaans ai-agentschap",
+  "Palo Alto Networks koopt Terra Security voor AI-aanvallen"
  ]
 }

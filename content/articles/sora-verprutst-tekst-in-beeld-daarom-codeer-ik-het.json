@@ -1,0 +1,65 @@
+{
+ "keyword": "sora tekst in beeld",
+ "seo_title": "Sora tekst in beeld: waarom ik Remotion gebruik",
+ "title": "Sora verprutst tekst in beeld, daarom codeer ik het",
+ "meta": "Sora tekst in beeld werkt niet. Voor schermen en letters gebruik ik Remotion: pixel voor pixel correct. Lees mijn praktijkles en bespaar je frustratie.",
+ "category": "mening",
+ "tags": [
+  "Sora",
+  "Remotion",
+  "AI-video",
+  "videoproductie",
+  "advertenties"
+ ],
+ "intro": "AI-video is top voor sfeerbeelden. Maar zodra er tekst of een scherm in beeld komt, gaat het mis. Sora maakt prachtige shots en verprutst consequent letters en interfaces. Daarom bouw ik die delen in code met Remotion. Dat klinkt als extra werk, maar het scheelt je uiteindelijk tijd en frustratie.",
+ "takeaways": [
+  "Gebruik Sora voor sfeerbeelden, niet voor tekst of schermen in beeld.",
+  "Remotion levert pixel voor pixel correcte schermen en letters.",
+  "Een combinatie van AI-video en code is sneller dan eindeloos bijsturen."
+ ],
+ "sections": [
+  {
+   "heading": "Sora is sterk in sfeer, niet in tekst",
+   "body": "Voor een productcommercial gebruikte ik Sora voor de sfeerbeelden. Denk aan een product in een mooie omgeving, licht dat mooi valt, dat soort werk. Dat gaat verrassend goed. De beelden zien er professioneel uit en je hebt ze snel.\n\nMaar alles met schermen en tekst in beeld bouwde ik in code met Remotion. Waarom? Omdat Sora letters en interfaces consequent verprutst. Elke keer weer. Je ziet het meteen: letters die net niet kloppen, schermen die onleesbaar zijn. Dat kost je meer tijd om te fixen dan het oplevert."
+  },
+  {
+   "heading": "Remotion: de oplossing voor schermen",
+   "body": "Remotion is een manier om video's in code te bouwen. Je schrijft eigenlijk een script dat de video genereert. Voor schermen en tekst in beeld is dat ideaal. Alles klopt pixel voor pixel. Geen willekeur, geen hallucinaties.\n\nIk gebruik Remotion via Claude Code. Ik beschrijf wat ik wil en Claude schrijft de code. Daarna render ik de video. Het resultaat is strak en precies. Voor productdemo's of UI-animaties is dit echt de beste aanpak die ik ken."
+  },
+  {
+   "heading": "Hoe ik het combineer",
+   "body": "Mijn workflow is simpel. Eerst maak ik met Sora de sfeerbeelden. Die importeer ik in Remotion. Daar voeg ik de schermen en tekst toe. Zo krijg je het beste van twee werelden.\n\nDe montage doe ik in CapCut Pro. Daar zet ik alles in elkaar en voeg ik automatische ondertitels toe. Dat is snel en het resultaat is een video die er professioneel uitziet zonder dat ik een videoteam hoef in te huren."
+  },
+  {
+   "heading": "Wat dit jou oplevert",
+   "body": "Als je video's maakt voor je bedrijf, stop dan met het forceren van tekst in AI-video. Het werkt niet. Gebruik AI voor wat het goed kan: sfeer en beelden. Voor tekst en schermen pak je een tool die daar voor gemaakt is.\n\nZelf bouw ik liever in code dan dat ik een duur abonnement neem op weer een SaaS-tool. Remotion is open source en je kunt het lokaal draaien. Met Claude Code erbij is de leercurve prima te doen."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse ondernemers en marketeers: kijk kritisch naar je videoproductie. AI-video is geen wondermiddel. Gebruik Sora of een vergelijkbare tool voor sfeerbeelden, maar besteed tekst en schermen uit aan iets dat precies werkt. Remotion is gratis en je kunt het combineren met tools die je al gebruikt. Test het eens met een korte productdemo. Je zult zien dat het eindresultaat er strakker uitziet en dat je minder tijd kwijt bent aan correcties.",
+ "faq": [
+  {
+   "q": "Kan Sora echt geen tekst in beeld genereren?",
+   "a": "Sora kan het wel proberen, maar het resultaat is onbetrouwbaar. Letters en interfaces worden vaak verkeerd weergegeven. Voor professioneel werk is dat niet bruikbaar."
+  },
+  {
+   "q": "Is Remotion moeilijk te leren?",
+   "a": "Als je niet kunt programmeren, is er een leercurve. Maar met AI-assistentie zoals Claude Code kun je snel aan de slag. De basis is in een paar dagen te leren."
+  },
+  {
+   "q": "Wat kost Remotion?",
+   "a": "Remotion is open source en gratis te gebruiken. Je betaalt alleen voor de rekentijd als je in de cloud rendert, maar lokaal draaien is ook mogelijk."
+  }
+ ],
+ "lessons_used": [
+  "Les sora-tekst-in-beeld"
+ ],
+ "slug": "sora-verprutst-tekst-in-beeld-daarom-codeer-ik-het",
+ "kind": "practice",
+ "date": "2026-12-24",
+ "published": "2026-12-24T11:38",
+ "sources": [],
+ "path": "/mening/sora-verprutst-tekst-in-beeld-daarom-codeer-ik-het/",
+ "og": "/img/og/sora-verprutst-tekst-in-beeld-daarom-codeer-ik-het.png",
+ "lesson": "sora-tekst-in-beeld",
+ "author": "Maxim"
+}

@@ -1,0 +1,68 @@
+{
+ "keyword": "palo alto terra security",
+ "seo_title": "Palo Alto koopt Terra Security: AI-aanvallen te lijf",
+ "title": "Palo Alto Networks koopt Terra Security voor AI-aanvallen",
+ "meta": "Palo Alto Networks neemt Terra Security over om AI-aanvallen sneller te stoppen. Lees wat dit betekent voor Nederlandse bedrijven en hun beveiliging.",
+ "category": "nieuws",
+ "tags": [
+  "palo alto networks",
+  "terra security",
+  "ai-beveiliging",
+  "cybersecurity",
+  "overname"
+ ],
+ "intro": "Palo Alto Networks neemt Terra Security over. De beveiligingsfirma wil kwetsbaarheden eerder dichten, voordat AI-aanvallers ze misbruiken. Voor Nederlandse organisaties die AI inzetten, raakt dit direct aan hun risico's.",
+ "takeaways": [
+  "Palo Alto Networks kondigt de overname van Terra Security aan.",
+  "De koop moet organisaties helpen lekken te dichten voordat AI-aanvallers ze vinden.",
+  "De overname sluit aan op de groeiende zorg over geautomatiseerde cyberaanvallen.",
+  "De overnameprijs en afrondingsdatum zijn nog niet bekend."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Palo Alto Networks koopt",
+   "body": "Palo Alto Networks legt geld neer voor Terra Security. Dat meldt TechCrunch op 23 december 2026. Het bedrijf zegt dat de overname organisaties helpt beveiligingslekken te dichten. AI-aanvallers krijgen dan minder kans om die lekken te misbruiken.\n\nTerra Security richt zich op het vinden en verhelpen van zwakke plekken in systemen. Palo Alto Networks wil die aanpak inzetten tegen aanvallen die door AI worden versneld. De overnameprijs maakt het bedrijf niet bekend. Ook een datum waarop de koop rond moet zijn, ontbreekt nog."
+  },
+  {
+   "heading": "Waarom AI-aanvallers sneller zijn",
+   "body": "AI maakt het makkelijker om zwakke plekken in software op te sporen. Een aanvaller kan daardoor sneller testen waar een systeem faalt. Beveiligers moeten dus eerder ingrijpen dan voorheen.\n\nPalo Alto Networks ziet dat risico en wil de tijd tussen ontdekking en reparatie verkleinen. Volgens het bedrijf moet een lek dicht zijn voordat een AI-aanvaller het vindt. Dat is een wedloop geworden tussen verdedigers en aanvallers."
+  },
+  {
+   "heading": "Wat dit betekent voor beveiligingsteams",
+   "body": "Beveiligingsteams krijgen er een taak bij: lekken sneller verhelpen. Wachten op een kwartaalronde is riskant. Een AI-aanvaller wacht niet op jouw planning.\n\nDe overname past in een bredere trend. Grote leveranciers kopen gespecialiseerde bedrijven om hun aanbod uit te breiden. Voor klanten kan dat betekenen dat ze meer beveiliging uit één pakket halen. Of dat in de praktijk werkt, moet nog blijken."
+  },
+  {
+   "heading": "Nog veel onbekend",
+   "body": "Over de prijs en de voorwaarden is niets naar buiten gebracht. Ook is niet duidelijk welke producten van Terra Security blijven bestaan. Palo Alto Networks heeft daar nog geen uitspraken over gedaan.\n\nDe overname moet nog worden afgerond. Tot die tijd verandert er voor bestaande klanten waarschijnlijk weinig. Nieuwe functies komen pas na de afronding beschikbaar."
+  }
+ ],
+ "nl_angle": "Nederlandse bedrijven die AI inzetten, krijgen te maken met snellere aanvallen. Veel organisaties hebben hun patchproces niet aangepast aan dat tempo. Deze overname laat zien dat leveranciers daarop inspelen. Voor jou als beheerder betekent het dat je eerder moet weten welke lekken openstaan. De NIS2-regels vragen al om snelle melding en herstel van incidenten. Een tool die lekken eerder dicht, past daarbij. De prijs in euro's is nog niet bekend.",
+ "faq": [
+  {
+   "q": "Wat is Terra Security?",
+   "a": "Terra Security is een beveiligingsbedrijf dat zwakke plekken in systemen opspoort. Palo Alto Networks neemt het bedrijf over."
+  },
+  {
+   "q": "Waarom koopt Palo Alto Networks Terra Security?",
+   "a": "Palo Alto Networks wil lekken dichten voordat AI-aanvallers ze misbruiken. De overname moet dat proces versnellen."
+  },
+  {
+   "q": "Wat kost de overname?",
+   "a": "De overnameprijs is niet bekendgemaakt. Ook de afrondingsdatum is nog niet genoemd."
+  }
+ ],
+ "slug": "palo-alto-networks-koopt-terra-security-voor-ai-aanvallen",
+ "kind": "news",
+ "date": "2026-12-24",
+ "published": "2026-12-24T11:40",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  }
+ ],
+ "path": "/nieuws/palo-alto-networks-koopt-terra-security-voor-ai-aanvallen/",
+ "og": "/img/og/palo-alto-networks-koopt-terra-security-voor-ai-aanvallen.png",
+ "take": "Een overname lost geen enkel probleem op dat je zelf niet hebt gemeten. Voordat je geld uitgeeft aan dit soort beveiliging, kijk je eerst of je eigen logging en toegangsrechten op orde zijn. De meeste schade ontstaat door wat je nooit hebt bijgehouden."
+}

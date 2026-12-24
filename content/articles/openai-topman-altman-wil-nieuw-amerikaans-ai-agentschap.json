@@ -1,0 +1,68 @@
+{
+ "keyword": "openai ai-agentschap",
+ "seo_title": "OpenAI ai-agentschap: Altman wil federale toezichthouder",
+ "title": "OpenAI-topman Altman wil nieuw Amerikaans ai-agentschap",
+ "meta": "Altman stelt een federale ai-agentschap voor. Lees wat hij zegt over ai-veiligheid en wat dit betekent voor gebruikers en bedrijven in Nederland.",
+ "category": "beleid",
+ "tags": [
+  "openai",
+  "sam altman",
+  "ai-veiligheid",
+  "toezicht",
+  "vs",
+  "beleid"
+ ],
+ "intro": "OpenAI-topman Sam Altman wil dat de Amerikaanse federale overheid een grotere rol krijgt bij ai-veiligheid. Hij stelt een nieuw federaal agentschap voor. Volgens TechCrunch schreef hij dat in een bericht op X. Het plan raakt ook Nederlandse gebruikers en bedrijven die met Amerikaanse ai-modellen werken.",
+ "takeaways": [
+  "Altman stelt een nieuw federaal agentschap voor ai-veiligheid voor in de Verenigde Staten.",
+  "Hij zegt dat modellen op sommige belangrijke punten slimmer zijn dan mensen.",
+  "Ai-veiligheid vraagt volgens hem aandacht van de federale overheid.",
+  "Het is nog niet bekend of er een wetsvoorstel komt of wanneer het agentschap zou starten."
+ ],
+ "sections": [
+  {
+   "heading": "Wat Altman voorstelt",
+   "body": "Altman plaatst ai-veiligheid bij de federale overheid. Hij wil daarvoor een nieuw agentschap. Dat blijkt uit zijn bericht op X, meldt TechCrunch.\n\nZijn argument: modellen zijn op sommige belangrijke punten slimmer dan mensen. Die uitspraak gaat over wat modellen kunnen, niet over hoe betrouwbaar ze zijn.\n\nOver de inrichting van het agentschap is nog niets bekend. Er zijn geen details over taken, budget of bevoegdheden."
+  },
+  {
+   "heading": "Waarom dit opvalt",
+   "body": "OpenAI pleit vaker voor regels rond ai. Een eigen voorstel voor een federale toezichthouder is een stap verder.\n\nIn de Verenigde Staten loopt ai-toezicht nu langs meerdere instanties. Een apart agentschap zou dat bundelen. Of het zover komt, is onduidelijk.\n\nTechCrunch noemt geen wetsvoorstel en geen datum. Er is dus nog geen besluit."
+  },
+  {
+   "heading": "Wat het betekent voor ai-veiligheid",
+   "body": "Altman koppelt ai-veiligheid aan de federale overheid. Hij ziet het onderwerp dus als een zaak voor de landelijke politiek.\n\nVoor gebruikers verandert er vandaag niets. Modellen als ChatGPT werken zoals ze werken. Toezicht zegt nog weinig over de kwaliteit van een specifieke dienst.\n\nWel kan nieuwe regelgeving later eisen stellen aan aanbieders. Denk aan testen, meldingen of transparantie. Zulke eisen zijn nu nog niet uitgewerkt."
+  },
+  {
+   "heading": "Nederland en de Europese Unie",
+   "body": "In de EU geldt de ai-verordening. Die verdeelt verplichtingen naar risico van een toepassing. Een Amerikaans agentschap staat daar los van.\n\nNederlandse bedrijven die Amerikaanse modellen gebruiken, krijgen mogelijk te maken met beide stelsels. Dat kan extra administratie geven.\n\nHet is nog niet bekend of het Amerikaanse plan aansluit bij de Europese aanpak. Ook over samenwerking tussen toezichthouders is niets gemeld."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse gebruikers en bedrijven is dit vooral een signaal. De VS denkt na over strenger toezicht op ai, terwijl in de EU de ai-verordening al geldt. Wie met Amerikaanse modellen werkt, kan later met twee sets regels te maken krijgen. Concrete gevolgen zijn er nog niet. Het agentschap bestaat alleen als voorstel, en de bronnen noemen geen wet, datum of bevoegdheden.",
+ "faq": [
+  {
+   "q": "Wat stelt Sam Altman voor?",
+   "a": "Een nieuw federaal agentschap in de Verenigde Staten voor ai-veiligheid. Hij schreef dat in een bericht op X, volgens TechCrunch."
+  },
+  {
+   "q": "Bestaat dat agentschap al?",
+   "a": "Nee. Het is een voorstel. Er is nog geen wetsvoorstel en er zijn geen details over taken of budget."
+  },
+  {
+   "q": "Verandert er iets voor ChatGPT-gebruikers in Nederland?",
+   "a": "Niet direct. De EU heeft eigen regels via de ai-verordening. Wat een Amerikaans agentschap zou doen, is nog niet bekend."
+  }
+ ],
+ "slug": "openai-topman-altman-wil-nieuw-amerikaans-ai-agentschap",
+ "kind": "news",
+ "date": "2026-12-24",
+ "published": "2026-12-24T11:39",
+ "sources": [
+  {
+   "name": "TechCrunch",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  }
+ ],
+ "path": "/beleid/openai-topman-altman-wil-nieuw-amerikaans-ai-agentschap/",
+ "og": "/img/og/openai-topman-altman-wil-nieuw-amerikaans-ai-agentschap.png"
+}

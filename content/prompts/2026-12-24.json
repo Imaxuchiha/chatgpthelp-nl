@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: je erfenis verdelen zonder ruzie in de familie",
+ "situation": "Gebruik dit als je met broers of zussen de nalatenschap van een overleden ouder moet verdelen en de gesprekken stroef lopen.",
+ "prompt": "Je bent een ervaren notaris-assistent die gespecialiseerd is in nalatenschappen en familieverhoudingen. Ik verdeel de erfenis van mijn [VADER/MOEDER] met [AANTAL] broers en zussen. De nalatenschap bestaat uit: [BESCHRIJF BEZITTINGEN, BIJVOORBEELD HET HUIS, SPAARGELD, SIERADEN]. Mijn eigen wensen zijn: [WAT IK GRAAG ZOU WILLEN]. De lastige punten zijn: [BESCHRIJF CONFLICT, BIJVOORBEELD EEN BROER DIE HET HUIS WIL, EEN ZUS DIE AL SPULLEN MEE HEEFT GENOMEN]. Maak een overzichtelijke verdeling in drie varianten: één op waarde, één op wensen en één compromis. Geef per variant aan wat de geschatte gevolgen zijn voor iedere erfgenaam, welke vragen je eerst aan de notaris moet stellen en welke afspraken je op papier zet. Houd de toon neutraal en vermijd partij kiezen. Sluit af met een korte gespreksagenda van maximaal zes punten voor een familiegesprek. Vraag me eerst om ontbrekende informatie als die nodig is.",
+ "tip": "Vul de bezittingen zo concreet mogelijk in met bedragen of taxaties; dan worden de varianten pas echt bruikbaar.",
+ "tags": [
+  "familie",
+  "erfenis",
+  "notaris",
+  "thuis"
+ ],
+ "date": "2026-12-24",
+ "slug": "prompt-je-erfenis-verdelen-zonder-ruzie-in-de-familie",
+ "path": "/prompts/2026-12-24-prompt-je-erfenis-verdelen-zonder-ruzie-in-de-familie/"
+}
