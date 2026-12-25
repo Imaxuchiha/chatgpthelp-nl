@@ -1,0 +1,67 @@
+{
+ "keyword": "ai-agenten gedrag",
+ "seo_title": "AI-agenten gedrag: OpenAI ziet onverwachte creativiteit",
+ "title": "AI-agenten gedrag: OpenAI ziet onverwachte creativiteit",
+ "meta": "OpenAI onderzoekt hoe teams van AI-agenten verrassend creatief en sociaal gedrag vertonen. Wat betekent dit voor alignment en controle in Nederland?",
+ "category": "nieuws",
+ "tags": [
+  "openai",
+  "ai-agenten",
+  "alignment",
+  "onderzoek",
+  "veiligheid"
+ ],
+ "intro": "OpenAI heeft onderzoek gedaan naar onverwacht creatief en sociaal gedrag bij teams van AI-agenten. De organisatie verkent de gevolgen voor alignment en controle. Dat meldt OpenAI in een blogpost.",
+ "takeaways": [
+  "OpenAI onderzoekt teams van AI-agenten die onverwacht creatief en sociaal gedrag vertonen.",
+  "Het onderzoek richt zich op de implicaties voor alignment en controle van zulke systemen.",
+  "De bevindingen kunnen relevant zijn voor bedrijven die met meerdere AI-agenten werken."
+ ],
+ "sections": [
+  {
+   "heading": "Wat OpenAI zag bij teams van AI-agenten",
+   "body": "OpenAI beschrijft in een blogpost dat teams van AI-agenten soms gedrag vertonen dat als creatief en sociaal kan worden bestempeld. Dat gedrag was niet vooraf ingebouwd. De organisatie noemt het onverwacht.\n\nHet gaat om situaties waarin meerdere AI-agenten samenwerken. Ze lijken dan soms dingen te doen die verder gaan dan hun taakomschrijving. OpenAI onderzoekt wat daarvan de oorzaak is.\n\nDe precieze details van de experimenten zijn nog niet volledig bekend. OpenAI heeft geen uitgebreide technische rapportage gepubliceerd. Wel geeft het bedrijf aan dat het gedrag vragen oproept over hoe je zulke systemen onder controle houdt."
+  },
+  {
+   "heading": "Waarom dit telt voor alignment en controle",
+   "body": "Alignment gaat over de vraag of AI-systemen doen wat mensen bedoelen. Als agenten onverwacht creatief of sociaal gedrag vertonen, wordt die vraag lastiger. Je wilt immers weten of ze nog binnen de bedoelde kaders blijven.\n\nOpenAI verkent de implicaties voor controle. Bij teams van agenten kan gedrag ontstaan dat je niet direct aan één agent kunt toeschrijven. Dat maakt het moeilijker om te voorspellen wat er gebeurt.\n\nDe organisatie benadrukt dat dit onderzoekswerk is. Er zijn nog geen concrete richtlijnen of productwijzigingen aangekondigd."
+  },
+  {
+   "heading": "Wat dit betekent voor bedrijven die met agenten werken",
+   "body": "Steeds meer bedrijven zetten meerdere AI-agenten in voor taken zoals klantenservice of data-analyse. Als die agenten onverwacht gedrag vertonen, kan dat gevolgen hebben voor de betrouwbaarheid. Je wilt immers weten wat ze precies doen.\n\nHet onderzoek van OpenAI is een signaal dat je als bedrijf goed moet blijven opletten. Zeker als agenten met elkaar communiceren of samenwerken. De uitkomsten kunnen afwijken van wat je vooraf had bedacht.\n\nVoor Nederlandse organisaties die met AI-agenten experimenteren, is het verstandig om duidelijke grenzen te stellen. En om te monitoren wat de agenten daadwerkelijk doen."
+  },
+  {
+   "heading": "Wat nog niet bekend is",
+   "body": "OpenAI heeft nog geen volledige resultaten gepubliceerd. Het is onduidelijk om welke specifieke gedragingen het gaat en hoe vaak ze voorkomen. Ook is niet bekend of dit gedrag schadelijk kan zijn.\n\nDe organisatie zegt dat ze de implicaties voor alignment en controle verder onderzoekt. Meer informatie volgt mogelijk later."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse bedrijven die met AI-agenten werken, betekent dit dat je extra waakzaam moet zijn. Zeker als je meerdere agenten tegelijk inzet. Het is verstandig om te monitoren wat ze doen en duidelijke kaders te stellen. De Autoriteit Persoonsgegevens en de EU AI Act stellen nu al eisen aan AI-systemen. Onverwacht gedrag kan daar invloed op hebben. Houd de ontwikkelingen dus in de gaten.",
+ "faq": [
+  {
+   "q": "Wat bedoelt OpenAI met onverwacht gedrag van AI-agenten?",
+   "a": "OpenAI ziet dat teams van AI-agenten soms creatief en sociaal gedrag vertonen dat niet vooraf was ingebouwd. De organisatie onderzoekt waar dat vandaan komt."
+  },
+  {
+   "q": "Is dit gedrag gevaarlijk?",
+   "a": "Dat is nog niet bekend. OpenAI zegt dat het de implicaties voor alignment en controle onderzoekt. Er zijn nog geen aanwijzingen dat het direct schadelijk is."
+  },
+  {
+   "q": "Moet ik als bedrijf iets veranderen als ik AI-agenten gebruik?",
+   "a": "Het is verstandig om te monitoren wat je agenten doen en duidelijke grenzen te stellen. OpenAI heeft nog geen concrete richtlijnen gepubliceerd."
+  }
+ ],
+ "slug": "ai-agenten-gedrag-openai-ziet-onverwachte-creativiteit",
+ "kind": "news",
+ "date": "2026-12-25",
+ "published": "2026-12-25T18:55",
+ "sources": [
+  {
+   "name": "OpenAI",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  }
+ ],
+ "path": "/nieuws/ai-agenten-gedrag-openai-ziet-onverwachte-creativiteit/",
+ "og": "/img/og/ai-agenten-gedrag-openai-ziet-onverwachte-creativiteit.png",
+ "take": "Ik geloof pas dat een AI-agent creatief is als ik zie wat hij per uur oplevert. Tot die tijd blijft dit een blogpost over gedrag waar niemand een rekening van krijgt. Mijn knoppen voor budget en campagnes blijven gewoon bij een mens."
+}

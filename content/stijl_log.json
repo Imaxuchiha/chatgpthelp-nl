@@ -1,43 +1,5 @@
 [
  {
-  "at": "2026-10-31T17:18:22",
-  "slug": "",
-  "title": "Meta Style Sketch: AI-app laat je outfits passen zonder winkel",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T17:18:32",
-  "slug": "",
-  "title": "RAM tekort datacenters: OpenAI-baas Altman wil jouw geheugen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T20:54:03",
-  "slug": "",
-  "title": "Muse Charm: Meta's knuffelige AI-gadget lijkt op een Tamagotchi",
-  "kind": "news",
-  "rood": [
-   "S6",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-31T20:54:11",
   "slug": "",
   "title": "AI investeringen big tech: eerste scheuren in de uitgavengolf",
@@ -6398,6 +6360,44 @@
   "kind": "evergreen",
   "rood": [
    "S11",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T18:55:08",
+  "slug": "",
+  "title": "Claude Opus 5.6 review: wat het nieuwe model van Anthropic kan",
+  "kind": "news",
+  "rood": [
+   "S11",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T18:55:13",
+  "slug": "",
+  "title": "AI-ketting Friend doet boodschappen voor 900 euro per maand",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T18:55:20",
+  "slug": "",
+  "title": "AI-agenten gedrag: OpenAI ziet onverwachte creativiteit",
+  "kind": "news",
+  "rood": [
    "S8",
    "S9"
   ],

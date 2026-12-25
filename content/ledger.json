@@ -1,61 +1,5 @@
 {
  "seen": {
-  "99119ce0bc": {
-   "at": "2026-09-26T11:56:42.271267",
-   "why": "poort"
-  },
-  "4ff79b4391": {
-   "at": "2026-09-26T11:56:42.271267",
-   "why": "ok"
-  },
-  "ac09f4a54e": {
-   "at": "2026-09-26T11:57:42.271267",
-   "why": "poort"
-  },
-  "eb24f91b43": {
-   "at": "2026-09-26T11:57:42.271267",
-   "why": "ok"
-  },
-  "a7fc94a8f1": {
-   "at": "2026-09-26T11:58:42.271267",
-   "why": "ok"
-  },
-  "084d16e167": {
-   "at": "2026-09-26T17:05:27.503541",
-   "why": "ok"
-  },
-  "43f9922ce0": {
-   "at": "2026-09-26T17:06:27.503541",
-   "why": "high-risk"
-  },
-  "c941860f7f": {
-   "at": "2026-09-26T17:06:27.503541",
-   "why": "poort"
-  },
-  "dc5183e86b": {
-   "at": "2026-09-26T17:06:27.503541",
-   "why": "high-risk"
-  },
-  "43fec3bf6a": {
-   "at": "2026-09-26T17:06:27.503541",
-   "why": "poort"
-  },
-  "ca53c408de": {
-   "at": "2026-09-26T17:06:27.503541",
-   "why": "ok"
-  },
-  "44c2d633c1": {
-   "at": "2026-09-26T17:07:27.503541",
-   "why": "high-risk"
-  },
-  "e84d98e81a": {
-   "at": "2026-09-26T17:07:27.503541",
-   "why": "poort"
-  },
-  "82c8b13205": {
-   "at": "2026-09-26T17:07:27.503541",
-   "why": "ok"
-  },
   "3c20e76acc": {
    "at": "2026-09-26T21:11:00.141309",
    "why": "high-risk"
@@ -3659,11 +3603,21 @@
   "00c6b5b8fe": {
    "at": "2026-12-25T11:48:12.371379",
    "why": "ok"
+  },
+  "a55b4a8eff": {
+   "at": "2026-12-25T18:54:59.017492",
+   "why": "poort"
+  },
+  "60d2cabf23": {
+   "at": "2026-12-25T18:54:59.017492",
+   "why": "ok"
+  },
+  "11af01232a": {
+   "at": "2026-12-25T18:55:59.017492",
+   "why": "ok"
   }
  },
  "published_titles": [
-  "OpenAI steunt journalistiek met 5 miljoen dollar aan subsidie",
-  "Google stopt met Gemini Gems en gaat verder met vaardigheden",
   "AMD neemt AI-lab World Labs over voor 8,2 miljard dollar",
   "Modal Labs nadert 750 miljoen dollar bij waardering van 15,75 miljard",
   "Shopify opent checkout voor AI-agents in de browser",
@@ -4261,6 +4215,8 @@
   "AI toekomstschok: Claude organiseert conferentie van 1600 mensen",
   "OpenAI AI-agenten: anti-kapitalistische dichters",
   "Britse rechter krijgt veel AI-klachten en vraagt om betere prompts",
-  "AI-regels Verenigde Staten: van principes naar weinig actie"
+  "AI-regels Verenigde Staten: van principes naar weinig actie",
+  "AI-ketting Friend doet boodschappen voor 900 euro per maand",
+  "AI-agenten gedrag: OpenAI ziet onverwachte creativiteit"
  ]
 }
