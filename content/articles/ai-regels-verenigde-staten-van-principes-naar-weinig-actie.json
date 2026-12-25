@@ -1,0 +1,68 @@
+{
+ "keyword": "ai-regels verenigde staten",
+ "seo_title": "AI-regels Verenigde Staten: van principes naar weinig actie",
+ "title": "AI-regels Verenigde Staten: van principes naar weinig actie",
+ "meta": "Wat gebeurt er met AI-regels in de Verenigde Staten? Alondra Nelson legt uit hoe beleid van principes naar actie moet gaan en wat dat voor Nederland…",
+ "category": "beleid",
+ "tags": [
+  "ai-regels",
+  "verenigde staten",
+  "ai-beleid",
+  "alondra nelson",
+  "eu-ai-act"
+ ],
+ "intro": "De Verenigde Staten worstelen met de vraag hoe ze AI moeten reguleren. Dr. Alondra Nelson sprak bij Ars Technica over de stap van principes naar concrete actie. Voor Nederland is dat relevant, omdat Europese regels en Amerikaanse keuzes elkaar beïnvloeden.",
+ "takeaways": [
+  "De VS gaan van brede AI-principes naar discussie over echte maatregelen.",
+  "Alondra Nelson wijst op de rol van staten bij AI-beleid.",
+  "Het Amerikaanse debat draait om de vraag wie regels maakt en handhaaft.",
+  "Nederlandse bedrijven krijgen te maken met de Europese AI-wet en Amerikaanse ontwikkelingen."
+ ],
+ "sections": [
+  {
+   "heading": "Van principes naar praktijk",
+   "body": "De Amerikaanse overheid heeft de afgelopen jaren vooral principes en richtlijnen voor AI opgesteld. Volgens Alondra Nelson is de lastige vraag nu hoe die woorden omgezet worden in regels die je kunt controleren. Dat gaat over toezicht, verantwoordelijkheid en de vraag wie aansprakelijk is als een AI-systeem fouten maakt.\n\nIn de VS is dat ingewikkeld, omdat bevoegdheden verspreid zijn over federale instanties en staten. Een richtlijn uit Washington betekent nog niet dat elke staat die overneemt. Nelson noemt dat verschil tussen principes en actie een kernprobleem in het huidige debat."
+  },
+  {
+   "heading": "Staten als testlaboratorium",
+   "body": "Een deel van de Amerikaanse AI-regels komt op staatsniveau tot stand. Californië en andere staten hebben eigen voorstellen voor transparantie en verantwoording. Volgens Nelson kunnen staten sneller handelen dan het federale niveau, maar ontstaat er ook een lappendeken aan regels.\n\nVoor bedrijven die in meerdere staten actief zijn, betekent dat extra uitzoekwerk. Ze moeten per staat nagaan welke eisen gelden. Het debat gaat daarbij ook over de vraag of één landelijke aanpak beter zou zijn dan losse regels per staat."
+  },
+  {
+   "heading": "Wat de VS nog niet regelt",
+   "body": "Op federaal niveau is er nog geen brede AI-wet die vergelijkbaar is met de Europese aanpak. Nelson beschrijft een situatie waarin veel wordt gesproken over veiligheid en transparantie, terwijl de handhaving beperkt blijft. Dat maakt het lastig om te controleren of bedrijven zich aan hun eigen beloftes houden.\n\nDe discussie raakt ook aan grondrechten, zoals privacy en discriminatie. AI-systemen kunnen beslissingen nemen over mensen, bijvoorbeeld bij werk of toegang tot diensten. Zonder duidelijke regels is het voor burgers moeilijker om zo'n beslissing aan te vechten."
+  },
+  {
+   "heading": "Waarom dit voor Nederland telt",
+   "body": "Nederland valt onder de Europese AI-wet, die strengere eisen stelt aan risicovolle systemen. Amerikaanse bedrijven die hier actief zijn, moeten zich daaraan houden. Andersom beïnvloedt het Amerikaanse debat de internationale normen en de positie van Nederlandse leveranciers.\n\nWie in Nederland AI-tools gebruikt of bouwt, krijgt dus te maken met twee sporen. De Europese regels bepalen wat hier mag en moet. De Amerikaanse ontwikkelingen laten zien hoe lastig het is om van principes naar handhaving te gaan."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse bedrijven en organisaties betekent dit dat de Europese AI-wet het uitgangspunt blijft. Amerikaanse principes en losse staatsregels geven geen garantie dat een tool ook in de EU voldoet. Wie AI inzet, moet daarom zelf kunnen uitleggen hoe het systeem werkt, wie verantwoordelijk is en hoe bezwaren worden behandeld.",
+ "faq": [
+  {
+   "q": "Gaan de Verenigde Staten AI streng reguleren?",
+   "a": "Er zijn principes en voorstellen, maar een brede federale AI-wet ontbreekt nog. Veel regels komen nu per staat tot stand."
+  },
+  {
+   "q": "Wat betekent dit voor Nederlandse bedrijven?",
+   "a": "De Europese AI-wet blijft leidend. Amerikaanse ontwikkelingen kunnen wel invloed hebben op internationale normen en leveranciers."
+  },
+  {
+   "q": "Wie is Alondra Nelson?",
+   "a": "Alondra Nelson is een Amerikaanse wetenschapper en beleidsadviseur op het gebied van AI en technologie. Ze sprak bij Ars Technica over AI-regulering in de VS."
+  }
+ ],
+ "slug": "ai-regels-verenigde-staten-van-principes-naar-weinig-actie",
+ "kind": "news",
+ "date": "2026-12-25",
+ "published": "2026-12-25T11:48",
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+  }
+ ],
+ "path": "/beleid/ai-regels-verenigde-staten-van-principes-naar-weinig-actie/",
+ "og": "/img/og/ai-regels-verenigde-staten-van-principes-naar-weinig-actie.png",
+ "take": "Een praatje over de stap van principes naar actie is precies dat: een praatje. Ik geloof pas dat er iets gebeurt als ik in de praktijk merk dat regels echt worden gehandhaafd. Tot die tijd bouw ik gewoon door en houd ik zelf de knoppen in handen."
+}

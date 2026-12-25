@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: schoolfactuur gespreid betalen aanvragen",
+ "situation": "Je kind gaat op schoolreis of krijgt een rekening voor lesmateriaal die ineens te hoog is. Met deze prompt vraag je de school netjes om een betalingsregeling.",
+ "prompt": "Je bent een ervaren schuldhulpverlener die mensen helpt om rekeningen van school netjes te regelen. Ik kreeg een factuur van [BEDRAG IN EURO] van [NAAM SCHOOL] voor [OMSCHRIJVING, BIJVOORBEELD SCHOOLREIS OF LESMATERIAAL]. De betalingstermijn is [AANTAL DAGEN] en ik kan dat bedrag niet in één keer missen. Ik wil de school vragen om in [AANTAL TERMIJNEN] termijnen te betalen, zonder dat mijn kind hier iets van merkt. Schrijf een korte, vriendelijke e-mail aan de administratie. Noem het factuurnummer [FACTUURNUMMER], stel een concreet termijnbedrag voor en vraag om bevestiging per e-mail. Houd de toon rustig en zakelijk, zonder excuses. Geef daarna drie tips hoe ik dit gesprek telefonisch kan bijsturen als de school moeilijk doet.",
+ "tip": "Vul het termijnbedrag in dat je echt kunt betalen, dan hoeft de school niet zelf te rekenen.",
+ "tags": [
+  "school",
+  "geld",
+  "e-mail",
+  "onderhandelen"
+ ],
+ "date": "2026-12-25",
+ "slug": "prompt-schoolfactuur-gespreid-betalen-aanvragen",
+ "path": "/prompts/2026-12-25-prompt-schoolfactuur-gespreid-betalen-aanvragen/"
+}

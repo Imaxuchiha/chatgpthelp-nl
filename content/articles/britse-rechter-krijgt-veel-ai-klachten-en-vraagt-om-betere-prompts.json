@@ -1,0 +1,68 @@
+{
+ "keyword": "ai klachten rechter",
+ "seo_title": "AI klachten rechter: Britse rechter vraagt betere prompts",
+ "title": "Britse rechter krijgt veel AI-klachten en vraagt om betere prompts",
+ "meta": "Een Britse rechter ziet steeds meer AI-klachten in rechtszaken. Leer waarom betere prompts helpen en wat dit betekent voor gebruikers in Nederland.",
+ "category": "nieuws",
+ "tags": [
+  "ai",
+  "rechtspraak",
+  "prompts",
+  "verenigd koninkrijk",
+  "chatgpt"
+ ],
+ "intro": "Een Britse rechter krijgt steeds meer stukken binnen die duidelijk met AI zijn geschreven. Hij roept op om betere prompts te gebruiken, meldt Ars Technica. Zonder goede instructies schrijft AI te veel woorden en te snel.",
+ "takeaways": [
+  "Een Britse rechter ziet meer AI-klachten en AI-teksten in rechtszaken.",
+  "Slechte prompts leiden tot te lange en te snelle AI-teksten.",
+  "De rechter adviseert betere prompts en minder Amerikaans Engels.",
+  "Voor Nederlandse gebruikers geldt: geef duidelijke instructies en controleer de output."
+ ],
+ "sections": [
+  {
+   "heading": "Wat de rechter precies ziet",
+   "body": "De Britse rechter krijgt veel klachten binnen die met AI zijn gemaakt. Volgens Ars Technica schrijft AI zonder goede prompts te veel woorden en te snel. Dat maakt stukken onoverzichtelijk en lastig te beoordelen.\n\nDe rechter noemt ook het gebruik van Amerikaans Engels. Hij vraagt om betere prompts, zodat de output korter en gerichter wordt. Het gaat om een oproep, niet om een nieuwe wettelijke regel."
+  },
+  {
+   "heading": "Waarom prompts zo veel uitmaken",
+   "body": "Een prompt is de instructie die je aan een AI-tool geeft. Zonder duidelijke opdracht vult het model zelf in wat je bedoelt. Het resultaat wordt dan vaak lang en algemeen.\n\nMet een concrete prompt geef je aan wat het doel is, hoe lang het antwoord mag zijn en welke toon je wilt. Dat scheelt veel nabewerking. De rechter wijst erop dat dit soort instructies het verschil maken."
+  },
+  {
+   "heading": "Wat dit betekent voor AI-gebruik",
+   "body": "De oproep raakt iedereen die AI gebruikt voor teksten. Denk aan juristen, ambtenaren en ondernemers die stukken laten opstellen. Een lange AI-tekst oogt misschien grondig, maar bevat vaak weinig extra inhoud.\n\nControleer altijd wat er staat voordat je iets indient. AI kan fouten maken en verzint soms bronnen. De rechter wil dat gebruikers verantwoordelijk blijven voor hun eigen stukken."
+  },
+  {
+   "heading": "Nederlandse context",
+   "body": "In Nederland geldt nog geen aparte regel voor AI-teksten in rechtszaken. Wel moeten partijen zorgvuldig omgaan met wat ze indienen. Een rechter kan vragen naar de herkomst van een stuk.\n\nVoor Nederlandse gebruikers is de les simpel: geef korte, duidelijke prompts en lees de output kritisch. Gebruik Brits of Nederlands Engels waar dat nodig is. Zo voorkom je dat je stukken onnodig lang worden."
+  }
+ ],
+ "nl_angle": "Voor Nederlanders die ChatGPT of andere AI-tools gebruiken, betekent dit dat een goede prompt belangrijker is dan een lange tekst. Geef aan wat het doel is, hoeveel woorden je wilt en welke taal of toon je verwacht. Controleer de output altijd zelf, zeker bij juridische of officiële stukken. Er is nog geen Nederlandse regel die AI-teksten in rechtszaken verbiedt.",
+ "faq": [
+  {
+   "q": "Wat is een goede prompt voor ChatGPT?",
+   "a": "Geef een duidelijke opdracht met doel, lengte en toon. Zeg bijvoorbeeld hoeveel woorden het antwoord mag hebben en welke taal je wilt."
+  },
+  {
+   "q": "Mag je AI-teksten indienen bij de Nederlandse rechter?",
+   "a": "Er is nog geen aparte regel die dat verbiedt. Je blijft wel verantwoordelijk voor de inhoud en moet fouten controleren."
+  },
+  {
+   "q": "Waarom schrijft AI te veel woorden?",
+   "a": "Zonder duidelijke instructie vult het model zelf in wat je bedoelt. Het resultaat wordt dan vaak lang en algemeen."
+  }
+ ],
+ "slug": "britse-rechter-krijgt-veel-ai-klachten-en-vraagt-om-betere-prompts",
+ "kind": "news",
+ "date": "2026-12-25",
+ "published": "2026-12-25T11:47",
+ "sources": [
+  {
+   "name": "Ars Technica",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+  }
+ ],
+ "path": "/nieuws/britse-rechter-krijgt-veel-ai-klachten-en-vraagt-om-betere-prompts/",
+ "og": "/img/og/britse-rechter-krijgt-veel-ai-klachten-en-vraagt-om-betere-prompts.png",
+ "take": "Een rechter die om betere prompts vraagt, zegt eigenlijk dat de advocaten zelf niet weten wat ze aan het model vragen. Ik zie dat in mijn eigen werk ook: zonder duidelijke instructie krijg je veel woorden en weinig inhoud. Wie AI om een stuk vraagt, moet zelf kunnen uitleggen wat er in moet staan en wat eruit moet blijven."
+}

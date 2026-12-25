@@ -1,78 +1,5 @@
 [
  {
-  "at": "2026-10-31T10:46:43",
-  "slug": "",
-  "title": "Nvidia overweegt lening voor ai-datacenter Nscale mede te ondertekenen",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T10:46:52",
-  "slug": "",
-  "title": "Ollie AI stopt: privacygerichte assistent sluit binnen een week",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T10:47:03",
-  "slug": "",
-  "title": "Anthropic IPO: kredietagentschappen verwachten junk rating",
-  "kind": "news",
-  "rood": [
-   "S10"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T10:47:48",
-  "slug": "",
-  "title": "Google Ads review: zo goed als je data, zegt Maxim",
-  "kind": "column",
-  "rood": [
-   "S10",
-   "S5",
-   "S6"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T17:18:06",
-  "slug": "",
-  "title": "Reddit verliest bezoekers door AI-antwoorden van Google",
-  "kind": "news",
-  "rood": [
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T17:18:14",
-  "slug": "",
-  "title": "OpenAI verlaagt financieringsdoel voor nieuwe ronde",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-31T17:18:22",
   "slug": "",
   "title": "Meta Style Sketch: AI-app laat je outfits passen zonder winkel",
@@ -6393,6 +6320,84 @@
   "rood": [
    "S4",
    "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T11:46:20",
+  "slug": "",
+  "title": "New York verbiedt AI slop op huizenwebsites: wat betekent dat?",
+  "kind": "news",
+  "rood": [
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T11:46:28",
+  "slug": "",
+  "title": "OpenAI AI-agenten: anti-kapitalistische dichters",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T11:46:34",
+  "slug": "",
+  "title": "Britse rechter krijgt veel AI-klachten en vraagt om betere prompts",
+  "kind": "news",
+  "rood": [
+   "S10",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T11:46:40",
+  "slug": "",
+  "title": "Friend AI-hanger kost nu 999 dollar per maand",
+  "kind": "news",
+  "rood": [
+   "S6",
+   "S8"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T11:46:47",
+  "slug": "",
+  "title": "AI-regels Verenigde Staten: van principes naar weinig actie",
+  "kind": "news",
+  "rood": [
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-25T11:47:06",
+  "slug": "",
+  "title": "ChatGPT voor studenten: wat mag wel en niet bij huiswerk en scripties",
+  "kind": "evergreen",
+  "rood": [
+   "S11",
    "S8",
    "S9"
   ],
