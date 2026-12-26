@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: scheidingsafspraken met kinderen op papier",
+ "situation": "Je gaat scheiden of woont apart en wilt de afspraken over de kinderen helder krijgen. Deze prompt zet jullie losse ideeën om in een overzichtelijke ouderschapsafspraak.",
+ "prompt": "Je bent een ervaren mediator in familierecht met kennis van de Nederlandse praktijk. Ik wil een concept maken voor een ouderschapsplan na scheiding. Situatie: [BESCHRIJF DE GEZINSSITUATIE, AANTAL EN LEEFTIJDEN VAN DE KINDEREN]. Onze standpunten: [WAT JIJ WILT] en [WAT DE ANDERE OUDER WILT]. Gewenste output: een overzichtelijk ouderschapsplan in het Nederlands met aparte kopjes voor hoofdverblijf, zorgregeling, vakanties en feestdagen, vervoer, school en gezondheid, communicatie, kosten en geschillen. Schrijf per punt een concrete afspraak in gewone taal, zonder juridisch jargon. Zet bij meningsverschillen twee of drie haalbare opties naast elkaar met voor- en nadelen. Sluit af met een korte lijst vragen die wij nog moeten uitzoeken bij de gemeente of een advocaat. Gebruik geen aannames die niet in mijn invoer staan, en markeer onzekere punten met [CHECK].",
+ "tip": "Vul bij de standpunten letterlijk in wat de andere ouder heeft gezegd, dan worden de opties realistischer.",
+ "tags": [
+  "scheiding",
+  "gezin",
+  "afspraken",
+  "thuis"
+ ],
+ "date": "2026-12-26",
+ "slug": "prompt-scheidingsafspraken-met-kinderen-op-papier",
+ "path": "/prompts/2026-12-26-prompt-scheidingsafspraken-met-kinderen-op-papier/"
+}
