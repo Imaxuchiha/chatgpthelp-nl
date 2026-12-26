@@ -10,12 +10,16 @@ import shutil
 from datetime import datetime, timedelta
 
 from . import images
-from .config import ASSETS, CATEGORIES, DIST, HUB_MATCH, SITE
+from .config import (ASSETS, CATEGORIES, CLEANUP_SITEMAP_UNTIL, DAILY_NOINDEX_SINCE, DAILY_PAGES_INDEX, DIST, HUB_MATCH,
+                     NEWS_ENABLED, SITE)
 from .editorial import load_articles, load_memes, load_prompts
 from .fetch import jaccard, tokens
 
 PER_PAGE = 36  # rubriekpagina's pagineren, anders groeit /nieuws/ met ~9 kaarten per dag onbeperkt door
 HUB_RE = {slug: re.compile(rx, re.I) for slug, rx in HUB_MATCH.items()}
+# Rubrieken met minstens één vindbaar artikel; build() vult dit. Een lege rubriek hoort niet in het menu
+# ("Nog geen artikelen, kom morgen terug" klopt niet meer nu er geen dagelijks nieuws is).
+ACTIVE_CATS: list[str] = list(CATEGORIES)
 
 
 def in_rubric(a: dict, slug: str) -> bool:
@@ -95,7 +99,7 @@ gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_si
 <script async src="https://www.googletagmanager.com/gtag/js?id={SITE['ga4']}"></script>
 <script>gtag('js',new Date());gtag('config','{SITE['ga4']}',{{anonymize_ip:true}});</script>"""
     nav = "".join(
-        f'<a href="/{slug}/"{" class=on" if nav_on == slug else ""}>{E(name)}</a>' for slug, (name, _) in CATEGORIES.items()
+        f'<a href="/{slug}/"{" class=on" if nav_on == slug else ""}>{E(CATEGORIES[slug][0])}</a>' for slug in ACTIVE_CATS
     ) + f'<a href="/prompts/"{" class=on" if nav_on == "prompts" else ""}>Prompts</a><a href="/memes/"{" class=on" if nav_on == "memes" else ""}>Memes</a>'
     return f"""<!doctype html>
 <html lang="nl">
@@ -119,16 +123,16 @@ gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_si
 </head>
 <body>
 <div class="wrap">
-<header class="topbar"><a class="logo" href="/"><i></i>ChatGPT<span style="color:var(--accent)">Help</span><small>.nl</small></a><span class="meta">AI-nieuws & uitleg · elke dag</span></header>
+<header class="topbar"><a class="logo" href="/"><i></i>ChatGPT<span style="color:var(--accent)">Help</span><small>.nl</small></a><span class="meta">Uitleg in gewoon Nederlands</span></header>
 <nav class="main" aria-label="Rubrieken"><a href="/"{" class=on" if nav_on == "home" else ""}>Voorpagina</a>{nav}</nav>
 <main>
 {body}
 </main>
 <footer>
 <div class="cols">
-<div><strong>{E(SITE['name'])}</strong><br>{E(SITE['tagline'])}<br><br>Deze site wordt volledig door AI gemaakt en gepubliceerd, zonder menselijke eindredactie. Elk artikel vermeldt zijn bronnen. <a href="/over/">Hoe dat werkt</a>.</div>
-<div><strong>Rubrieken</strong><br>{" · ".join(f'<a href="/{s}/">{E(n)}</a>' for s, (n, _) in CATEGORIES.items())}<br><a href="/prompts/">Prompt van de dag</a> · <a href="/memes/">Meme van de dag</a></div>
-<div><strong>Over</strong><br><a href="/over/">Over deze site</a> · <a href="/privacy/">Privacy</a> · <a href="/feed.xml">RSS</a> · <a href="{SITE['bluesky']}" rel="me noopener" target="_blank">Bluesky</a><br><br>Niet verbonden aan OpenAI of een andere AI-aanbieder. Uitgegeven door Adsvantage, KvK 89424514. ChatGPT is een merk van OpenAI.<br>© {datetime.now().year} {E(SITE['domain'])}</div>
+<div><strong>{E(SITE['name'])}</strong><br>{E(SITE['tagline'])}<br><br>Deze site wordt volledig door AI gemaakt en gepubliceerd, zonder menselijke eindredactie. Onder elk nieuwsartikel staan de bronnen. <a href="/over/">Hoe dat werkt</a>.</div>
+<div><strong>Rubrieken</strong><br>{" · ".join(f'<a href="/{s}/">{E(CATEGORIES[s][0])}</a>' for s in ACTIVE_CATS)}<br><a href="/prompts/">Prompt van de dag</a> · <a href="/memes/">Meme van de dag</a></div>
+<div><strong>Over</strong><br><a href="/over/">Over deze site</a> · <a href="/privacy/">Privacy</a> · <a href="/feed.xml">RSS</a> · <a href="{SITE['bluesky']}" rel="me noopener" target="_blank">Bluesky</a> · <a href="{SITE['training']['url']}" rel="noopener" target="_blank">{E(SITE['training']['label'])}</a><br><br>Niet verbonden aan OpenAI of een andere AI-aanbieder. Uitgegeven door <a href="{SITE['publisher']['url']}" rel="noopener" target="_blank">{E(SITE['publisher']['name'])}</a>, KvK {SITE['publisher']['kvk']}. ChatGPT is een merk van OpenAI.<br>© {datetime.now().year} {E(SITE['domain'])}</div>
 </div>
 </footer>
 </div>
@@ -146,8 +150,8 @@ def card(a: dict, big=False, kop="h3") -> str:
 
 def sponsor() -> str:
     s = SITE["sponsor"]
-    return (f'<aside class="sponsor"><strong>{E(s["label"])}</strong> — {E(s["text"])} '
-            f'<a href="{s["url"]}" rel="sponsored noopener" target="_blank">Bekijk de training →</a><small>Advertentie van de uitgever van deze site.</small></aside>')
+    return (f'<aside class="sponsor"><strong>{E(s["label"])}.</strong> {E(s["text"])} '
+            f'<a href="{s["url"]}" rel="sponsored noopener" target="_blank">{E(s["cta"])} →</a><small>Advertentie van de uitgever van deze site.</small></aside>')
 
 
 KIND_LABEL = {"column": "Column", "practice": "Uit de praktijk", "review": "Review"}
@@ -165,6 +169,8 @@ def ai_label(a: dict) -> str:
         return '<p class="ai-note">Tekst en beeld gemaakt met AI in de stem van Maxim. <a href="/maxim/">Hoe dat werkt</a>.</p>'
     if a.get("take"):
         return '<p class="ai-note">Tekst en beeld gemaakt met AI op basis van de genoemde bronnen, de take in de stem van Maxim. <a href="/over/">Hoe dat werkt</a>.</p>'
+    if not a.get("sources"):  # uitleg heeft geen bronnenlijst; dan ook niet naar "genoemde bronnen" verwijzen
+        return '<p class="ai-note">Tekst en beeld gemaakt met AI. <a href="/over/">Hoe dat werkt</a>.</p>'
     return '<p class="ai-note">Tekst en beeld gemaakt met AI op basis van de genoemde bronnen. <a href="/over/">Hoe dat werkt</a>.</p>'
 
 
@@ -177,7 +183,13 @@ def article_page(a: dict, all_arts: list[dict]) -> str:
     take_box = (f'<div class="take"><div class="av">M</div><div><strong>Maxims take</strong><p>{inline(a["take"])}</p>'
             f'</div></div>') if a.get("take") else ""
     is_persona = a.get("kind") in KIND_LABEL
-    faq = "".join(f'<details><summary>{E(f["q"])}</summary><p>{inline(f["a"])}</p></details>' for f in a.get("faq", []) if f.get("q"))
+    faqs, seen_q = [], set()
+    for f in a.get("faq", []):
+        key = re.sub(r"\W+", " ", (f.get("q") or "").lower()).strip()
+        if key and key not in seen_q:
+            seen_q.add(key)
+            faqs.append(f)
+    faq = "".join(f'<details><summary>{E(f["q"])}</summary><p>{inline(f["a"])}</p></details>' for f in faqs)
     srcs = "".join(f'<li>{E(s["name"])}: <a href="{E(s["url"])}" rel="nofollow noopener" target="_blank">{E(s["title"])}</a></li>' for s in a.get("sources", []))
     tags = "".join(f'<a href="/{a["category"]}/">{E(t)}</a>' for t in a.get("tags", [])[:6])
     more = "".join(f'<a href="{x["path"]}">{E(x["title"])}</a>' for x in related(a, all_arts))
@@ -197,9 +209,9 @@ def article_page(a: dict, all_arts: list[dict]) -> str:
             {"@type": "ListItem", "position": 1, "name": "Voorpagina", "item": SITE["url"] + "/"},
             {"@type": "ListItem", "position": 2, "name": cat_name, "item": SITE["url"] + f"/{a['category']}/"},
             {"@type": "ListItem", "position": 3, "name": a["title"]}]}]
-    if a.get("faq"):
+    if faqs:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in a["faq"] if f.get("q")]})
+            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faqs]})
     body = f"""<article class="post">
 <span class="kicker"><a href="/{a['category']}/" style="text-decoration:none">{E(KIND_LABEL.get(a.get('kind'), cat_name))}</a></span>
 <h1>{E(a['title'])}</h1>
@@ -223,11 +235,15 @@ def article_page(a: dict, all_arts: list[dict]) -> str:
 
 
 def home(arts: list[dict], memes: list[dict], prompts: list[dict]) -> str:
-    news = [a for a in arts if a.get("kind") != "evergreen"] or arts
+    # Met nieuws: het laatste nieuws bovenaan. Zonder nieuws (kleine site): het nieuwste stuk, wat het ook is.
+    news = ([a for a in arts if a.get("kind") != "evergreen"] or arts) if NEWS_ENABLED else arts
     lead = news[0] if news else None
     side = news[1:4]
-    rest = [a for a in arts if not lead or a["slug"] != lead["slug"]][:12]
-    body = '<h1 class="home-h1">AI-nieuws en ChatGPT-uitleg in het Nederlands</h1><p class="home-indep">Onafhankelijke uitleg, niet verbonden aan OpenAI.</p>'
+    shown = {a["slug"] for a in ([lead] if lead else []) + side}
+    rest = [a for a in arts if a["slug"] not in shown][:12]
+    shown |= {a["slug"] for a in rest}  # elk stuk één keer op de voorpagina; de tagpoort telde dezelfde kop tot 4x
+    h1 = "AI-nieuws en ChatGPT-uitleg in het Nederlands" if NEWS_ENABLED else "ChatGPT-uitleg in het Nederlands"
+    body = f'<h1 class="home-h1">{h1}</h1><p class="home-indep">Uitleg van Adsvantage, niet verbonden aan OpenAI.</p>'
     if lead:
         body += f"""<section class="hero">
 <a class="lead" href="{lead['path']}"><span class="blob" style="width:420px;height:420px;background:var(--violet);right:-120px;top:-160px"></span><span class="blob" style="width:300px;height:300px;background:var(--accent);left:-90px;bottom:-140px"></span>
@@ -249,14 +265,21 @@ def home(arts: list[dict], memes: list[dict], prompts: list[dict]) -> str:
         body += f'<section class="block"><div class="sec-head"><h2>Laatste artikelen</h2><a href="/feed.xml">RSS</a></div><div class="grid">{"".join(card(a) for a in rest)}</div></section>'
     body += sponsor()
     for slug, (name, desc) in CATEGORIES.items():
-        cat = [a for a in arts if in_rubric(a, slug)][:4]
+        cat = [a for a in arts if in_rubric(a, slug) and a["slug"] not in shown][:4]
+        shown |= {a["slug"] for a in cat}
         if cat:
             body += f'<section class="block"><div class="sec-head"><h2>{E(name)}</h2><a href="/{slug}/">Alles in {E(name)} →</a></div><div class="grid">{"".join(card(a) for a in cat)}</div></section>'
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["url"], "inLanguage": "nl",
            "description": SITE["description"]},
           {"@context": "https://schema.org", "@type": "Organization", "name": SITE["name"], "url": SITE["url"],
            "logo": SITE["url"] + "/img/logo.png", "email": SITE["email"]}]
-    return page(f"AI-nieuws en ChatGPT-uitleg in het Nederlands | {SITE['name']}", "Dagelijks AI-nieuws in het Nederlands: ChatGPT, OpenAI, Gemini en Claude uitgelegd, plus gratis prompts, tools en wat AI betekent voor Nederland.", "/", body, ldjson=ld, nav_on="home")
+    if NEWS_ENABLED:
+        title, desc = (f"AI-nieuws en ChatGPT-uitleg in het Nederlands | {SITE['name']}",
+                       "Dagelijks AI-nieuws in het Nederlands: ChatGPT, OpenAI, Gemini en Claude uitgelegd, plus gratis prompts, tools en wat AI betekent voor Nederland.")
+    else:
+        title, desc = (f"ChatGPT-uitleg in het Nederlands: zo werkt het | {SITE['name']}",
+                       "Heldere Nederlandse uitleg over ChatGPT: abonnementen, storingen, prompts schrijven en slim gebruik op je werk. Elke dag een nieuwe prompt om te kopiëren.")
+    return page(title, desc, "/", body, ldjson=ld, nav_on="home")
 
 
 def prompt_box(p: dict, link=False, kop="h3") -> str:
@@ -269,9 +292,9 @@ def prompt_box(p: dict, link=False, kop="h3") -> str:
 
 # rubriek → (H1, title-tag, meta description)
 CAT_SEO = {
-    "nieuws": ("AI-nieuws vandaag", "AI-nieuws vandaag: het laatste nieuws over AI en ChatGPT",
-               "Het laatste AI-nieuws in het Nederlands: ChatGPT, OpenAI, Google Gemini, Claude en wat het betekent voor Nederland. Elke dag bijgewerkt."),
-    "chatgpt": ("ChatGPT-nieuws en updates", "ChatGPT nieuws: updates, functies en abonnementen",
+    "nieuws": ("AI-nieuws: de meest opgezochte stukken", "AI-nieuws over ChatGPT: de meest opgezochte stukken",
+               "De AI-nieuwsstukken van ChatGPT Help die het vaakst via Google zijn opgezocht: ChatGPT, Claude en Gemini, met wat het betekent voor Nederland."),
+    "chatgpt": ("ChatGPT: uitleg en updates", "ChatGPT uitleg: functies, abonnementen en updates",
                 "Alles over ChatGPT in het Nederlands: nieuwe functies, modellen, prijzen van Plus en Pro en wat je er in Nederland mee kunt."),
     "tools": ("AI-tools uitgelegd en vergeleken", "AI-tools vergelijken: Claude, Gemini, Copilot en meer",
               "Welke AI-tool past bij jou? Claude, Gemini, Copilot, Midjourney en andere AI-tools uitgelegd en vergeleken, in het Nederlands."),
@@ -294,7 +317,7 @@ def listing(title: str, desc: str, path: str, arts: list[dict], nav_on: str, pg:
         h1, seo_title, seo_desc = f"{h1} (pagina {pg})", f"{seo_title} | pagina {pg}", f"Pagina {pg}: {seo_desc}"[:158]
     body = f'<section class="block"><h1>{E(h1)}</h1><p class="meta" style="max-width:640px">{E(desc)}</p><div class="grid" style="margin-top:22px">{"".join(card(a, kop="h2") for a in arts)}</div></section>'
     if not arts:
-        body += "<p>Nog geen artikelen in deze rubriek. Kom morgen terug.</p>"
+        body += "<p>Nog geen artikelen in deze rubriek.</p>"
     if pages > 1:
         base = f"/{nav_on}/"
         link = lambda n: base if n == 1 else f"{base}pagina/{n}/"  # noqa: E731
@@ -318,7 +341,7 @@ def meme_page(m: dict, memes: list[dict]) -> str:
             f'<p class="meta">Deel de link of sla de afbeelding op. {" ".join("#" + E(h.strip("#")) for h in m.get("hashtags", []))}</p>'
             + (f'<h2>English version</h2><div class="memebox" style="margin:18px 0;max-width:540px"><img src="{m["img_en"]}" alt="{E(m.get("alt_en", ""))}" width="1080" height="1080"></div>' if m.get("top_en") else "")
             + f'<div class="grid">{"".join(f"<a class=memebox href=/memes/{x['date']}/><img src={x['img']} alt=\"\" loading=lazy width=1080 height=1080></a>" for x in others)}</div></article>')
-    return page(f"AI-meme: {m['top']}"[:58], (f"AI-meme van {nl_date(m['date'])}: {m['top']} {m['bottom']}. " + (m.get("alt") or ""))[:155].rsplit(" ", 1)[0], f"/memes/{m['date']}/", body, m["img"], nav_on="memes")
+    return page(f"AI-meme: {m['top']}"[:58], (f"AI-meme van {nl_date(m['date'])}: {m['top']} {m['bottom']}. " + (m.get("alt") or ""))[:155].rsplit(" ", 1)[0], f"/memes/{m['date']}/", body, m["img"], nav_on="memes", noindex=not DAILY_PAGES_INDEX)
 
 
 def prompts_page(prompts: list[dict]) -> str:
@@ -332,23 +355,24 @@ def prompt_page(p: dict, prompts: list[dict]) -> str:
     body = (f'<article class="post"><span class="kicker">Prompt van de dag</span><h1>{E(p["title"])}</h1><div class="meta">{nl_date(p["date"])}</div>'
             f'{prompt_box(p, kop="h2")}'
             f'<section class="block"><h2>Meer prompts</h2><div class="more">{"".join(f"<a href={x['path']}>{E(x['title'])}</a>" for x in others)}</div></section></article>')
-    return page(f"ChatGPT-prompt: {p['title']}", (f"ChatGPT-prompt om te kopiëren: {p['title']}. " + p.get("situation", ""))[:155].rsplit(" ", 1)[0], p["path"], body, f"/img/prompts/{p['date']}.png", nav_on="prompts")
+    return page(f"ChatGPT-prompt: {p['title']}", (f"ChatGPT-prompt om te kopiëren: {p['title']}. " + p.get("situation", ""))[:155].rsplit(" ", 1)[0], p["path"], body, f"/img/prompts/{p['date']}.png", nav_on="prompts", noindex=not DAILY_PAGES_INDEX)
 
 
 def about() -> str:
     body = f"""<article class="post prose"><h1>Over {E(SITE['name'])}</h1>
-<p class="intro">{E(SITE['name'])} is een Nederlandse nieuws- en informatiesite over ChatGPT en andere AI, uitgegeven door marketingbureau Adsvantage. De site wordt volledig door AI gemaakt: van het kiezen van het nieuws tot het schrijven, de beelden en het publiceren.</p>
+<p class="intro">{E(SITE['name'])} is een Nederlandse uitlegsite over ChatGPT en andere AI, uitgegeven door marketingbureau <a href="{SITE['publisher']['url']}" rel="noopener" target="_blank">Adsvantage</a>. De site wordt volledig door AI gemaakt: van het kiezen van de onderwerpen tot het schrijven, de beelden en het publiceren.</p>
 <h2>Hoe werkt het?</h2>
-<p>Meerdere keren per dag leest onze software de nieuwsfeeds van onder meer OpenAI, Google, Anthropic-partners, The Verge, TechCrunch, Ars Technica, Tweakers, NU.nl en de Autoriteit Persoonsgegevens. Verhalen die door meerdere bronnen worden gemeld krijgen voorrang. Een taalmodel schrijft daarna een <strong>origineel Nederlands artikel</strong> op basis van uitsluitend die bronnen, met een aparte alinea over wat het nieuws voor Nederland betekent.</p>
-<p>Elk artikel gaat door een automatische kwaliteitspoort: lengte, Nederlands, geen zinnen overgenomen uit bronnen, geen cijfers die niet in de bronnen staan, geen dubbele onderwerpen. Haalt een artikel de poort niet, dan verschijnt het niet. Gevoelige onderwerpen (rechtszaken, overlijden, misbruik, verkiezingen, medisch advies) publiceren we <strong>niet</strong> automatisch, omdat er geen menselijke eindredactie is.</p>
+<p>De site begon in september 2026 als automatische nieuwssite met meerdere nieuwsartikelen per dag. Sinds 26 december 2026 schrijven we geen dagelijks nieuws meer. De oudere nieuwsartikelen blijven bereikbaar via hun link; in de rubriek Nieuwsarchief staan alleen de stukken die het vaakst via Google zijn opgezocht.</p>
+<p>Wat er nu verschijnt: uitleg bij vragen die mensen echt over ChatGPT stellen, elke dag een prompt en een meme, en praktijkverhalen in de stem van Maxim. Een taalmodel schrijft elk stuk. Onder elk nieuwsartikel staan de bronnen waarop het is gebaseerd.</p>
+<p>Elk artikel gaat door een automatische kwaliteitspoort: lengte, Nederlands, geen zinnen overgenomen uit bronnen, geen cijfers die niet in de bronnen staan, geen dubbele onderwerpen. Haalt een artikel de poort niet, dan verschijnt het niet.</p>
 <h2>Transparantie (EU AI-verordening, artikel 50)</h2>
 <p>Alle teksten en beelden op deze site zijn door AI gegenereerd en niet door een mens geredigeerd. Dat staat bij elk artikel. Onder elk nieuwsartikel staan de bronnen waarop het is gebaseerd, met link. Zie je een fout? Mail <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>; correcties worden bij de volgende run verwerkt.</p>
 <h2>Niet verbonden aan AI-aanbieders</h2>
-<p>{E(SITE['domain'])} is niet verbonden aan OpenAI, Google, Anthropic, Microsoft of een andere AI-aanbieder. ChatGPT is een merk van OpenAI. Wij beschrijven, vergelijken en leggen uit; we verkopen geen AI-producten. De uitgever verdient wel aan zijn eigen diensten: artikelen kunnen Adsvantage of de AI-training van de uitgever noemen, en dat staat er dan altijd bij.</p>
+<p>{E(SITE['domain'])} is niet verbonden aan OpenAI, Google, Anthropic, Microsoft of een andere AI-aanbieder. ChatGPT is een merk van OpenAI. Wij beschrijven, vergelijken en leggen uit; we verkopen geen AI-producten. De uitgever verdient wel aan zijn eigen diensten: onder artikelen staat een advertentie voor <a href="{SITE['sponsor']['url']}" rel="sponsored noopener" target="_blank">ChatGPT Ads van Adsvantage</a>, en artikelen kunnen Adsvantage of de <a href="{SITE['training']['url']}" rel="noopener" target="_blank">AI-training van de uitgever</a> noemen. Dat staat er dan altijd bij.</p>
 <h2>Uitgever</h2>
-<p>Deze site wordt uitgegeven door Adsvantage (Nederland). Contact: <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p>
+<p>Deze site wordt uitgegeven door <a href="{SITE['publisher']['url']}" rel="noopener" target="_blank">Adsvantage</a> (Nederland), KvK {SITE['publisher']['kvk']}. Contact: <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p>
 </article>"""
-    return page("Over deze site", "Hoe chatgpthelp.nl werkt: een volledig door AI gemaakte nieuwssite over ChatGPT en AI, met bronnen en zonder menselijke eindredactie.", "/over/", body)
+    return page("Over ChatGPT Help: hoe deze AI-site werkt", "Hoe chatgpthelp.nl werkt: een volledig door AI gemaakte uitlegsite over ChatGPT en AI, uitgegeven door Adsvantage, zonder menselijke eindredactie.", "/over/", body)
 
 
 def maxim_page(arts: list[dict]) -> str:
@@ -381,7 +405,7 @@ def privacy() -> str:
 <p>Geen advertentienetwerken, geen profilering. De site wordt gehost op GitHub Pages; GitHub kan voor de werking van de dienst tijdelijk IP-adressen in serverlogs bewaren (zie het privacybeleid van GitHub). Lettertypen worden geladen via Google Fonts; daarbij ziet Google je IP-adres. Verder verwerken we geen persoonsgegevens, tenzij je ons zelf mailt.</p>
 <p>De knop "Kopieer prompt" werkt volledig in je browser. Links naar externe sites (bronnen, sponsor) vallen onder het beleid van die sites.</p>
 <p>Vragen: <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a>.</p></article>"""
-    return page("Privacy", "Geen cookies, geen tracking. Zo gaat chatgpthelp.nl met je gegevens om.", "/privacy/", body)
+    return page("Privacy en cookies op chatgpthelp.nl", "Alleen analytische cookies, geen advertentiecookies en geen profilering. Zo gaat chatgpthelp.nl met je gegevens om.", "/privacy/", body)
 
 
 def feed(arts: list[dict]) -> str:
@@ -404,7 +428,8 @@ def sitemaps(arts, memes, prompts):
     urls += [("/prompts/", 0.7, "daily", newest(prompts)), ("/memes/", 0.6, "daily", newest(memes)), ("/over/", 0.3, "monthly", None),
              ("/maxim/", 0.5, "weekly", newest([a for a in arts if a.get("kind") in ("column", "practice", "review")])), ("/privacy/", 0.1, "yearly", None)]
     urls += [(a["path"], 0.7, "weekly", a.get("seo_updated") or a["date"]) for a in arts]
-    urls += [(p["path"], 0.5, "monthly", p["date"]) for p in prompts] + [(f"/memes/{m['date']}/", 0.3, "monthly", m["date"]) for m in memes]
+    if DAILY_PAGES_INDEX:
+        urls += [(p["path"], 0.5, "monthly", p["date"]) for p in prompts] + [(f"/memes/{m['date']}/", 0.3, "monthly", m["date"]) for m in memes]
     sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
         f"<url><loc>{SITE['url']}{u}</loc>{f'<lastmod>{lm}</lastmod>' if lm else ''}<priority>{p}</priority><changefreq>{c}</changefreq></url>"
         for u, p, c, lm in urls) + "</urlset>"
@@ -414,6 +439,19 @@ def sitemaps(arts, memes, prompts):
             + "".join(f"<url><loc>{SITE['url']}{a['path']}</loc><news:news><news:publication><news:name>{E(SITE['name'])}</news:name><news:language>nl</news:language></news:publication>"
                       f"<news:publication_date>{a['published']}:00+02:00</news:publication_date><news:title>{E(a['title'])}</news:title></news:news></url>" for a in recent) + "</urlset>")
     return sm, news
+
+
+def cleanup_sitemap(gone: list[dict], memes: list[dict], prompts: list[dict]) -> str:
+    """Alle pagina's die op noindex staan, met als lastmod de dag dat dat gebeurde. Een sitemap met noindex-pagina's
+    is de bedoeling: zo haalt Google ze snel opnieuw op en verdwijnen ze uit de index. Tijdelijk, zie
+    config.CLEANUP_SITEMAP_UNTIL."""
+    urls = [(a["path"], a.get("noindex_at") or a["date"]) for a in gone]
+    if not DAILY_PAGES_INDEX:
+        urls += [(p["path"], max(p["date"], DAILY_NOINDEX_SINCE)) for p in prompts]
+        urls += [(f"/memes/{m['date']}/", max(m["date"], DAILY_NOINDEX_SINCE)) for m in memes]
+    urls += [(f"/{slug}/", DAILY_NOINDEX_SINCE) for slug in CATEGORIES if slug not in ACTIVE_CATS]  # lege rubriek
+    return ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            + "".join(f"<url><loc>{SITE['url']}{u}</loc><lastmod>{lm}</lastmod></url>" for u, lm in urls) + "</urlset>")
 
 
 def write(path: str, content: str) -> None:
@@ -432,6 +470,7 @@ def build() -> int:
     # "noindex": true in een artikel (bv. off-topic dat door het oude filter glipte): de pagina blijft bereikbaar
     # voor wie de link heeft, maar staat op noindex en valt uit voorpagina, rubrieken, sitemap, RSS en "Lees ook"
     arts = [a for a in all_arts if not a.get("noindex")]
+    ACTIVE_CATS[:] = [slug for slug in CATEGORIES if any(in_rubric(a, slug) for a in arts)]
     shutil.copy(ASSETS / "style.css", DIST / "style.css")
     (DIST / "img").mkdir()
     images.logo_png(DIST / "img" / "logo.png")
@@ -466,8 +505,15 @@ def build() -> int:
     write("/404.html", page("Pagina niet gevonden", "Deze pagina bestaat niet.", "/404.html", '<article class="post"><h1>Pagina niet gevonden</h1><p>Ga naar de <a href="/">voorpagina</a>.</p></article>'))
     write("/feed.xml", feed(arts))
     sm, ns = sitemaps(arts, memes, prompts)
-    write("/sitemap.xml", sm); write("/news-sitemap.xml", ns)
-    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['url']}/sitemap.xml\nSitemap: {SITE['url']}/news-sitemap.xml\n")
+    maps = ["/sitemap.xml"]
+    write("/sitemap.xml", sm)
+    if NEWS_ENABLED:  # zonder nieuws is de news-sitemap altijd leeg; een lege sitemap geeft een foutmelding in Search Console
+        write("/news-sitemap.xml", ns)
+        maps.append("/news-sitemap.xml")
+    if datetime.now().strftime("%Y-%m-%d") <= CLEANUP_SITEMAP_UNTIL:
+        write("/sitemap-opgeruimd.xml", cleanup_sitemap([a for a in all_arts if a.get("noindex")], memes, prompts))
+        maps.append("/sitemap-opgeruimd.xml")
+    write("/robots.txt", "User-agent: *\nAllow: /\n" + "".join(f"Sitemap: {SITE['url']}{m}\n" for m in maps))
     write("/CNAME", SITE["domain"] + "\n")
     if SITE.get("indexnow_key"):
         write(f"/{SITE['indexnow_key']}.txt", SITE["indexnow_key"])

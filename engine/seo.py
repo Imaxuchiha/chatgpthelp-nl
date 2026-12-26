@@ -106,7 +106,7 @@ def _improve_pages(arts, pages, log, now, max_pages) -> list[str]:
     cands = []
     for path, pg in pages.items():
         art = by_path.get(path)
-        if not art or path in recent or pg["imp"] < 30 or pg["pos"] > 20:
+        if not art or art.get("noindex") or path in recent or pg["imp"] < 30 or pg["pos"] > 20:
             continue
         low_ctr = pg["ctr"] < expected_ctr(pg["pos"]) * 0.7
         striking = 8 <= pg["pos"] <= 20 and pg["imp"] >= 50  # net buiten/onderaan pagina 1
@@ -131,7 +131,8 @@ def _improve_pages(arts, pages, log, now, max_pages) -> list[str]:
             continue
         f = out.get("faq")
         if (isinstance(f, dict) and f.get("q") and f.get("a") and not (gate.numbers_in(f["a"]) - known)
-                and not gate.foreign_script(f["q"] + f["a"]) and len(new.get("faq", [])) < 6):
+                and not gate.foreign_script(f["q"] + f["a"]) and len(new.get("faq", [])) < 6
+                and f["q"].strip().lower() not in {x.get("q", "").strip().lower() for x in new.get("faq", [])}):
             new["faq"] = new.get("faq", []) + [{"q": f["q"].strip(), "a": f["a"].strip()}]
         if (new.get("seo_title"), new["meta"], len(new.get("faq", []))) == (art.get("seo_title"), art["meta"], len(art.get("faq", []))):
             continue
@@ -145,6 +146,14 @@ def _improve_pages(arts, pages, log, now, max_pages) -> list[str]:
     return changed
 
 
+def _covered(query: str, known: list[set]) -> bool:
+    """Dekt een bestaand artikel of een wachtende seed deze zoekvraag al? Aandeel van de woorden uit de zoekvraag
+    dat in titel + zoekwoord van één stuk voorkomt. Jaccard werkt hier niet: een korte zoekvraag tegen een lange
+    titel komt nooit aan 0,5, waardoor 'verschil ai agent en chatbot' een derde stuk kreeg naast twee bestaande."""
+    qt = tokens(query.replace("-", " "))
+    return bool(qt) and any(len(qt & k) / len(qt) >= 0.75 for k in known)
+
+
 SKIP_QUERY = re.compile(r"\b(inloggen|login|download|app|nl\.chatgpt|chat\.openai|sex|porn)\b", re.I)
 
 
@@ -156,7 +165,9 @@ def _seed_gaps(arts, rows, log, max_seeds) -> list[str]:
         q["imp"] += r["imp"]
         q["posw"] += r["pos"] * r["imp"]
         q["pages"].add(urllib.parse.urlparse(r["page"]).path)
-    known = [tokens(f"{a['title']} {a.get('keyword', '')}") for a in arts] + [tokens(s["topic"]) for s in seeds]
+    known = ([tokens(f"{a['title']} {a.get('keyword', '')} {a.get('seed', '')}".replace("-", " ")) for a in arts]
+             + [tokens(s["topic"].replace("-", " ")) for s in seeds])
+    explainers = {a["path"] for a in arts if a.get("kind") == "evergreen"}
     added = []
     for query, q in sorted(qagg.items(), key=lambda kv: -kv[1]["imp"]):
         if len(added) >= max_seeds:
@@ -167,6 +178,11 @@ def _seed_gaps(arts, rows, log, max_seeds) -> list[str]:
         only_hubs = all(p.count("/") <= 2 for p in q["pages"])  # alleen voorpagina/rubriek wordt vertoond
         # een artikel dat al in de top 20 staat optimaliseren we (stap 1) i.p.v. een dubbel artikel te schrijven
         if (pos <= 20 and not only_hubs) or any(jaccard(tokens(query), k) >= 0.5 for k in known):
+            continue
+        # Toont Google bij deze zoekvraag al een uitlegstuk van ons, of dekt een bestaand stuk de woorden, dan is een
+        # nieuw stuk een dubbel, ook als de positie slecht is. Na de afwaardering van 22-11-2026 stond alles buiten de
+        # top 20 en schreef de lus daardoor vijf dubbele uitlegstukken (AI-agent 3x, persbericht 2x, advertenties 2x).
+        if (q["pages"] & explainers) or _covered(query, known):
             continue
         topic = re.sub(r"\bchatgpt\b", "ChatGPT", query[0].upper() + query[1:], flags=re.I)
         seeds.insert(0, {"topic": topic, "intent": "zoekterm uit Search Console: beantwoord precies deze zoekvraag",

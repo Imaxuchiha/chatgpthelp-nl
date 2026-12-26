@@ -8,7 +8,11 @@ import unicodedata
 from datetime import datetime, timedelta
 
 from . import gate, writer
-from .config import ARTICLES, CATEGORIES, LIMITS, MEMES, PROMPTS, SEEDS, SITE
+from .config import ARTICLES, CATEGORIES, CLEANUP, LIMITS, MEMES, PROMPTS, SEEDS, SITE
+
+# Een stap die niets te doen heeft (wachtrij leeg) geeft NIETS terug in plaats van None. De planner telt dat als
+# gelukt, zodat de waakhond niet elke run alarm slaat; in de Slack-regel staat het wel, zodat het zichtbaar blijft.
+NIETS = "niets te doen"
 
 
 def slugify(text: str) -> str:
@@ -25,7 +29,28 @@ def load_articles() -> list[dict]:
         except Exception as e:  # noqa: BLE001
             print(f"  kapot artikelbestand {p.name}: {e}")
     arts.sort(key=lambda a: a["published"], reverse=True)
+    _apply_cleanup(arts)
     return arts
+
+
+def _apply_cleanup(arts: list[dict]) -> None:
+    """Zet op noindex wat content/opschoning.json aanwijst (zie de uitleg in dat bestand): oud nieuws dat niet
+    aantoonbaar gezocht werd en dubbele uitlegstukken. Eén lijst in plaats van een vlag in 698 artikelbestanden;
+    ontbreekt het bestand, dan gebeurt er niets. Een eigen "noindex": true in een artikel blijft gewoon gelden."""
+    if not CLEANUP.exists():
+        return
+    c = json.loads(CLEANUP.read_text(encoding="utf-8"))
+    keep, dubbel, tot, dag = set(c.get("nieuws_blijft", [])), c.get("dubbel", {}), c.get("nieuws_tot", ""), c.get("datum", "")
+    for a in arts:
+        if a.get("noindex"):
+            continue
+        if a["slug"] in dubbel:
+            why = f"dubbel met {dubbel[a['slug']]}"
+        elif a.get("kind") in ("news", "week") and a["date"] <= tot and a["slug"] not in keep:
+            why = "oud nieuws zonder aantoonbare zoekvraag"
+        else:
+            continue
+        a["noindex"], a["noindex_at"], a["noindex_why"] = True, dag, f"opschoning {dag}: {why}"
 
 
 def load_memes() -> list[dict]:
@@ -102,13 +127,13 @@ def news_batch(stories: list[dict], ledger: dict, existing: list[dict], stamp: d
     return done
 
 
-def evergreen(existing: list[dict], stamp: datetime) -> dict | None:
+def evergreen(existing: list[dict], stamp: datetime) -> dict | str | None:
     seeds = json.loads(SEEDS.read_text(encoding="utf-8"))
     used = {a.get("seed") for a in existing if a.get("kind") == "evergreen"}
     todo = [s for s in seeds if s["topic"] not in used]
     if not todo:
         print("  geen evergreen-seeds meer")
-        return None
+        return NIETS
     seed = todo[0]
     print(f"  uitleg schrijven: {seed['topic']}")
     art = writer.write_evergreen(seed, stamp.strftime("%d-%m-%Y"))
@@ -245,18 +270,17 @@ def column(existing: list[dict], stamp: datetime) -> dict | None:
     return out
 
 
-def practice(existing: list[dict], stamp: datetime) -> dict | None:
+def practice(existing: list[dict], stamp: datetime) -> dict | str | None:
     from . import persona
 
     p = persona.load()
     u = persona.used()
     todo = [l for l in persona.lessons() if l["id"] not in u["lessen"]]
     if not todo:
-        u["lessen"] = []  # alle lessen gebruikt: opnieuw beginnen (andere invalshoek)
-        todo = persona.lessons()
-    if not todo:
-        print("  geen praktijklessen")
-        return None
+        # Niet opnieuw beginnen: dezelfde les nog eens vertellen is opvulling. Komt er een nieuwe les in
+        # content/persona/lessen.json, dan schrijft de eerstvolgende donderdag er weer een stuk over.
+        print("  geen ongebruikte praktijkles")
+        return NIETS
     lesson = todo[0]
     extra = [l for l in persona.relevant_lessons(lesson["text"], 3, exclude=[lesson["id"]])]
     print(f"  praktijkcolumn schrijven: {lesson['id']}")

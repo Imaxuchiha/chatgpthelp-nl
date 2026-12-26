@@ -1,6 +1,6 @@
 """CLI van de redactie.
 
-  python -m engine.run run      # editie schrijven (+ de dag- en weekstappen die nog openstaan, zie STEPS)
+  python -m engine.run run      # de dag- en weekstappen die nog openstaan (zie STEPS); nieuws alleen met NEWS_ENABLED
   python -m engine.run dry      # alleen bronnen scannen en tonen
   python -m engine.run build    # site renderen naar dist/
   python -m engine.run status   # overzicht content/ + planner
@@ -18,29 +18,30 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 from . import editorial, fetch, notify, seo
-from .config import CONTENT, DIST, MEMES, PROMPTS, SITE
+from .config import CONTENT, DIST, MEMES, NEWS_ENABLED, PROMPTS, SITE
 
 # Planner. Een stap draait in de EERSTE run van de dag die hem nog niet gedaan heeft, ongeacht het uur.
 # Vroeger was het `hour < 11`, maar GitHub start geplande runs 3-5 uur te laat: de 07:20-run draaide rond
 # 12:00, waardoor meme, prompt, Bluesky, uitleg, column, review en de SEO-lus van 16 t/m 29-09 geen enkele
 # keer draaiden en niemand het zag. Nu telt de status in content/schedule.json, niet de klok.
 # (naam, weekdagen of None = dagelijks, inhalen als hij >= 8 dagen niet gelukt is)
+# Sinds 26-12-2026 is de site klein (zie config.NEWS_ENABLED). Vervallen: de column (mening over het nieuws) en
+# het weekoverzicht, want die hebben vers nieuws nodig; en de review, want alle elf tools van Maxim zijn besproken
+# en een tweede ronde is herhaling. De functies bestaan nog en draaien met FORCE_STEPS=column,review.
 STEPS = [
     ("seo", {0}, True),             # maandag: Search Console-lus (titels/meta + onderwerpen voor de uitleg)
     ("meme", None, False),
     ("prompt", None, False),
-    ("column", {1}, True),          # dinsdag: Maxims mening over het nieuws
     ("uitleg", {0, 2, 4}, True),    # ma + wo + vr: evergreen uitleg op zoekvolume, de SEO-motor
-    ("praktijk", {3}, True),        # donderdag: uit de praktijk
-    ("review", {5}, True),          # zaterdag
-    ("weekoverzicht", {6}, False),  # zondag; midweeks inhalen heeft geen zin
+    ("praktijk", {3}, True),        # donderdag: uit de praktijk, zolang er een ongebruikte les is
 ]
 SCHEDULE = CONTENT / "schedule.json"
 MAX_TRIES = 3     # pogingen per stap per dag; daarna wachten tot de volgende beurt
 CATCHUP_DAYS = 8  # een weekstap die zo lang niet gelukt is, haalt de eerstvolgende run in (max 1 per run)
 # waakhond: zo veel dagen mag de laatste geslaagde keer oud zijn; daarna gaat er een waarschuwing mee naar Slack
-MAX_AGE = {"nieuws": 1, "meme": 1, "prompt": 1, "bluesky": 1, "seo": 8, "column": 8, "uitleg": 4,
-           "praktijk": 8, "review": 8, "weekoverzicht": 8}
+MAX_AGE = {"meme": 1, "prompt": 1, "bluesky": 1, "seo": 8, "uitleg": 4, "praktijk": 8}
+if NEWS_ENABLED:
+    MAX_AGE["nieuws"] = 1
 KIND_OF = {"column": "column", "uitleg": "evergreen", "praktijk": "practice", "review": "review", "weekoverzicht": "week"}
 
 
@@ -66,10 +67,12 @@ def cmd_run() -> int:
     stamp = datetime.now()
     print(f"== redactie {stamp:%Y-%m-%d %H:%M} ==")
     existing = editorial.load_articles()
-    ledger, stories = scan()
-    new = editorial.news_batch(stories, ledger, existing, stamp)
-    takes = editorial.add_takes(new) if new else 0
-    existing = editorial.load_articles()
+    ledger, stories, new, takes = None, [], [], 0
+    if NEWS_ENABLED:
+        ledger, stories = scan()
+        new = editorial.news_batch(stories, ledger, existing, stamp)
+        takes = editorial.add_takes(new) if new else 0
+        existing = editorial.load_articles()
     state = load_schedule(existing)
     today = stamp.date()
     if new:
@@ -92,22 +95,27 @@ def cmd_run() -> int:
             print(f"  {label}-fout: {e}")
             extra[label] = None
         _mark(state, label, bool(extra[label]), today)
-    fetch.save_ledger(ledger)
+    if ledger is not None:
+        fetch.save_ledger(ledger)
     bsky = post_memes()
     m = editorial.load_memes()
     if m and m[0]["date"] == str(today) and m[0].get("bsky_nl") and m[0].get("bsky_en"):
         _mark(state, "bluesky", True, today)
     for label in ("column", "praktijk", "review"):
         art = extra.get(label)
-        if art:
+        if isinstance(art, dict):  # NIETS (niets te doen) is geen artikel
             bsky += post_persona(art)
     save_schedule(state)
     cost = (USAGE["prompt"] * 0.30 + USAGE["completion"] * 1.20) / 1e6
-    done = [k for k, v in extra.items() if v and k != "seo"]
+    done = [k for k, v in extra.items() if v and v != editorial.NIETS and k != "seo"]
+    idle = [k for k, v in extra.items() if v == editorial.NIETS]
     failed = [k for k, v in extra.items() if not v]
-    parts = [f"{len(new)} nieuws"] + ([f"{takes} takes"] if takes else []) + done + ([f"bluesky {bsky}"] if bsky else [])
-    line = (f"chatgpthelp.nl {stamp:%d-%m %H:%M}: {', '.join(parts)} · {len(stories)} verhalen gezien · "
+    parts = ([f"{len(new)} nieuws"] if NEWS_ENABLED else []) + ([f"{takes} takes"] if takes else []) + done + ([f"bluesky {bsky}"] if bsky else [])
+    seen = f" · {len(stories)} verhalen gezien" if NEWS_ENABLED else ""
+    line = (f"chatgpthelp.nl {stamp:%d-%m %H:%M}: {', '.join(parts) or 'niets nieuws'}{seen} · "
             f"{USAGE['calls']} LLM-calls ≈ ${cost:.3f}")
+    if idle:
+        line += f"\nniets te doen (wachtrij leeg): {', '.join(idle)}"
     if failed:
         line += f"\nniet gelukt (volgende run opnieuw, max {MAX_TRIES}x per dag): {', '.join(failed)}"
     if new:
@@ -326,7 +334,8 @@ def cmd_status() -> int:
     for name in MAX_AGE:
         s = state.get(name, {})
         print(f"  {name:<14} laatst gelukt {s.get('ok') or '-':<10}  pogingen {s.get('try', '-')} x{s.get('n', 0)}")
-    print(f"volgende run doet: {', '.join(due_steps(state, now)) or '(alleen nieuws)'}")
+    print(f"nieuws: {'aan' if NEWS_ENABLED else 'uit (config.NEWS_ENABLED)'}")
+    print(f"volgende run doet: {', '.join(due_steps(state, now)) or '(niets)'}")
     alarms = watchdog(state, now.date())
     print("waakhond: " + ("; ".join(alarms) if alarms else "alles binnen de termijn"))
     return 0

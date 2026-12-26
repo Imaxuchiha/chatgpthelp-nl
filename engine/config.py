@@ -14,6 +14,7 @@ MEMES = CONTENT / "memes"
 PROMPTS = CONTENT / "prompts"
 LEDGER = CONTENT / "ledger.json"
 SEEDS = CONTENT / "evergreen_seeds.json"
+CLEANUP = CONTENT / "opschoning.json"  # wat sinds 26-12-2026 op noindex staat; gelezen door editorial.load_articles
 ASSETS = ROOT / "assets"
 FONTS = ASSETS / "fonts"
 DIST = ROOT / "dist"
@@ -22,12 +23,12 @@ SITE = {
     "name": "ChatGPT Help",
     "domain": "chatgpthelp.nl",
     "url": "https://chatgpthelp.nl",
-    "tagline": "Dagelijks AI-nieuws, uitleg en prompts — in gewoon Nederlands.",
+    "tagline": "ChatGPT-uitleg, prompts en praktijkverhalen in gewoon Nederlands.",
     "description": (
-        "ChatGPT Help is een Nederlandse nieuws- en informatiesite van Adsvantage over ChatGPT, "
-        "Claude, Gemini en andere AI. Elke dag het belangrijkste AI-nieuws, praktische uitleg, "
-        "een prompt van de dag en een meme van de dag. De site wordt volledig door AI gemaakt; "
-        "bronnen staan altijd onder elk artikel."
+        "ChatGPT Help is een Nederlandse uitlegsite van Adsvantage over ChatGPT en andere AI. "
+        "Heldere uitleg bij vragen die mensen echt stellen, elke dag een prompt en een meme, en "
+        "praktijkverhalen van Maxim. De site wordt volledig door AI gemaakt; bronnen staan onder "
+        "elk nieuwsartikel."
     ),
     "email": "redactie@chatgpthelp.nl",
     "founded": "2026",
@@ -39,17 +40,46 @@ SITE = {
     # IndexNow (Bing, Yandex, Seznam; Bing voedt ook ChatGPT- en Copilot-zoeken). Sleutel is publiek by design:
     # hij staat als /<sleutel>.txt op de site. Google doet niet mee; die leest de sitemap.
     "indexnow_key": "d51e395866d5710100206fceebc473f9",
-    # Enige commerciële link (kostenbewust, geen ads): AI-training van Maxim.
+    # Uitgever. Sinds 26-12-2026 (Maxim: de site mag doorlinken naar zijn bedrijf) staat de naam in de voettekst
+    # als gewone link en wijst het advertentieblok naar de ChatGPT Ads-dienst van Adsvantage. De tekst van het blok
+    # noemt geen cijfers: die horen op de pagina van Adsvantage zelf, waar ze worden bijgehouden.
+    "publisher": {"name": "Adsvantage", "url": "https://www.adsvantage.nl/", "kvk": "89424514"},
     "sponsor": {
-        "label": "AI-training voor je team",
-        "text": "Wil je dat je collega's ChatGPT écht goed gebruiken? Bekijk AI-training op locatie.",
-        "url": "https://aitrainingoplocatie.nl/?utm_source=chatgpthelp&utm_medium=site&utm_campaign=sponsorblok",
+        "label": "Adverteren in ChatGPT",
+        "text": ("Wil je dat klanten je bedrijf in ChatGPT tegenkomen? Adsvantage, de uitgever van deze site, "
+                 "zet ChatGPT Ads voor je op en beheert ze."),
+        "cta": "Bekijk ChatGPT Ads bij Adsvantage",
+        "url": "https://www.adsvantage.nl/chatgpt-ads/?utm_source=chatgpthelp&utm_medium=site&utm_campaign=sponsorblok",
+    },
+    # Tweede eigen dienst, alleen als link in de voettekst en op /over/.
+    "training": {
+        "label": "AI-training op locatie",
+        "url": "https://aitrainingoplocatie.nl/?utm_source=chatgpthelp&utm_medium=site&utm_campaign=voettekst",
     },
 }
 
+# ------------------------------------------------------------------ kleine site sinds 26-12-2026 ----
+# Op 22-11-2026 viel de site in één dag weg uit Google (4.998 vertoningen per twee weken naar 89, positie 16,7
+# naar 70,3), midden in de core update van november. Geen handmatige actie, geen technische fout: een site-brede
+# afwaardering op kwaliteit. De site had toen 723 AI-artikelen in tien weken, waarvan 661 herschreven nieuws,
+# 8 tot 13 per dag. Daarom is de nieuwsmachine uit en is de site klein gemaakt: uitleg op zoekvraag,
+# praktijkstukken uit echte lessen, en van het oude nieuws alleen wat aantoonbaar gezocht werd.
+#
+# NEWS_ENABLED: nieuws uit RSS schrijven. Niet aanzetten zonder Maxim; volume zonder eigen waarde is wat de
+# afwaardering veroorzaakte. Met het nieuws vervallen ook de column (mening over het nieuws) en het weekoverzicht.
+NEWS_ENABLED = os.getenv("NEWS_ENABLED", "0") == "1"
+# De losse pagina per meme en per prompt van de dag is te dun om te laten indexeren (geen enkele haalde 2 klikken
+# of 50 vertoningen). Ze blijven bestaan voor bezoekers en Bluesky, op noindex; de overzichten /memes/ en
+# /prompts/ blijven wel vindbaar.
+DAILY_PAGES_INDEX = False
+DAILY_NOINDEX_SINCE = "2026-12-26"
+# Tot deze datum bouwt de site /sitemap-opgeruimd.xml met alle pagina's die op noindex zijn gezet, zodat Google
+# ze sneller opnieuw ophaalt en uit de index haalt. Daarna vervalt het bestand vanzelf.
+CLEANUP_SITEMAP_UNTIL = "2027-04-30"
+
 # Categorieën: slug -> (naam, omschrijving)
 CATEGORIES = {
-    "nieuws": ("Nieuws", "Het laatste AI-nieuws uit Nederland en de wereld."),
+    "nieuws": ("Nieuwsarchief", "De AI-nieuwsstukken van deze site die het vaakst via Google zijn opgezocht."),
     "chatgpt": ("ChatGPT", "Alles over ChatGPT en OpenAI: updates, functies, abonnementen."),
     "tools": ("AI-tools", "Claude, Gemini, Copilot, Midjourney en andere AI-tools vergeleken en uitgelegd."),
     "uitleg": ("Uitleg", "Stap-voor-stap uitleg: zo gebruik je AI in werk en privé."),
