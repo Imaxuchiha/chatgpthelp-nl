@@ -1,11 +1,33 @@
-# chatgpthelp.nl — autonome AI-nieuwsredactie
+# chatgpthelp.nl: autonome uitlegsite over ChatGPT
 
-Nederlandse nieuws- en informatiesite over ChatGPT en AI die volledig door software wordt gemaakt en
-gepubliceerd. Geen mens in de lus.
+Nederlandse uitlegsite over ChatGPT en AI die volledig door software wordt gemaakt en gepubliceerd.
+Geen mens in de lus.
+
+## Stand sinds 26-12-2026: kleine site, nieuws uit
+Op 22-11-2026 viel de site in één dag weg uit Google (4.998 vertoningen per twee weken naar 89, positie 16,7
+naar 70,3), midden in de core update van november. Geen handmatige actie en geen technische fout: een
+site-brede afwaardering op kwaliteit, na 723 AI-artikelen in tien weken waarvan 661 herschreven nieuws.
+Daarom:
+- **Nieuws uit** (`NEWS_ENABLED` in `engine/config.py`, standaard uit). Daarmee vervallen ook de column over
+  het nieuws en het weekoverzicht. De review is gestopt omdat alle elf tools besproken zijn.
+- **Wat nog draait:** uitleg op zoekvraag (ma, wo, vr), een praktijkstuk per ongebruikte les (do), de SEO-lus
+  (ma), en elke dag een meme en een prompt. Een stap zonder werk meldt "niets te doen" en geeft geen alarm.
+- **Opgeschoond:** 693 nieuwsstukken en 5 dubbele uitlegstukken staan op noindex. Dat regelt één bestand,
+  `content/opschoning.json`, dat `engine/editorial.py` bij het laden toepast; de artikelbestanden zelf zijn niet
+  gewijzigd. Nieuws bleef vindbaar bij minstens 2 klikken of 50 vertoningen in Google over de hele looptijd;
+  dat zijn er 31. De losse pagina per meme en per prompt staat ook op noindex.
+- **`/sitemap-opgeruimd.xml`** somt alle noindex-pagina's op zodat Google ze snel opnieuw ophaalt. Vervalt
+  vanzelf na `CLEANUP_SITEMAP_UNTIL`.
+- **Uitgever:** de voettekst linkt naar Adsvantage en het advertentieblok onder artikelen wijst naar de
+  ChatGPT Ads-pagina van Adsvantage.
+
+Nieuws weer aanzetten kan met `NEWS_ENABLED=1`, maar volume zonder eigen waarde is wat de afwaardering
+veroorzaakte. Niet doen zonder Maxim. De beschrijving hieronder geldt voor de motor met nieuws aan.
 
 ## Hoe het werkt
-1. **GitHub Actions** (`.github/workflows/daily.yml`) draait 3x per dag (gepland 05:20 / 13:40 / 18:10 NL;
-   GitHub start geplande runs vaak 3-5 uur later, daarom hangt niets af van het klokuur).
+1. **GitHub Actions** (`.github/workflows/daily.yml`) draait 2x per dag (gepland 05:20 / 13:40 NL;
+   GitHub start geplande runs vaak 3-5 uur later, daarom hangt niets af van het klokuur). Een push die
+   `engine/`, `assets/` of de workflow raakt, bouwt en publiceert meteen.
 2. `engine/fetch.py` leest ~14 RSS-bronnen, filtert op AI-relevantie, clustert tot verhalen en
    slaat alles wat al bekeken is over (`content/ledger.json`).
 3. `engine/writer.py` laat DeepSeek (`deepseek-flash`, denken uit) een **origineel Nederlands**
