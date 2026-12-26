@@ -1,15 +1,23 @@
 name: redactie
 
-# Volledig autonome redactie: 3x per dag nieuws; de planner in engine/run.py (STEPS) doet in de eerste run
-# van de dag meme + prompt + de weekstappen. Niets hangt af van het klokuur: GitHub start geplande runs
-# vaak 3-5 uur te laat. Daarna site bouwen en
-# naar GitHub Pages publiceren. Nodig als secret: DEEPSEEK_API_KEY. Optioneel: SLACK_WEBHOOK_URL,
-# BSKY_HANDLE + BSKY_APP_PASSWORD.
+# Autonome redactie. Sinds 26-12-2026 zonder nieuws (zie NEWS_ENABLED in engine/config.py): de planner in
+# engine/run.py (STEPS) doet in de eerste run van de dag meme + prompt + de weekstappen (uitleg, praktijk, SEO-lus);
+# de tweede run is er alleen om een mislukte stap dezelfde dag opnieuw te proberen. Niets hangt af van het klokuur:
+# GitHub start geplande runs vaak 3-5 uur te laat. Daarna site bouwen en naar GitHub Pages publiceren.
+# Een push naar main die de motor, de opmaak of deze workflow raakt, bouwt en publiceert meteen (zonder redactie):
+# vroeger stond een codewijziging pas live na de volgende geplande run.
+# Nodig als secret: DEEPSEEK_API_KEY. Optioneel: SLACK_WEBHOOK_URL, BSKY_HANDLE + BSKY_APP_PASSWORD.
 on:
   schedule:
-    - cron: '20 3 * * *'   # 05:20 NL (zomer) — vroeg gepland zodat de vertraagde start toch 's ochtends valt
-    - cron: '40 11 * * *'  # 13:40 NL — middageditie
-    - cron: '10 16 * * *'  # 18:10 NL — avondeditie
+    - cron: '20 3 * * *'   # 05:20 NL (zomer), vroeg gepland zodat de vertraagde start toch 's ochtends valt
+    - cron: '40 11 * * *'  # 13:40 NL, tweede kans voor een stap die 's ochtends mislukte
+  push:
+    branches: [main]
+    paths:
+      - 'engine/**'
+      - 'assets/**'
+      - 'requirements.txt'
+      - '.github/workflows/daily.yml'
   workflow_dispatch:
     inputs:
       what:
@@ -42,6 +50,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Redactie draaien
+        if: github.event_name != 'push'
         run: python -m engine.run ${{ github.event.inputs.what || 'run' }}
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -54,6 +63,7 @@ jobs:
           TZ: Europe/Amsterdam
 
       - name: Content vastleggen
+        if: github.event_name != 'push'
         run: |
           git config user.name "chatgpthelp-redactie"
           git config user.email "redactie@chatgpthelp.nl"
