@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: garantieclaim bij kapotte laptop voorbereiden",
+ "situation": "Je laptop of telefoon is binnen de garantietermijn kapot en de winkel wijst je af of houdt je aan het lijntje. Met deze prompt zet je je claim scherp op papier.",
+ "prompt": "Je bent consumentenjurist in Nederland en helpt mij een garantieclaim voor te bereiden. Mijn [SOORT APPARAAT] van [MERK EN TYPE] is gekocht op [AANKOOPDATUM] bij [WINKEL] voor [PRIJS IN EURO]. Het defect: [BESCHRIJF HET DEFECT EN WANNEER HET ONTSTOND]. Wat de winkel zegt: [CITEER OF VAT HUN REACTIE SAMEN]. Wat ik al heb gedaan: [REPARATIE, MAILTJES, TELEFOONGESPREK]. Geef mij: 1) een korte uitleg van mijn rechten volgens de Nederlandse wet, met de juiste termen voor herstel, vervanging of geld terug; 2) een zakelijke mail aan de winkel van maximaal 200 woorden, met een concrete deadline van [AANTAL DAGEN] en een duidelijke vraag; 3) drie zinnen die ik aan de telefoon kan zeggen als ze weer dwarsliggen. Houd de toon rustig en feitelijk. Verzin geen wetsartikelen die je niet zeker weet.",
+ "tip": "Vul bij het defect de exacte datum en het eerste moment in waarop het probleem zichtbaar werd; dat maakt je claim veel sterker.",
+ "tags": [
+  "garantie",
+  "consumentenrecht",
+  "klacht",
+  "aankoop"
+ ],
+ "date": "2026-12-27",
+ "slug": "prompt-garantieclaim-bij-kapotte-laptop-voorbereiden",
+ "path": "/prompts/2026-12-27-prompt-garantieclaim-bij-kapotte-laptop-voorbereiden/"
+}
