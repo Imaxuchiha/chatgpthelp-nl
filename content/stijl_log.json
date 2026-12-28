@@ -1,19 +1,5 @@
 [
  {
-  "at": "2026-10-31T20:54:11",
-  "slug": "",
-  "title": "AI investeringen big tech: eerste scheuren in de uitgavengolf",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-10-31T20:54:22",
   "slug": "",
   "title": "Sam Altman: ram in datacenter beter dan op je bureau",
@@ -6400,6 +6386,19 @@
   "rood": [
    "S8",
    "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-28T12:50:14",
+  "slug": "",
+  "title": "ChatGPT vs Copilot: wat is het verschil en wat heb je nodig?",
+  "kind": "evergreen",
+  "rood": [
+   "S10",
+   "S6",
+   "S8"
   ],
   "andere_fouten": 0,
   "stand": "meten"

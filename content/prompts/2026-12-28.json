@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: energiecontract bij verhuizing checken",
+ "situation": "Je verhuist binnenkort en wilt weten of je huidige energiecontract meeverhuist of dat je moet opzeggen. Deze prompt zet je contract en de nieuwe woning naast elkaar.",
+ "prompt": "Je bent een Nederlandse energiejurist en helpt huishoudens bij een verhuizing. Ik verhuis op [VERHUISDATUM] van [OUD ADRES] naar [NIEUW ADRES]. Mijn huidige contract bij [ENERGIELEVERANCIER] loopt tot [EINDDATUM CONTRACT] en heeft tarief [TARIEF/VAST OF VARIABEL]. De nieuwe woning heeft [GAS/STROOM/AANSLUITING DETAILS, BIJVOORBEELD WARMTEPOMP OF ZONNEPANELEN]. Geef een overzicht: 1) of mijn contract automatisch meeverhuist en wat de voorwaarden zijn, 2) welke stappen ik moet zetten bij de leverancier en netbeheerder, 3) of opzeggen voordelig is gezien eventuele opzegvergoeding, 4) welke gegevens ik moet doorgeven. Eindig met een korte actielijst per week tot de verhuisdatum. Gebruik alleen wat ik aanlever; ontbreekt iets, benoem dat als open punt.",
+ "tip": "Voeg je laatste jaarafrekening toe als je die hebt, dan kan ChatGPT je verbruik meenemen in het advies.",
+ "tags": [
+  "energie",
+  "verhuizen",
+  "contracten",
+  "thuis"
+ ],
+ "date": "2026-12-28",
+ "slug": "prompt-energiecontract-bij-verhuizing-checken",
+ "path": "/prompts/2026-12-28-prompt-energiecontract-bij-verhuizing-checken/"
+}

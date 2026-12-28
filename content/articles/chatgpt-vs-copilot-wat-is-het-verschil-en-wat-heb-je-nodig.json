@@ -1,0 +1,70 @@
+{
+ "keyword": "chatgpt vs copilot",
+ "seo_title": "ChatGPT vs Copilot: wat is het verschil en wat heb je nodig?",
+ "title": "ChatGPT vs Copilot: wat is het verschil en wat heb je nodig?",
+ "meta": "ChatGPT vs Copilot: leer de verschillen, kies de juiste tool voor je werk en bekijk praktische voorbeelden. Ontdek wat jij nodig hebt.",
+ "category": "uitleg",
+ "tags": [
+  "chatgpt",
+  "copilot",
+  "ai-tools",
+  "kantoor",
+  "vergelijking"
+ ],
+ "intro": "ChatGPT vs Copilot is een vergelijking die je vaak tegenkomt. Beide zijn AI-assistenten, maar ze komen uit verschillende hoeken. ChatGPT is een losse chatbot van OpenAI, Copilot zit vast aan Microsoft 365 en Windows. Voor kantoormedewerkers maakt dat verschil in wat je ermee kunt en hoe je het gebruikt.",
+ "takeaways": [
+  "ChatGPT is een zelfstandige AI-chatbot van OpenAI, Copilot is Microsofts AI-assistent die in Office en Windows is ingebouwd.",
+  "Copilot werkt direct met je Microsoft-bestanden en e-mail, ChatGPT werkt met wat je zelf invoert of uploadt.",
+  "Voor algemene vragen en creatief werk is ChatGPT vaak flexibeler, voor dagelijks kantoorwerk in Microsoft 365 is Copilot handiger.",
+  "Je kunt beide naast elkaar gebruiken; de keuze hangt af van je taken en de software die je al hebt."
+ ],
+ "sections": [
+  {
+   "heading": "Wat is ChatGPT en wat is Copilot?",
+   "body": "ChatGPT is een AI-chatbot van OpenAI. Je opent een website of app en typt een vraag. De chatbot antwoordt, schrijft teksten, vat samen of helpt bij code. Je kunt bestanden uploaden, maar het werkt niet standaard in je e-mail of documenten.\n\nCopilot is de AI-assistent van Microsoft. Je vindt hem in Word, Excel, Outlook, Teams en Windows. Hij kan je lopende documenten en e-mails lezen en daarop reageren. Dat maakt hem meer een assistent die met je werkbestanden meewerkt.\n\nBeide tools gebruiken grote taalmodellen. Ze zijn dus verwant, maar de plek waar ze werken verschilt sterk. ChatGPT is een aparte omgeving, Copilot zit in je dagelijkse software."
+  },
+  {
+   "heading": "Hoe verschillen ze in dagelijks gebruik?",
+   "body": "Bij ChatGPT begin je vaak met een lege chat. Je geeft context door een vraag te stellen of tekst te plakken. Dat maakt het flexibel voor brainstormen, schrijven en uitleg. Je moet zelf de juiste informatie aanleveren.\n\nCopilot werkt vanuit je Microsoft-omgeving. Je kunt in Outlook vragen om een conceptantwoord op een e-mail. In Word kun je een alinea laten herschrijven. In Teams kun je een vergadering laten samenvatten. Het voordeel is dat je niet steeds bestanden hoeft te uploaden.\n\nEen nadeel van Copilot is dat het alleen werkt binnen Microsoft 365 en Windows. Gebruik je Google Workspace of een Mac, dan mis je veel functies. ChatGPT werkt op vrijwel elk apparaat via de browser of app."
+  },
+  {
+   "heading": "Voorbeeldprompt: zo vraag je om een samenvatting",
+   "body": "Stel dat je een lange e-mailthread hebt en snel wilt weten wat er speelt. In Copilot in Outlook kun je vragen: \"Vat deze e-mailthread samen in drie punten en noem de actiepunten voor mij.\" Copilot leest de thread en geeft een kort overzicht.\n\nIn ChatGPT kun je de tekst van de thread plakken en dezelfde vraag stellen. Het resultaat lijkt op elkaar, maar bij Copilot hoef je de tekst niet te kopiëren. Dat scheelt tijd en voorkomt fouten.\n\nWil je een tekst herschrijven? In Word vraag je Copilot: \"Herschrijf deze alinea zakelijker en korter.\" In ChatGPT plak je de alinea en stel je dezelfde vraag. Beide kunnen het, maar Copilot werkt direct in je document."
+  },
+  {
+   "heading": "Wat heb je nodig voor je werk?",
+   "body": "Kijk eerst naar de software die je dagelijks gebruikt. Werk je veel in Word, Excel, Outlook en Teams, dan is Copilot een logische keuze. Je hebt wel een Microsoft 365-abonnement nodig dat Copilot ondersteunt. Zonder dat abonnement kun je Copilot niet in je bestanden gebruiken.\n\nGebruik je vooral losse taken zoals teksten schrijven, ideeën bedenken of informatie opzoeken, dan is ChatGPT voldoende. Je hebt geen Microsoft-omgeving nodig. ChatGPT is ook handig als je met verschillende systemen werkt en snel wilt schakelen.\n\nVeel kantoormedewerkers gebruiken beide. Copilot voor werk in Microsoft 365 en ChatGPT voor algemene vragen. Dat is prima; je hoeft niet te kiezen."
+  },
+  {
+   "heading": "Wat betekent dit voor Nederlandse kantoormedewerkers?",
+   "body": "In Nederland werken veel bedrijven met Microsoft 365. Copilot is dan beschikbaar via het abonnement, maar let op: niet elk abonnement bevat Copilot. Je werkgever moet het apart aanzetten of een geschikt abonnement hebben.\n\nChatGPT is gratis te gebruiken in de browser. Voor extra functies is er een betaald abonnement. Als je werkgever geen Copilot aanbiedt, kun je ChatGPT gebruiken voor veel taken. Houd wel rekening met de regels over vertrouwelijke informatie; zet geen gevoelige bedrijfsgegevens in een publieke chatbot zonder toestemming.\n\nVoor Nederlandse gebruikers is de taal geen probleem. Beide tools begrijpen Nederlands goed. Copilot is beschikbaar in het Nederlands, ChatGPT ook."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse kantoormedewerkers draait de keuze om je Microsoft-omgeving. Werk je dagelijks in Word, Outlook en Teams, dan is Copilot handig als je werkgever het aanbiedt. Gebruik je liever een losse tool of werk je buiten Microsoft, dan is ChatGPT een goede optie. Let altijd op de regels voor vertrouwelijke informatie.",
+ "faq": [
+  {
+   "q": "Is Copilot hetzelfde als ChatGPT?",
+   "a": "Nee, het zijn verschillende producten. ChatGPT is van OpenAI en werkt als losse chatbot. Copilot is van Microsoft en is ingebouwd in Microsoft 365 en Windows."
+  },
+  {
+   "q": "Heb ik Copilot nodig als ik ChatGPT al gebruik?",
+   "a": "Dat hangt af van je werk. Als je veel in Microsoft-bestanden werkt, kan Copilot tijd besparen. Voor algemene vragen en teksten is ChatGPT vaak genoeg."
+  },
+  {
+   "q": "Kan ik Copilot gratis gebruiken?",
+   "a": "Copilot is deels gratis, bijvoorbeeld in de browser en in Windows. Voor gebruik in Word, Excel en Outlook heb je meestal een betaald Microsoft 365-abonnement nodig."
+  },
+  {
+   "q": "Welke is beter voor Nederlands?",
+   "a": "Beide tools begrijpen en schrijven goed Nederlands. Het verschil zit meer in waar je ze gebruikt dan in de taalvaardigheid."
+  }
+ ],
+ "slug": "chatgpt-vs-copilot-wat-is-het-verschil-en-wat-heb-je-nodig",
+ "kind": "evergreen",
+ "date": "2026-12-28",
+ "published": "2026-12-28T12:49",
+ "sources": [],
+ "path": "/uitleg/chatgpt-vs-copilot-wat-is-het-verschil-en-wat-heb-je-nodig/",
+ "og": "/img/og/chatgpt-vs-copilot-wat-is-het-verschil-en-wat-heb-je-nodig.png",
+ "seed": "Microsoft Copilot vs ChatGPT: wat is het verschil en wat heb je nodig?"
+}
