@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: rooster van je bijbaan laten checken op fouten",
+ "situation": "Je werkt naast je studie of baan in een winkel, horeca of zorg. Je wilt je rooster en uitbetaalde uren naast elkaar leggen voordat je gaat klagen.",
+ "prompt": "Je bent een ervaren planner in de detailhandel en kent de Nederlandse regels voor bijbanen goed. Ik werk als [FUNCTIE] bij [BEDRIJF] voor [CONTRACTUREN] per week. Hieronder staan mijn geplande diensten uit het rooster en de uren die op mijn loonstrook staan.\n\nRooster: [PLAK ROOSTER]\nLoonstrook: [PLAK UREN EN TOESLAGEN]\n\nVergelijk beide overzichten per week. Noem elke afwijking: te weinig uitbetaalde uren, ontbrekende toeslag voor avond, nacht, weekend of feestdag, en pauzes die niet zijn afgetrokken. Geef per punt de datum, het verschil in uren of euro's en hoe zeker je bent. Zet onderaan drie vragen die ik aan mijn leidinggevende of de administratie kan stellen. Houd het kort en feitelijk.",
+ "tip": "Vul ook je cao of personeelshandboek in als je die hebt, dan kan de prompt de toeslagen precies nalopen.",
+ "tags": [
+  "werk",
+  "bijbaan",
+  "loonstrook",
+  "rooster"
+ ],
+ "date": "2026-12-29",
+ "slug": "prompt-rooster-van-je-bijbaan-laten-checken-op-fouten",
+ "path": "/prompts/2026-12-29-prompt-rooster-van-je-bijbaan-laten-checken-op-fouten/"
+}
