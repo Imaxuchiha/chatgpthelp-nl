@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: retourneren volgens EU-wet checken",
+ "situation": "Je kocht online iets en de webshop weigert retour of rekent kosten. Met deze prompt laat je checken wat je rechten zijn en stel je een mail op.",
+ "prompt": "Je bent een Nederlandse consumentenadvocaat gespecialiseerd in online aankopen. Ik kocht op [AANKOOPDATUM] bij [WEBSHOP] een [PRODUCT] voor [PRIJS] euro. Ik wil het retourneren omdat [REDEN]. De webshop zegt: [WAT DE WEBSHOP ZEGT, BIJVOORBEELD GEEN RETOUR OF KOSTEN IN REKENING BRENGEN]. Mijn vraag: welke rechten heb ik volgens de Europese regels voor herroeping bij online aankopen, en welke termijn geldt? Geef antwoord in drie delen. Eerst een korte uitleg in gewone taal van maximaal 150 woorden, met de relevante termijnen en uitzonderingen. Daarna een conceptmail aan de webshop van maximaal 200 woorden, met verwijzing naar mijn herroepingsrecht en een concrete vraag om bevestiging. Sluit af met drie vervolgstappen als de webshop niet meewerkt, inclusief waar ik in Nederland terechtkan. Gebruik geen juridisch jargon zonder uitleg.",
+ "tip": "Voeg de exacte datum toe waarop je het product ontving, want die datum bepaalt vaak de retourtermijn.",
+ "tags": [
+  "consumentenrecht",
+  "online shoppen",
+  "retour",
+  "mail"
+ ],
+ "date": "2026-12-30",
+ "slug": "prompt-retourneren-volgens-eu-wet-checken",
+ "path": "/prompts/2026-12-30-prompt-retourneren-volgens-eu-wet-checken/"
+}

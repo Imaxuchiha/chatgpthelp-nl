@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-10-31T20:54:22",
-  "slug": "",
-  "title": "Sam Altman: ram in datacenter beter dan op je bureau",
-  "kind": "news",
-  "rood": [
-   "S10",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
-  "at": "2026-10-31T20:54:31",
-  "slug": "",
-  "title": "Starbucks wil ai-menu op maat bij de drive-thru",
-  "kind": "news",
-  "rood": [
-   "S4",
-   "S6",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-10-31T20:54:40",
   "slug": "",
   "title": "Boom supersonisch vliegtuig in twijfel door overstap naar ai-datacenters",
@@ -6401,6 +6373,36 @@
    "S8"
   ],
   "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-30T11:55:20",
+  "slug": "",
+  "title": "Is ChatGPT veilig? Wat gebeurt er met wat je typt",
+  "kind": "evergreen",
+  "rood": [
+   "S10",
+   "S4",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-30T11:55:24",
+  "slug": "",
+  "title": "Is ChatGPT veilig? Wat gebeurt er met wat je typt",
+  "kind": "evergreen",
+  "rood": [
+   "S10",
+   "S4",
+   "S5",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 1,
   "stand": "meten"
  }
 ]
