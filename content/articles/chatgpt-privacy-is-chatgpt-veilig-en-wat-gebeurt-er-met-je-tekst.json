@@ -1,0 +1,66 @@
+{
+ "keyword": "chatgpt privacy",
+ "seo_title": "ChatGPT privacy: wat gebeurt er met wat je typt",
+ "title": "ChatGPT privacy: is ChatGPT veilig en wat gebeurt er met je tekst",
+ "meta": "ChatGPT privacy uitgelegd: wat OpenAI met je gesprekken doet, wat je beter niet typt en hoe je je gegevens beperkt. Praktische stappen.",
+ "category": "uitleg",
+ "tags": [
+  "chatgpt",
+  "privacy",
+  "openai",
+  "gegevensbescherming",
+  "avg"
+ ],
+ "intro": "ChatGPT privacy is voor veel mensen een blinde vlek. Je typt iets in een chatvenster en hebt geen idee waar die tekst blijft. Hieronder lees je wat er met je invoer gebeurt en hoe je zelf grenzen stelt.",
+ "takeaways": [
+  "Je gesprekken worden opgeslagen en kunnen worden gebruikt om modellen te verbeteren, tenzij je dat uitzet.",
+  "In de instellingen kun je training met jouw gegevens uitschakelen en je gespreksgeschiedenis wissen.",
+  "Deel geen wachtwoorden, burgerservicenummers of medische dossiers in een chat.",
+  "Voor werkgegevens gelden vaak aparte regels; vraag na of je werkgever een zakelijke omgeving gebruikt."
+ ],
+ "sections": [
+  {
+   "heading": "Wat OpenAI met je tekst doet",
+   "body": "Als je iets typt, gaat die tekst naar servers van OpenAI. Daar wordt je vraag verwerkt en krijgt het model de context van je gesprek mee. Die context is nodig om een passend antwoord te maken.\n\nJe gesprekken worden bewaard in je account, zodat je ze later terug kunt vinden. Standaard kan OpenAI die inhoud ook gebruiken om zijn modellen te verbeteren. Dat gebeurt in een afgeschermde omgeving en niet door een medewerker die meeleest, maar de tekst wordt wel verwerkt.\n\nOpenAI zegt dat het gegevens deelt met leveranciers en in beperkte gevallen met autoriteiten. Hoe lang iets precies blijft staan, hangt af van je instellingen en van het type gesprek. Zet je geschiedenis uit, dan bewaart OpenAI je gesprek nog wel even voor misbruikcontrole, maar niet als trainingsmateriaal."
+  },
+  {
+   "heading": "ChatGPT veilig gebruiken: de instellingen",
+   "body": "Je hebt meer controle dan veel mensen denken. Ga in je account naar de gegevensinstellingen en zet het gebruik van je gesprekken voor training uit. Wis daarna je gespreksgeschiedenis als je oude chats wilt verwijderen.\n\nGebruik de tijdelijke chat als je iets eenmaligs wilt vragen. Zo'n gesprek verschijnt niet in je geschiedenis en wordt niet gebruikt voor training. Wil je helemaal geen account, dan is de gratis versie zonder inloggen een optie, met minder functies.\n\nEen werkgever kan een zakelijke omgeving hebben waarin gesprekken standaard niet worden gebruikt voor training. Vraag dat na voordat je werkdocumenten in een persoonlijk account plakt. Zet ook tweestapsverificatie aan, zodat niemand anders bij je chats kan."
+  },
+  {
+   "heading": "Wat je beter niet in ChatGPT typt",
+   "body": "Behandel een chatvenster als een openbaar formulier. Alles wat je typt, kan worden opgeslagen en opnieuw worden bekeken. Wachtwoorden, pincodes en volledige burgerservicenummers horen er niet in.\n\nOok medische details, klantgegevens, contracten en interne bedrijfsinformatie kun je beter weglaten. Wil je toch iets bespreken, maak de gegevens dan onherkenbaar. Vervang namen door letters en laat bedragen of adressen weg.\n\nEen voorbeeldprompt die je kunt gebruiken om een tekst anoniem te maken: \"Herschrijf onderstaande casus zodat alle namen, plaatsen en bedrijfsgegevens zijn vervangen door neutrale letters. Behoud de kern van het verhaal.\" Plak daarna de aangepaste tekst in een nieuw gesprek."
+  },
+  {
+   "heading": "ChatGPT privacy en de wet in Nederland",
+   "body": "OpenAI is een Amerikaans bedrijf en verwerkt gegevens ook buiten de Europese Unie. Voor Nederlandse gebruikers geldt de AVG, met regels over grondslag, bewaartermijn en doorgifte. OpenAI heeft afspraken gemaakt over doorgifte naar de Verenigde Staten.\n\nAls particulier kun je je gegevens laten verwijderen via de instellingen of een verzoek bij OpenAI. Als medewerker ligt dat anders: je werkgever is dan verantwoordelijk en moet bepalen of ChatGPT mag worden gebruikt. Veel organisaties hebben daarom een eigen richtlijn of een zakelijke omgeving.\n\nTwijfel je of iets mag? Vraag het je leidinggevende of de functionaris gegevensbescherming. Dat kost een minuut en voorkomt gedoe achteraf."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse gebruikers betekent dit dat je zelf moet nadenken over wat je deelt. De AVG geeft je rechten, maar die oefen je niet automatisch uit. Bedrijven doen er goed aan een interne richtlijn te maken en een zakelijke omgeving te gebruiken voor werkgerelateerde chats.",
+ "faq": [
+  {
+   "q": "Is ChatGPT veilig om te gebruiken?",
+   "a": "Voor gewone vragen is ChatGPT redelijk veilig, mits je geen gevoelige gegevens deelt. Zet training met je gegevens uit en gebruik tijdelijke chats voor eenmalige vragen."
+  },
+  {
+   "q": "Kan ik ChatGPT zonder account gebruiken?",
+   "a": "Ja, de gratis versie werkt zonder inloggen, maar met minder functies. Je gesprekken worden dan niet aan een account gekoppeld."
+  },
+  {
+   "q": "Wordt mijn chat gebruikt om ChatGPT te trainen?",
+   "a": "Standaard kan OpenAI je gesprekken gebruiken om modellen te verbeteren. In de instellingen zet je dat uit; tijdelijke chats worden niet voor training gebruikt."
+  },
+  {
+   "q": "Mag ik werkgegevens in ChatGPT zetten?",
+   "a": "Dat hangt af van je werkgever. Veel organisaties hebben een richtlijn of een zakelijke omgeving; vraag het na voordat je interne documenten plakt."
+  }
+ ],
+ "slug": "chatgpt-privacy-is-chatgpt-veilig-en-wat-gebeurt-er-met-je-tekst",
+ "kind": "evergreen",
+ "date": "2026-12-30",
+ "published": "2026-12-30T19:41",
+ "sources": [],
+ "path": "/uitleg/chatgpt-privacy-is-chatgpt-veilig-en-wat-gebeurt-er-met-je-tekst/",
+ "og": "/img/og/chatgpt-privacy-is-chatgpt-veilig-en-wat-gebeurt-er-met-je-tekst.png",
+ "seed": "Is ChatGPT veilig? Wat gebeurt er met wat je typt"
+}

@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-10-31T20:54:40",
-  "slug": "",
-  "title": "Boom supersonisch vliegtuig in twijfel door overstap naar ai-datacenters",
-  "kind": "news",
-  "rood": [
-   "S4",
-   "S8",
-   "S9"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-11-01T11:37:23",
   "slug": "",
   "title": "AI chatbot als steun bij zorgen: wie houdt een spiegel voor",
@@ -6403,6 +6390,21 @@
    "S9"
   ],
   "andere_fouten": 1,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-30T19:41:10",
+  "slug": "",
+  "title": "ChatGPT privacy: is ChatGPT veilig en wat gebeurt er met je tekst",
+  "kind": "evergreen",
+  "rood": [
+   "S4",
+   "S5",
+   "S6",
+   "S8",
+   "S9"
+  ],
+  "andere_fouten": 0,
   "stand": "meten"
  }
 ]
