@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-01T11:37:23",
-  "slug": "",
-  "title": "AI chatbot als steun bij zorgen: wie houdt een spiegel voor",
-  "kind": "news",
-  "rood": [
-   "S11",
-   "S8"
-  ],
-  "andere_fouten": 0,
-  "stand": "meten"
- },
- {
   "at": "2026-11-01T11:37:30",
   "slug": "",
   "title": "Google bouwt robot die je kantoorplant in leven houdt",
@@ -6403,6 +6391,19 @@
    "S6",
    "S8",
    "S9"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2026-12-31T12:14:43",
+  "slug": "",
+  "title": "Advertentiebudget verhogen: wanneer werkt het echt?",
+  "kind": "column",
+  "rood": [
+   "S10",
+   "S11",
+   "S6"
   ],
   "andere_fouten": 0,
   "stand": "meten"

@@ -1,0 +1,67 @@
+{
+ "keyword": "advertentiebudget verhogen",
+ "seo_title": "Advertentiebudget verhogen: wanneer werkt het echt?",
+ "title": "Advertentiebudget verhogen: wanneer werkt het echt?",
+ "meta": "Meer budget betekent niet automatisch meer omzet. Maxim legt uit wanneer opschalen werkt en wanneer je vooral geld verbrandt.",
+ "category": "mening",
+ "tags": [
+  "Google Ads",
+  "Performance Max",
+  "budget",
+  "ROAS",
+  "schalen"
+ ],
+ "intro": "Meer budget is geen strategie. Ik zie te vaak dat adverteerders denken: meer geld erin, meer resultaat eruit. Zo werkt het niet. Soms werkt het prima, soms gaat het volledig mis. Het verschil zit in meting en vraag. Daar wil ik het over hebben.",
+ "takeaways": [
+  "Opschalen werkt alleen als je meting klopt en de vraag er is.",
+  "Zomaar budget verdubbelen kan je kosten per aanvraag laten exploderen.",
+  "Kijk naar jaar-op-jaar data en lange termijn, niet naar 30 dagen."
+ ],
+ "sections": [
+  {
+   "heading": "Die ene keer dat het wél werkte",
+   "body": "Bij een webshop verdubbelden we in juni het budget en de ROAS bleef op 4,9 staan. Dat is niet niks. De omzet verdubbelde dus ook. Waarom lukte dat? Omdat de meting klopte en de vraag er was. De producten verkochten al goed, de zoekopdrachten waren er, en onze conversietracking was strak.\n\nWe hadden niet zomaar een knop omgezet. We hadden maandenlang data verzameld, de feed geoptimaliseerd en gezorgd dat Google precies wist welke conversies meetelden. Toen we opschaalden, hoefde het algoritme niet te gokken. Het had genoeg signalen.\n\nDat is de kern: schalen kan, maar alleen als de fundering staat. Zonder goede meting is meer budget gewoon meer geld verbranden."
+  },
+  {
+   "heading": "En die andere keer dat het misging",
+   "body": "Bij een andere klant ging hetzelfde volledig mis. Die verhoogde zelf het dagbudget van Performance Max van ongeveer 21 naar 46 euro. De kosten per aanvraag gingen van zo'n 37 naar 66 euro. De extra uitgaven leverden vrijwel geen extra aanvragen op.\n\nWat was het verschil? Die klant had de meting niet op orde. De conversies werden niet goed doorgegeven, en de doelgroep was veel te breed. Meer budget betekende dat Google meer irrelevante vertoningen kocht. Het algoritme optimaliseerde vol overtuiging de verkeerde kant op.\n\nIk zeg altijd: met slechte meting optimaliseert de AI met overtuiging de verkeerde kant op. Dat is precies wat hier gebeurde."
+  },
+  {
+   "heading": "De rol van Smart Bidding",
+   "body": "Smart Bidding heeft data nodig. Met minder dan zo'n 15 conversies per maand kan het niet leren. Dan start ik met Maximize Clicks en schakel ik pas naar Maximize Conversions vanaf 10 tot 15 conversies. Mijn vuistregel voor het maandbudget: minstens 30 keer de kosten per conversie.\n\nBij die mislukte opschaling zat de klant waarschijnlijk onder die drempel. Of de conversies waren niet goed ingesteld. Dan kun je budget geven wat je wilt, maar het systeem blijft gokken.\n\nDaarom kijk ik nooit naar 30 dagen data. Altijd 12 tot 18 maanden en jaar-op-jaar. Alleen dan zie je of een campagne echt werkt of dat je gewoon een goede maand had."
+  },
+  {
+   "heading": "Wat je morgen moet doen",
+   "body": "Check eerst je meting. Kloppen je conversies? Worden ze goed doorgegeven? Zo niet, los dat eerst op. Daarna kijk je naar de vraag. Is er genoeg zoekvolume voor je producten? Zo ja, dan kun je voorzichtig testen met opschalen.\n\nVerhoog het budget niet in één keer. Doe het stapsgewijs, bijvoorbeeld 20 procent per week. Houd de kosten per conversie in de gaten. Gaat die omhoog zonder extra conversies? Dan stop je.\n\nEn onthoud: meer budget is geen strategie. Het is een uitvoering van een strategie die al werkt."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse ondernemers: begin klein, meet goed en schaal alleen op basis van data. Zorg dat je conversietracking klopt, want anders gooi je geld weg. En wees geduldig: geef campagnes minimaal 12 tot 18 maanden voordat je conclusies trekt. Stop niet op basis van één slechte maand.",
+ "faq": [
+  {
+   "q": "Wanneer kan ik mijn advertentiebudget verhogen?",
+   "a": "Pas als je meting klopt en je ziet dat de vraag er is. Verdubbel niet zomaar; verhoog stapsgewijs en houd de kosten per conversie in de gaten."
+  },
+  {
+   "q": "Waarom gingen mijn kosten per aanvraag omhoog na budgetverhoging?",
+   "a": "Waarschijnlijk was je targeting te breed of je conversiemeting niet goed. Het algoritme kocht dan meer irrelevante vertoningen."
+  },
+  {
+   "q": "Hoeveel conversies heb ik nodig voor Smart Bidding?",
+   "a": "Ongeveer 15 conversies per maand. Daaronder kan het algoritme niet leren. Start dan met Maximize Clicks en schakel later over."
+  }
+ ],
+ "lessons_used": [
+  "les juni-doorbraak-schalen",
+  "les budget-verhogen-niets",
+  "les smart-bidding-minimum"
+ ],
+ "slug": "advertentiebudget-verhogen-wanneer-werkt-het-echt",
+ "kind": "practice",
+ "date": "2026-12-31",
+ "published": "2026-12-31T12:14",
+ "sources": [],
+ "path": "/mening/advertentiebudget-verhogen-wanneer-werkt-het-echt/",
+ "og": "/img/og/advertentiebudget-verhogen-wanneer-werkt-het-echt.png",
+ "lesson": "juni-doorbraak-schalen",
+ "author": "Maxim"
+}

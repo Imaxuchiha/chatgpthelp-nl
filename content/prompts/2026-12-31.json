@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: garantieclaim bij webshop voorbereiden",
+ "situation": "Je apparaat is binnen de garantietermijn kapot en de webshop wijst je claim af of reageert traag. Met deze prompt zet je je argumenten en bewijs op een rij.",
+ "prompt": "Je bent consumentenjurist in Nederland en helpt mij een garantieclaim voor te bereiden. Mijn situatie: ik kocht op [AANKOOPDATUM] een [PRODUCT] bij [WEBSHOP] voor [BEDRAG] euro. Het product is kapot gegaan op [DATUM] en de storing is [BESCHRIJVING VAN DE STORING]. Ik heb al contact gehad: [WAT DE WEBSHOP ZEI OF DEED]. Maak een overzichtelijke claim met vier onderdelen. Eerst: mijn recht op herstel of vervanging, met verwijzing naar de Europese regels over conformiteit en de Nederlandse consumentenregels. Noem alleen regels die je zeker weet en zeg expliciet wanneer iets afhangt van de voorwaarden van de webshop. Tweede: een korte tijdlijn van wat er is gebeurd, met de datums die ik gaf. Derde: een conceptmail van maximaal 200 woorden aan de klantenservice, zakelijk en zonder dreigende toon. Vierde: welke bewijsstukken ik moet meesturen, zoals de factuur, foto's en het eerdere contact. Sluit af met twee vervolgstappen als de webshop na [AANTAL DAGEN] niet inhoudelijk reageert. Vraag me om ontbrekende gegevens voordat je begint.",
+ "tip": "Voeg de exacte bevestigingsmail van je bestelling toe; dan kan ChatGPT de datums en het ordernummer direct in de conceptmail verwerken.",
+ "tags": [
+  "garantie",
+  "consumentenrecht",
+  "webshop",
+  "klantenservice"
+ ],
+ "date": "2026-12-31",
+ "slug": "prompt-garantieclaim-bij-webshop-voorbereiden",
+ "path": "/prompts/2026-12-31-prompt-garantieclaim-bij-webshop-voorbereiden/"
+}
