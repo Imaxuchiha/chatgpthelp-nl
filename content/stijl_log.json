@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-11-01T11:37:30",
-  "slug": "",
-  "title": "Google bouwt robot die je kantoorplant in leven houdt",
-  "kind": "news",
-  "rood": [
-   "S8"
-  ],
-  "andere_fouten": 1,
-  "stand": "meten"
- },
- {
   "at": "2026-11-01T11:37:42",
   "slug": "",
   "title": "Websites kunnen AI-training nu met één regel blokkeren",
@@ -6404,6 +6393,19 @@
    "S10",
    "S11",
    "S6"
+  ],
+  "andere_fouten": 0,
+  "stand": "meten"
+ },
+ {
+  "at": "2027-01-01T12:22:52",
+  "slug": "",
+  "title": "ChatGPT voor Excel en Google Sheets: formules schrijven en uitleggen",
+  "kind": "evergreen",
+  "rood": [
+   "S6",
+   "S8",
+   "S9"
   ],
   "andere_fouten": 0,
   "stand": "meten"

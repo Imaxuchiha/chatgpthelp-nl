@@ -1,0 +1,15 @@
+{
+ "title": "Verhuisdozen inpakken met een nummerplan",
+ "situation": "Je gaat binnenkort verhuizen en wil dat de verhuisdozen overzichtelijk blijven. Deze prompt maakt een nummerplan en inhoudslijst die je tijdens het in- en uitpakken kunt gebruiken.",
+ "prompt": "Je bent een verhuiscoach. Ik verhuis op [DATUM] van [ADRES OUD] naar [ADRES NIEUW]. Mijn huishouden bestaat uit [AANTAL VOLWASSENEN] volwassenen en [AANTAL KINDEREN] kinderen. Ik heb [AANTAL] verhuisdozen en wil per kamer een vaste nummering. Maak een plan met: 1) een nummerreeks per kamer, 2) een korte inhoudslijst per doos, 3) welke spullen je als laatste inpakt en als eerste uitpakt, 4) een lijst met spullen die je apart in een tas doet. Geef het plan als tabel met de kolommen doosnummer, kamer, inhoud en prioriteit. Gebruik als voorbeeld de keuken: doos 1 tot en met 4 voor pannen en servies, doos 5 voor snijplanken. Houd de omschrijvingen kort en bruikbaar op een sticker.",
+ "tip": "Vul per kamer alvast de belangrijkste spullen in, dan krijgt de indeling meteen een praktische volgorde.",
+ "tags": [
+  "verhuizen",
+  "planning",
+  "thuis",
+  "organisatie"
+ ],
+ "date": "2027-01-01",
+ "slug": "verhuisdozen-inpakken-met-een-nummerplan",
+ "path": "/prompts/2027-01-01-verhuisdozen-inpakken-met-een-nummerplan/"
+}

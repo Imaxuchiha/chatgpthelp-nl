@@ -1,0 +1,70 @@
+{
+ "keyword": "chatgpt excel",
+ "seo_title": "ChatGPT Excel: formules schrijven en uitleggen in Sheets",
+ "title": "ChatGPT voor Excel en Google Sheets: formules schrijven en uitleggen",
+ "meta": "ChatGPT excel: laat formules schrijven en uitleggen voor Excel en Google Sheets. Concrete stappen, een voorbeeldprompt en veelgestelde vragen.",
+ "category": "uitleg",
+ "tags": [
+  "chatgpt",
+  "excel",
+  "google sheets",
+  "formules",
+  "kantoor"
+ ],
+ "intro": "ChatGPT excel is een praktische manier om sneller formules te krijgen en te begrijpen. Je beschrijft wat je wilt berekenen, plakt je kolomnamen erbij en krijgt een formule plus uitleg. Dat scheelt zoekwerk en maakt lastige functies zoals ALS, VERTICAALZOEKEN of QUERY beter te volgen.",
+ "takeaways": [
+  "Je kunt ChatGPT vragen om een formule te schrijven op basis van je kolomnamen en een voorbeeldrij.",
+  "Vraag altijd om uitleg per onderdeel, zodat je de formule zelf kunt controleren.",
+  "Plak nooit vertrouwelijke klant- of personeelsdata in een prompt zonder toestemming.",
+  "Controleer het resultaat in een kopie van je bestand voordat je het gebruikt."
+ ],
+ "sections": [
+  {
+   "heading": "Wat je vooraf regelt",
+   "body": "Begin met een kopie van je bestand. Zo kun je vrij testen zonder je echte administratie te raken. Noteer de kolomletters en de rij waar je gegevens beginnen, bijvoorbeeld A2 tot en met F500.\n\nBeschrijf daarna in gewone taal wat je wilt. Zeg ook welke versie je gebruikt: Excel of Google Sheets. Sommige functies bestaan in beide, andere alleen in een van de twee.\n\nVertel wat de uitkomst moet zijn bij lege cellen of fouten. Anders krijg je een formule die werkt op schone data en stukloopt op rommelige rijen."
+  },
+  {
+   "heading": "Een formule laten schrijven",
+   "body": "Geef ChatGPT een duidelijke opdracht met je kolommen en een paar voorbeeldwaarden. Hoe concreter je voorbeeld, hoe bruikbaarder de formule. Je hoeft geen formulekennis te hebben.\n\nEen voorbeeldprompt die je letterlijk kunt gebruiken: \"Ik werk in Google Sheets. Kolom A bevat de datum, kolom B de klantnaam en kolom C het bedrag. Schrijf een formule die per rij het bedrag toont als de datum in deze maand valt, en anders leeg laat. Leg elk onderdeel in één zin uit.\"\n\nKrijg je een formule met puntkomma's en werkt die niet, vraag dan om de variant met komma's. Excel en Google Sheets verschillen daarin per taalinstelling."
+  },
+  {
+   "heading": "De formule laten uitleggen",
+   "body": "Je kunt een bestaande formule uit je werkblad plakken en vragen wat hij doet. Dat is handig bij werkbestanden van een collega of bij formules die je hebt overgenomen.\n\nVraag om uitleg per functie en per argument. Zo zie je welke cel wordt opgezocht en wat er gebeurt bij een fout. Vraag daarna om een eenvoudiger alternatief als de formule te lang is.\n\nWerkt iets niet, plak dan de foutmelding erbij. ChatGPT kan vaak aangeven welke verwijzing niet klopt of welk argument ontbreekt."
+  },
+  {
+   "heading": "Controleren en toepassen",
+   "body": "Test de formule altijd op een paar rijen met bekende uitkomsten. Klopt de uitkomst niet, dan weet je meteen waar je moet bijsturen. Vraag ChatGPT om de formule aan te passen op basis van wat je ziet.\n\nLet op verwijzingen naar hele kolommen. Die zijn makkelijk, maar kunnen traag worden in grote bestanden. Een vast bereik zoals A2:A500 is vaak sneller.\n\nBewaar de werkende formule en de prompt bij elkaar. Zo kun je hem later opnieuw gebruiken of aan een collega uitleggen."
+  },
+  {
+   "heading": "Wat je beter niet deelt",
+   "body": "ChatGPT is een hulpmiddel, geen vervanging voor je eigen controle. Deel geen klantnamen, burgerservicenummers, salarissen of andere gevoelige gegevens in een prompt. Gebruik voorbeelden met verzonnen namen en bedragen.\n\nWerk je met vertrouwelijke data, vraag dan binnen je organisatie welke AI-tools zijn toegestaan. Veel werkgevers hebben daar afspraken over. Bij twijfel vraag je het eerst aan je leidinggevende of IT-afdeling."
+  }
+ ],
+ "nl_angle": "Voor Nederlandse kantoormedewerkers scheelt dit vooral tijd bij terugkerende rapportages en het opschonen van exports. Let op de taalinstelling van je spreadsheet: Nederlandse Excel gebruikt vaak puntkomma's in formules, wat tot verwarring leidt als je een voorbeeld overneemt.",
+ "faq": [
+  {
+   "q": "Kan ChatGPT formules maken voor Google Sheets?",
+   "a": "Ja. Zeg duidelijk dat je in Google Sheets werkt, want sommige functies en scheidingstekens verschillen van Excel."
+  },
+  {
+   "q": "Werkt ChatGPT ook met Nederlandse Excel?",
+   "a": "Vaak wel, maar vraag bij twijfel om de versie met puntkomma's. Nederlandse Excel gebruikt die als scheidingsteken."
+  },
+  {
+   "q": "Mag ik mijn bedrijfsdata in ChatGPT zetten?",
+   "a": "Deel geen vertrouwelijke gegevens zonder toestemming. Gebruik verzonnen voorbeelden en vraag je werkgever welke tools zijn toegestaan."
+  },
+  {
+   "q": "Hoe controleer ik of de formule klopt?",
+   "a": "Test hem op een paar rijen met bekende uitkomsten. Vraag ChatGPT om uitleg per onderdeel en pas aan wat niet klopt."
+  }
+ ],
+ "slug": "chatgpt-voor-excel-en-google-sheets-formules-schrijven-en-uitleggen",
+ "kind": "evergreen",
+ "date": "2027-01-01",
+ "published": "2027-01-01T12:22",
+ "sources": [],
+ "path": "/uitleg/chatgpt-voor-excel-en-google-sheets-formules-schrijven-en-uitleggen/",
+ "og": "/img/og/chatgpt-voor-excel-en-google-sheets-formules-schrijven-en-uitleggen.png",
+ "seed": "ChatGPT voor Excel en Google Sheets: formules laten schrijven en uitleggen"
+}
