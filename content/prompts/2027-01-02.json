@@ -1,0 +1,15 @@
+{
+ "title": "Prompt: bezwaar tegen je rioolheffing voorbereiden",
+ "situation": "Je gemeente heeft de rioolheffing verhoogd of je twijfelt of het bedrag klopt. Met deze prompt zet je een nette bezwaarbrief op met de juiste grondslag.",
+ "prompt": "Je bent een juridisch ondersteuner die Nederlanders helpt bij gemeentelijke belastingen. Ik wil bezwaar maken tegen mijn aanslag rioolheffing voor [JAAR]. Mijn gegevens: aanslagnummer [NUMMER], bedrag [BEDRAG] euro, woningtype [VRIJSTAANDE WONING/APPARTEMENT/ETC.], aantal bewoners [AANTAL]. Mijn reden voor bezwaar: [REDEN, BIJVOORBEELD: bedrag klopt niet met vorig jaar, ik woon alleen, of ik heb al eerder bezwaar gemaakt]. Schrijf een formele bezwaarbrief van maximaal 350 woorden. Gebruik de juiste aanhef en sluit af met een verzoek om een schriftelijke reactie binnen de wettelijke termijn. Noem expliciet dat ik om een gemotiveerde beslissing vraag. Geef daarna drie tips om mijn bezwaar sterker te maken en welke bewijsstukken ik moet meesturen. Houd de toon zakelijk en vriendelijk.",
+ "tip": "Vul bij [REDEN] één concrete reden in en voeg het bedrag van vorig jaar toe, dan wordt de brief veel gerichter.",
+ "tags": [
+  "gemeente",
+  "belastingen",
+  "bezwaar",
+  "thuis"
+ ],
+ "date": "2027-01-02",
+ "slug": "prompt-bezwaar-tegen-je-rioolheffing-voorbereiden",
+ "path": "/prompts/2027-01-02-prompt-bezwaar-tegen-je-rioolheffing-voorbereiden/"
+}
